@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d021dc0c8fbd4c13906edd3c446df8a0, type: 3}
+  m_Name: Stage04_TropicalIsland
+  m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.StageDataSO
+  id: stage04
+  displayName: "\uC5F4\uB300 \uC12C \uD574\uBCC0"
+  thumbnail: {fileID: 0}
+  unlockCost: 0
+  previousStage: {fileID: 11400000, guid: f4b8e9f137bce3443a76683621787d68, type: 2}
+  spawnTable: {fileID: 0}
+  waterMaterial: {fileID: 2100000, guid: cae74c82ae5da784ea68dd174b177985, type: 2}
+  skybox: {fileID: 2100000, guid: 5a4f59554d934f044b675c2bdf84b292, type: 2}
+  sunColor: {r: 1, g: 0.97, b: 0.9, a: 1}
+  sunIntensity: 1.3

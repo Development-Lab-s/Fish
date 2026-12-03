@@ -4,24 +4,29 @@ using Works.BK._00_Script.SO;
 
 public class TestSpwanFish : MonoBehaviour
 {
-    [SerializeField]private GameObject[] prefabs;
+    [SerializeField] private FishDataSO[] fishes;
     [SerializeField] private TextMeshProUGUI _text;
-    private GameObject fish;
-    private AbstractFish fishData;
-    [SerializeField]private PlayerSaveSO playerSave;
+    [SerializeField] private PlayerSaveSO playerSave;
+    private FishDataSO _data;
+    private CaughtFish _fish;
+
+    private void Awake()
+    {
+        playerSave.Load();
+    }
 
     public void SpwanFish()
     {
-        fish = Instantiate(prefabs[Random.Range(0, prefabs.Length)]);
-       fishData =  fish.transform.GetComponent<AbstractFish>();
-       _text.text = fishData.fishData.displayName;
+        _data = fishes[Random.Range(0, fishes.Length)];
+        _fish = _data.Catch();
+        _text.text = $"{_data.displayName} {_fish.size}cm";
     }
 
     public void SellFush()
     {
-        if(fish == null) return;
-        fishData =  fish.transform.GetComponent<AbstractFish>();
-        playerSave.money += fishData.fishSellPrice;
-        Destroy(fish);
+        if (_fish == null) return;
+        playerSave.money += _data.PriceOf(_fish.size);
+        playerSave.Save();
+        _fish = null;
     }
 }

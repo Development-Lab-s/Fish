@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d021dc0c8fbd4c13906edd3c446df8a0, type: 3}
+  m_Name: Stage03_Harbor
+  m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.StageDataSO
+  id: stage03
+  displayName: "\uD56D\uAD6C \uBC29\uD30C\uC81C"
+  thumbnail: {fileID: 0}
+  unlockCost: 0
+  previousStage: {fileID: 11400000, guid: b8bf0a04f5fc81c4cad84d264035b12a, type: 2}
+  spawnTable: {fileID: 0}
+  waterMaterial: {fileID: 2100000, guid: 3eb37fe749d501a49b933b05d4159069, type: 2}
+  skybox: {fileID: 2100000, guid: badfc790127d2bf40993557ddd89ddff, type: 2}
+  sunColor: {r: 0.55, g: 0.65, b: 1, a: 1}
+  sunIntensity: 0.25
