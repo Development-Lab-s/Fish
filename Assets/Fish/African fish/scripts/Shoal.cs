@@ -1,0 +1,73 @@
+﻿using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+namespace AfricanFish
+{
+
+    public class Shoal : MonoBehaviour
+    {
+
+        public float speed;
+        public ShoalManager manager;
+        public int rotSpeed = 1;
+        float water;
+        Animator animator;
+        float animSpeed;
+        float animSpeedVariance;
+
+        void Start()
+        {
+            water = manager.waterLevel;
+            speed = Random.Range(manager.minSpeed, manager.maxSpeed);
+            animator = gameObject.GetComponent<Animator>();
+            animSpeedVariance = Random.Range(0f,.3f);
+            animSpeed = manager.animationSpeed;
+            animator.speed = animSpeed+ animSpeedVariance;
+            
+        }
+
+
+        void Update()
+        {
+            Debug.Log(Terrain.activeTerrain.SampleHeight(transform.position));
+            GameObject[] gos;
+            gos = manager.allFish;
+            Vector3 vavoid = Vector3.zero;
+            float nDistance;
+
+            foreach (GameObject go in gos)
+            {
+                if (go != this.gameObject)
+                {
+                    nDistance = Vector3.Distance(go.transform.position, this.transform.position);
+
+                    if (nDistance < 1.0f)
+                    {
+                        vavoid = vavoid + (this.transform.position - go.transform.position);
+                    }
+                }
+            }
+
+            Vector3 direction = manager.goalActual + vavoid - this.transform.position;
+            if (transform.position.y < Terrain.activeTerrain.SampleHeight(transform.position))
+            {
+
+                direction.y = 5;
+            }
+            if (transform.position.y > water - 1)
+            {
+
+                direction.y = -1;
+            }
+
+            if (Random.Range(0, 1000) < 10)
+                speed = Random.Range(manager.minSpeed, manager.maxSpeed);
+
+            transform.Translate(0, 0, Time.deltaTime * speed);
+            transform.rotation = Quaternion.Slerp(transform.rotation, Quaternion.LookRotation(direction), rotSpeed * Time.deltaTime);
+        }
+
+
+    }
+}
