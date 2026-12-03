@@ -9,6 +9,7 @@ namespace Works.RYU.Script.PlayerInput
     {
         public bool IsTouching { get; private set; }
         public Vector3 GyroRotation { get; private set; }
+        public Vector2 JoystickInput {get; private set;}
         public Quaternion AttitudeRotation { get; private set; }
         public AttitudeSensor AttitudeSensor { get; private set; }
         public Gyroscope Gyro {get; private set;}
@@ -68,6 +69,11 @@ namespace Works.RYU.Script.PlayerInput
         public void OnAttitude(InputAction.CallbackContext context)
         {
             AttitudeRotation = context.ReadValue<Quaternion>();
+        }
+
+        public void OnJoystick(InputAction.CallbackContext context)
+        {
+            JoystickInput = context.ReadValue<Vector2>();
         }
     }
 

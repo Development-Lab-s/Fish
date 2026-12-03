@@ -6,14 +6,30 @@ namespace Works.RYU.Script.FSM.States
         {
         }
 
+        private bool _waitRelease;
+
         public override void Enter()
         {
+            _waitRelease = Owner.PlayerInput.IsTouching;
         }
 
         public override void UpdateState()
         {
+            Owner.TryPlayBird();
+
+            if (_waitRelease)
+            {
+                if (!Owner.PlayerInput.IsTouching)
+                    _waitRelease = false;
+                return;
+            }
+
             if (Owner.PlayerInput.IsTouching)
-                StateMachine.ChangeState(State.Ready);
+            {
+                UIManager.Instance.SetnoticeText("");
+                StateMachine.ChangeState(State.Aiming);
+                
+            }
         }
 
         public override void Exit()

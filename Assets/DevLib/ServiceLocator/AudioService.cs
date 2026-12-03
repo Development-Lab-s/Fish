@@ -71,6 +71,7 @@ namespace DevLib.ServiceLocator
             {
                 player.ForceStopSound();
                 SetDisableSoundPlayer(player);
+                _playerDict.Remove(channel);   // 안 지우면 같은 채널로 다시 틀 때 파괴된 플레이어를 건드림
             }
         }
 

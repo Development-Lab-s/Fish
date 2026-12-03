@@ -22,11 +22,11 @@ namespace Works.BK._00_Script.SO
             float fishPriceRatio = MathF.Round((fishSize-fishData.minSize) /  (fishData.maxSize - fishData.minSize),2); //크기 비율
             fishSellPrice= (int)(fishData.minSellPrice + (fishData.maxSellPrice - fishData.minSellPrice) * fishPriceRatio);
             
-            Logging.Log("Fish ID: " + fishId);
+            /*Logging.Log("Fish ID: " + fishId);
             Logging.Log("Fish Size: " + fishSize);
             Logging.Log("FishPriceRatio: " + fishPriceRatio);
             Logging.Log("Fish Sell Price: " + fishSellPrice);
-            Logging.Log("Fish Name: " + fishData.displayName);
+            Logging.Log("Fish Name: " + fishData.displayName);*/
         }
     }
 }

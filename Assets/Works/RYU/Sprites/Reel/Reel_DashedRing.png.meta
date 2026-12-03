@@ -1,0 +1,1066 @@
+fileFormatVersion: 2
+guid: a7db531a83ce30f48ab93c65650f794a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8370782681057777948
+    second: Reel_DashedRing_0
+  - first:
+      213: -1048342182672297918
+    second: Reel_DashedRing_1
+  - first:
+      213: 1611015393314292398
+    second: Reel_DashedRing_2
+  - first:
+      213: 4460379082204591851
+    second: Reel_DashedRing_3
+  - first:
+      213: -6942242717045415589
+    second: Reel_DashedRing_4
+  - first:
+      213: 3454835810240106867
+    second: Reel_DashedRing_5
+  - first:
+      213: -6709337885775113293
+    second: Reel_DashedRing_6
+  - first:
+      213: -8581619748715445402
+    second: Reel_DashedRing_7
+  - first:
+      213: 4076827596620781151
+    second: Reel_DashedRing_8
+  - first:
+      213: -8941316310476143623
+    second: Reel_DashedRing_9
+  - first:
+      213: -4249600335108684197
+    second: Reel_DashedRing_10
+  - first:
+      213: -4964319497445869040
+    second: Reel_DashedRing_11
+  - first:
+      213: 5270224219953947521
+    second: Reel_DashedRing_12
+  - first:
+      213: -1549771819718603693
+    second: Reel_DashedRing_13
+  - first:
+      213: 5809600304300192454
+    second: Reel_DashedRing_14
+  - first:
+      213: -5938935286388720258
+    second: Reel_DashedRing_15
+  - first:
+      213: -2228568137573554029
+    second: Reel_DashedRing_16
+  - first:
+      213: -5123390804088390553
+    second: Reel_DashedRing_17
+  - first:
+      213: 3989864102431937321
+    second: Reel_DashedRing_18
+  - first:
+      213: 12879687038213458
+    second: Reel_DashedRing_19
+  - first:
+      213: 2534972213813021602
+    second: Reel_DashedRing_20
+  - first:
+      213: 3837128748845974958
+    second: Reel_DashedRing_21
+  - first:
+      213: 6516024957992674338
+    second: Reel_DashedRing_22
+  - first:
+      213: 5118788578365637439
+    second: Reel_DashedRing_23
+  - first:
+      213: 4917191424823222189
+    second: Reel_DashedRing_24
+  - first:
+      213: -2360802098824689684
+    second: Reel_DashedRing_25
+  - first:
+      213: -2323793424717959123
+    second: Reel_DashedRing_26
+  - first:
+      213: -6362714941475489167
+    second: Reel_DashedRing_27
+  - first:
+      213: -6525899626489435928
+    second: Reel_DashedRing_28
+  - first:
+      213: -3594583477898348447
+    second: Reel_DashedRing_29
+  - first:
+      213: -2585351122756160218
+    second: Reel_DashedRing_30
+  - first:
+      213: 4686749716135624129
+    second: Reel_DashedRing_31
+  - first:
+      213: -2366812067520649394
+    second: Reel_DashedRing_32
+  - first:
+      213: 1501242619707331125
+    second: Reel_DashedRing_33
+  - first:
+      213: -2763501284767316300
+    second: Reel_DashedRing_34
+  - first:
+      213: -515228823235783057
+    second: Reel_DashedRing_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Reel_DashedRing_0
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 493
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e62f8b708105db80800000000000000
+      internalID: -8370782681057777948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_1
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 500
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24092c6d65a8371f0800000000000000
+      internalID: -1048342182672297918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_2
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 498
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea24f26f6f97b5610800000000000000
+      internalID: 1611015393314292398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_3
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 487
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be63366a42376ed30800000000000000
+      internalID: 4460379082204591851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_4
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 456
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5127f9c70338af90800000000000000
+      internalID: -6942242717045415589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_5
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 478
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37119aa6dda02ff20800000000000000
+      internalID: 3454835810240106867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_6
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 469
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3dd409db4a3e2a0800000000000000
+      internalID: -6709337885775113293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_7
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 428
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663c6505e46f7e880800000000000000
+      internalID: -8581619748715445402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_8
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 444
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f565713691dc39830800000000000000
+      internalID: 4076827596620781151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_9
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 395
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3c9a150301ae380800000000000000
+      internalID: -8941316310476143623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_10
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 414
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b564774b2036605c0800000000000000
+      internalID: -4249600335108684197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_11
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 357
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a713b18b13b1bb0800000000000000
+      internalID: -4964319497445869040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_12
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 378
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183e3055109932940800000000000000
+      internalID: 5270224219953947521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_13
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 317
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c03c2bdba1e7ae0800000000000000
+      internalID: -1549771819718603693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_14
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 340
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c270d832b8df9050800000000000000
+      internalID: 5809600304300192454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 274
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d74c6a2d9a49da0800000000000000
+      internalID: -5938935286388720258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_16
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 298
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398ac2a16198211e0800000000000000
+      internalID: -2228568137573554029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 231
+        width: 12
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76cfec4653f06e8b0800000000000000
+      internalID: -5123390804088390553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_18
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 255
+        width: 12
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923d98f0348de5730800000000000000
+      internalID: 3989864102431937321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_19
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 187
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d1bb2d102cd2000800000000000000
+      internalID: 12879687038213458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_20
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 211
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab8fcf2cc70e2320800000000000000
+      internalID: 2534972213813021602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_21
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 145
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea547606448304530800000000000000
+      internalID: 3837128748845974958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_22
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 168
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224abb80d229d6a50800000000000000
+      internalID: 6516024957992674338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_23
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 107
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f338fcd6717990740800000000000000
+      internalID: 5118788578365637439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_24
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 128
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf5f296c8f5d3440800000000000000
+      internalID: 4917191424823222189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_25
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 73
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7ce8acffebc3fd0800000000000000
+      internalID: -2360802098824689684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_26
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 91
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d203c44313a30cfd0800000000000000
+      internalID: -2323793424717959123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_27
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 45
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a784ac87813b7a0800000000000000
+      internalID: -6362714941475489167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_28
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 60
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e82e3b8dd85f65a0800000000000000
+      internalID: -6525899626489435928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_29
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 23
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 168716c2f597d1ec0800000000000000
+      internalID: -3594583477898348447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_30
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 15
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62536740adcfe1cd0800000000000000
+      internalID: -2585351122756160218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_31
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 34
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd3d6d090eaa0140800000000000000
+      internalID: 4686749716135624129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_32
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 8
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47e259e6f4672fd0800000000000000
+      internalID: -2366812067520649394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_33
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 0
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532155d653c75d410800000000000000
+      internalID: 1501242619707331125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_34
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 0
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6cb11293216a9d0800000000000000
+      internalID: -2763501284767316300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reel_DashedRing_35
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 3
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f661df47d1a89d8f0800000000000000
+      internalID: -515228823235783057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Reel_DashedRing_0: -8370782681057777948
+      Reel_DashedRing_1: -1048342182672297918
+      Reel_DashedRing_10: -4249600335108684197
+      Reel_DashedRing_11: -4964319497445869040
+      Reel_DashedRing_12: 5270224219953947521
+      Reel_DashedRing_13: -1549771819718603693
+      Reel_DashedRing_14: 5809600304300192454
+      Reel_DashedRing_15: -5938935286388720258
+      Reel_DashedRing_16: -2228568137573554029
+      Reel_DashedRing_17: -5123390804088390553
+      Reel_DashedRing_18: 3989864102431937321
+      Reel_DashedRing_19: 12879687038213458
+      Reel_DashedRing_2: 1611015393314292398
+      Reel_DashedRing_20: 2534972213813021602
+      Reel_DashedRing_21: 3837128748845974958
+      Reel_DashedRing_22: 6516024957992674338
+      Reel_DashedRing_23: 5118788578365637439
+      Reel_DashedRing_24: 4917191424823222189
+      Reel_DashedRing_25: -2360802098824689684
+      Reel_DashedRing_26: -2323793424717959123
+      Reel_DashedRing_27: -6362714941475489167
+      Reel_DashedRing_28: -6525899626489435928
+      Reel_DashedRing_29: -3594583477898348447
+      Reel_DashedRing_3: 4460379082204591851
+      Reel_DashedRing_30: -2585351122756160218
+      Reel_DashedRing_31: 4686749716135624129
+      Reel_DashedRing_32: -2366812067520649394
+      Reel_DashedRing_33: 1501242619707331125
+      Reel_DashedRing_34: -2763501284767316300
+      Reel_DashedRing_35: -515228823235783057
+      Reel_DashedRing_4: -6942242717045415589
+      Reel_DashedRing_5: 3454835810240106867
+      Reel_DashedRing_6: -6709337885775113293
+      Reel_DashedRing_7: -8581619748715445402
+      Reel_DashedRing_8: 4076827596620781151
+      Reel_DashedRing_9: -8941316310476143623
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

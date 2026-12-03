@@ -1,12 +1,17 @@
 using System;
 using TMPro;
 using UnityEngine;
+using Works.RYU.Script.EventChannel;
+using Works.RYU.Script.EventChannel.SO;
+using Works.RYU.Script.FSM;
 
 namespace Works.RYU.Script
 {
    public class UIManager : MonoBehaviour
    {
       public static UIManager Instance;
+
+      [SerializeField] private FailReasonEventSO failEvent;
       
       [SerializeField] private TextMeshProUGUI gyroText;
       [SerializeField] private TextMeshProUGUI angleText;
@@ -20,6 +25,33 @@ namespace Works.RYU.Script
             Instance = this;
          else
           Destroy(gameObject);
+      }
+
+      private void OnEnable()
+      {
+         failEvent.OnEventRaised += HandleFailEvent;
+      }
+
+      private void OnDisable()
+      {
+         failEvent.OnEventRaised -= HandleFailEvent;
+      }
+
+      private void HandleFailEvent(FailReason obj)
+      {
+         switch (obj)
+         {
+            case FailReason.CastFail:
+               noticeText.SetText("던지기 실패");
+               break;
+            case FailReason.Escape:
+               noticeText.SetText("물고기 탈출");
+               break;
+            case FailReason.Miss:
+               noticeText.SetText("미스");
+               break;
+               
+         }
       }
 
       public void SetGyroText(float x, float y, float z)

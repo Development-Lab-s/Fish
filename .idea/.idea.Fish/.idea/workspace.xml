@@ -10,7 +10,58 @@
     <configurations />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f6fc7675-f713-499f-8c44-5792bbf9ef6a" name="변경" comment="" />
+    <list default="true" id="f6fc7675-f713-499f-8c44-5792bbf9ef6a" name="변경" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.Fish/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Fish/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/DevLib/ServiceLocator/NullAudioService.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/DevLib/ServiceLocator/NullAudioService.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Settings/UniversalRP.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Settings/UniversalRP.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Fallback.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Fallback.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/UniversalRenderPipelineGlobalSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UniversalRenderPipelineGlobalSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/BK/00_Script/Abstract/AbstractFish.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/BK/00_Script/Abstract/AbstractFish.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Controls.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Controls.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Controls.inputactions" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Controls.inputactions" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Fonts/malgun SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Fonts/malgun SDF.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Fonts/malgunbd SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Fonts/malgunbd SDF.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Scenes/SampleScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Scenes/SampleScene.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Scenes/SonmatUI.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Scenes/SonmatUI.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/FishingController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/FishingController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/StateMachine.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/StateMachine.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/BiteState.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/BiteState.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/CastFailState.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/CastFailState.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/CastState.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/CastState.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/CatchState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/CatchState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/ChargingState.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/ChargingState.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/EscapeState.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/EscapeState.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/FlyingState.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/FlyingState.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/HookedState.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/HookedState.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/IdleState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/IdleState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/LandedState.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/LandedState.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/MissState.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/MissState.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/ReadyState.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/ReadyState.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/ReelingState.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/ReelingState.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/ResultState.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/ResultState.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/WaitBiteState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/WaitBiteState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/PlayerInput/PlayerInputSO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/PlayerInput/PlayerInputSO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/SensorController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/SensorController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/UIManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/UIManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/manifest.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/packages-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/packages-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/EditorSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/EditorSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -24,37 +75,64 @@
     <setting file="file://$PROJECT_DIR$/Assets/Works/BK/00_Script/SO/PlayerSaveSO.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/BK/00_Script/SO/RegionDataSO.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/BK/00_Script/TestFish.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/5a41d6b7189842eca409fd0b1c3e3dcf17bf78/f0/710ecfae/Single.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/EventChannel/GameEventSO.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/EventChannel/GameEventSOGeneric.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/EventChannel/SO/BoolEventSO.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/EventChannel/SO/FailReasonEventSO.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/AbstractGameState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/FishingController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/StateMachine.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/AimingState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/CatchState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/IdleState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/MiniGameState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/WaitBiteState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/ReelMiniGame.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/ReelMiniGameDebug.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/PlayerInput/PlayerInputSO.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/SensorController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/Services/Timer/ITimerService.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/Services/Timer/ServiceTimer.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/UIManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/Vibration.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 7,
-  "fromUser": false
-}]]></component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3LgBSPQe4zCwdIf3xymX78jJIhT" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "cidr.known.project.marker": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "BK",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.lookFeel",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;RYU&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Unity 에디터에 연결.Unity 에디터에 연결">
     <configuration name="유닛 테스트(배치 모드)" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.3.20f1\Editor\Unity.exe" />
@@ -101,6 +179,10 @@
       <option name="presentableId" value="Default" />
       <updated>1793865831193</updated>
       <workItem from="1793865834140" duration="14357000" />
+      <workItem from="1795680999437" duration="12396000" />
+      <workItem from="1795701889483" duration="131000" />
+      <workItem from="1796208806275" duration="3350000" />
+      <workItem from="1796285485378" duration="5268000" />
     </task>
     <servers />
   </component>

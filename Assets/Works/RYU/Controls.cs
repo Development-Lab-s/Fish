@@ -118,6 +118,15 @@ public partial class @Controls: IInputActionCollection2, IDisposable
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": true
+                },
+                {
+                    ""name"": ""Joystick"",
+                    ""type"": ""Value"",
+                    ""id"": ""bdf74853-d650-465c-85b4-d322d9c5cac4"",
+                    ""expectedControlType"": ""Vector2"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
                 }
             ],
             ""bindings"": [
@@ -164,6 +173,17 @@ public partial class @Controls: IInputActionCollection2, IDisposable
                     ""action"": ""Attitude"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""548b5215-463a-4703-a018-bb7fb239fa1f"",
+                    ""path"": ""<Gamepad>/leftStick"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Joystick"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
                 }
             ]
         }
@@ -175,6 +195,7 @@ public partial class @Controls: IInputActionCollection2, IDisposable
         m_Player_Touch = m_Player.FindAction("Touch", throwIfNotFound: true);
         m_Player_Gyro = m_Player.FindAction("Gyro", throwIfNotFound: true);
         m_Player_Attitude = m_Player.FindAction("Attitude", throwIfNotFound: true);
+        m_Player_Joystick = m_Player.FindAction("Joystick", throwIfNotFound: true);
     }
 
     ~@Controls()
@@ -258,6 +279,7 @@ public partial class @Controls: IInputActionCollection2, IDisposable
     private readonly InputAction m_Player_Touch;
     private readonly InputAction m_Player_Gyro;
     private readonly InputAction m_Player_Attitude;
+    private readonly InputAction m_Player_Joystick;
     /// <summary>
     /// Provides access to input actions defined in input action map "Player".
     /// </summary>
@@ -281,6 +303,10 @@ public partial class @Controls: IInputActionCollection2, IDisposable
         /// Provides access to the underlying input action "Player/Attitude".
         /// </summary>
         public InputAction @Attitude => m_Wrapper.m_Player_Attitude;
+        /// <summary>
+        /// Provides access to the underlying input action "Player/Joystick".
+        /// </summary>
+        public InputAction @Joystick => m_Wrapper.m_Player_Joystick;
         /// <summary>
         /// Provides access to the underlying input action map instance.
         /// </summary>
@@ -316,6 +342,9 @@ public partial class @Controls: IInputActionCollection2, IDisposable
             @Attitude.started += instance.OnAttitude;
             @Attitude.performed += instance.OnAttitude;
             @Attitude.canceled += instance.OnAttitude;
+            @Joystick.started += instance.OnJoystick;
+            @Joystick.performed += instance.OnJoystick;
+            @Joystick.canceled += instance.OnJoystick;
         }
 
         /// <summary>
@@ -336,6 +365,9 @@ public partial class @Controls: IInputActionCollection2, IDisposable
             @Attitude.started -= instance.OnAttitude;
             @Attitude.performed -= instance.OnAttitude;
             @Attitude.canceled -= instance.OnAttitude;
+            @Joystick.started -= instance.OnJoystick;
+            @Joystick.performed -= instance.OnJoystick;
+            @Joystick.canceled -= instance.OnJoystick;
         }
 
         /// <summary>
@@ -397,5 +429,12 @@ public partial class @Controls: IInputActionCollection2, IDisposable
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
         void OnAttitude(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "Joystick" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnJoystick(InputAction.CallbackContext context);
     }
 }

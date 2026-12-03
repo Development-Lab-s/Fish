@@ -107,3 +107,6 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# MediaPipe Unity Plugin tarball (290MB, download from GitHub release v0.16.3)
+/[Pp]ackages/com.github.homuler.mediapipe-*.tgz

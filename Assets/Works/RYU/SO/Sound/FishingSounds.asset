@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb618f0b5a7bf1f4cb8cc7cb505fba8f, type: 3}
+  m_Name: FishingSounds
+  m_EditorClassIdentifier: Assembly-CSharp::Works.RYU.Script.Sound.FishingSoundsSO
+  <Ready>k__BackingField: {fileID: 11400000, guid: 585190f2eeed9a4489c07d627489f792, type: 2}
+  <Cast>k__BackingField: {fileID: 11400000, guid: 41d9fa33e9cabba4483a7d63e1a98bf6, type: 2}
+  <Land>k__BackingField: {fileID: 11400000, guid: d872f08fc0a9ceb45b7ffdfa350d63a2, type: 2}
+  <Bite>k__BackingField: {fileID: 11400000, guid: c1c5ffb3500749845a4a154fc856c97e, type: 2}
+  <Catch>k__BackingField: {fileID: 11400000, guid: 011ea3427d4411644a12f3a2f4009ff9, type: 2}
+  <Lost>k__BackingField: {fileID: 11400000, guid: 4e0faf22bb165924da73063ac8ace5ac, type: 2}
+  <ReelGreen>k__BackingField: {fileID: 11400000, guid: 243b6f4841a7a124ba9fe8286bbfc06e, type: 2}
+  <ReelRed>k__BackingField: {fileID: 11400000, guid: 3db7b9de041b69e44beb378552f57fe6, type: 2}
+  <Drag>k__BackingField: {fileID: 11400000, guid: f6eb8e4eb6173f94498c5ec5034cd5d2, type: 2}
+  <Water>k__BackingField: {fileID: 11400000, guid: f2317566ab24a074793ce38750c1956a, type: 2}
+  birds:
+  - {fileID: 11400000, guid: c4da7030b23f3d64bb41d102062d9804, type: 2}
+  - {fileID: 11400000, guid: e36825b2ae0141e489b19435edde6f4c, type: 2}
+  - {fileID: 11400000, guid: 54098aea4c9bdcb4e9fdf8ba58ec5425, type: 2}
+  - {fileID: 11400000, guid: 7aef8cfc56c71f948ac36435e534c52d, type: 2}

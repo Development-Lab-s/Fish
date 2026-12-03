@@ -5,20 +5,17 @@ namespace Works.RYU.Script.FSM
     public enum State
     {
         Idle,
-        Ready,
-        Charging,
-        CastFail,
-        Cast,
-        Flying,
-        Landed,
+        Aiming,
         WaitBite,
-        Bite,
+        MiniGame,
+        Catch
+    }
+
+    public enum FailReason
+    {
+        CastFail,
         Miss,
-        Hooked,
-        Reeling,
-        Escape,
-        Catch,
-        Result
+        Escape
     }
     
     public class StateMachine
