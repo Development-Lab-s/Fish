@@ -8,6 +8,7 @@ namespace Works.RYU.Script.FSM
         Aiming,
         WaitBite,
         MiniGame,
+        Yank,
         Catch
     }
 
@@ -15,7 +16,9 @@ namespace Works.RYU.Script.FSM
     {
         CastFail,
         Miss,
-        Escape
+        Escape,
+        EarlyStrike,
+        YankFail
     }
     
     public class StateMachine

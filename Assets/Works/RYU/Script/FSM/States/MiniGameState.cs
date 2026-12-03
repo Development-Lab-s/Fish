@@ -3,7 +3,7 @@ namespace Works.RYU.Script.FSM.States
 
     public class MiniGameState : AbstractGameState
     {
-        private static readonly long[] LostPattern = { 200, 100, 200 };   // 놓침: 웅-웅
+        public static readonly long[] LostPattern = { 200, 100, 200 };   // 놓침: 웅-웅 (YankState도 씀)
 
         public MiniGameState(StateMachine stateMachine, FishingController owner) : base(stateMachine, owner)
         {
@@ -18,7 +18,7 @@ namespace Works.RYU.Script.FSM.States
         private void HandleResult(bool obj)
         {
             if(obj)
-                StateMachine.ChangeState(State.Catch);
+                StateMachine.ChangeState(State.Yank);
             else
             {
                 Vibration.VibratePattern(LostPattern);

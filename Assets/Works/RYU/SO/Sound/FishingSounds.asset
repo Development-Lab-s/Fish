@@ -16,6 +16,9 @@ MonoBehaviour:
   <Cast>k__BackingField: {fileID: 11400000, guid: 41d9fa33e9cabba4483a7d63e1a98bf6, type: 2}
   <Land>k__BackingField: {fileID: 11400000, guid: d872f08fc0a9ceb45b7ffdfa350d63a2, type: 2}
   <Bite>k__BackingField: {fileID: 11400000, guid: c1c5ffb3500749845a4a154fc856c97e, type: 2}
+  <Early>k__BackingField: {fileID: 11400000, guid: 7b0b406747be66d4995025458548644e, type: 2}
+  <Hook>k__BackingField: {fileID: 11400000, guid: 63d7a3ceca0ee6048ab5bf21b46dd129, type: 2}
+  <Yank>k__BackingField: {fileID: 11400000, guid: a7a387e64d7cf2545a1b331f44c429c3, type: 2}
   <Catch>k__BackingField: {fileID: 11400000, guid: 011ea3427d4411644a12f3a2f4009ff9, type: 2}
   <Lost>k__BackingField: {fileID: 11400000, guid: 4e0faf22bb165924da73063ac8ace5ac, type: 2}
   <ReelGreen>k__BackingField: {fileID: 11400000, guid: 243b6f4841a7a124ba9fe8286bbfc06e, type: 2}

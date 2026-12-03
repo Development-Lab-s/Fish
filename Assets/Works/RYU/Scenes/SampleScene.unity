@@ -1397,6 +1397,8 @@ MonoBehaviour:
   <ChargeTime>k__BackingField: 2
   <ReadyDelay>k__BackingField: 0.5
   <SwingAngle>k__BackingField: 20
+  <StrikeAngle>k__BackingField: 16
+  <YankAngle>k__BackingField: 30
   <CastEvent>k__BackingField: {fileID: 11400000, guid: 8e9ae0f8a61969c4dac3b601ec0b034a, type: 2}
   <FailedEvent>k__BackingField: {fileID: 11400000, guid: 5823653e932b96f47860dad959c3a52a, type: 2}
   <StartEvent>k__BackingField: {fileID: 11400000, guid: 8b0ceb6766dfe5f44833cf88a277667a, type: 2}

@@ -48,7 +48,13 @@ namespace Works.RYU.Script
                noticeText.SetText("물고기 탈출");
                break;
             case FailReason.Miss:
-               noticeText.SetText("미스");
+               noticeText.SetText("놓쳤어! 큰 진동이 오면 바로 폰을 확 들어");
+               break;
+            case FailReason.EarlyStrike:
+               noticeText.SetText("빈 바늘… 너무 일찍 챘어! 크게 \"쿵\" 올 때까지 기다려");
+               break;
+            case FailReason.YankFail:
+               noticeText.SetText("타이밍을 놓쳤어. 엄청 큰 진동이 오면 바로 뒤로 제쳐!");
                break;
                
          }

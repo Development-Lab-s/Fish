@@ -17,6 +17,8 @@ namespace Works.RYU.Script.FSM
         [field: SerializeField] public float ChargeTime { get; private set; } = 2f;
         [field: SerializeField] public float ReadyDelay { get; private set; } = 0.5f;  // 차징 시작 후 이만큼 지나면 진동 → 그 뒤에 던질 수 있음
         [field: SerializeField] public float SwingAngle { get; private set; } = 20f;   // 최고점에서 이만큼 휘둘러야 던져짐
+        [field: SerializeField] public float StrikeAngle { get; private set; } = 16f;  // 챔질: 0.3초 안에 이만큼 들어 올림
+        [field: SerializeField] public float YankAngle { get; private set; } = 30f;    // 끌어올리기: 이만큼 뒤로 제침
         
         [field:SerializeField] public GameEventSO CastEvent { get; private set; }
         [field:SerializeField] public FailReasonEventSO FailedEvent { get; private set; }
@@ -44,6 +46,7 @@ namespace Works.RYU.Script.FSM
             _stateMachine.Add(State.Aiming, new AimingState(_stateMachine, this));
             _stateMachine.Add(State.WaitBite, new WaitBiteState(_stateMachine, this));
             _stateMachine.Add(State.MiniGame, new MiniGameState(_stateMachine, this));
+            _stateMachine.Add(State.Yank, new YankState(_stateMachine, this));
             _stateMachine.Add(State.Catch, new CatchState(_stateMachine, this));
 
             _stateMachine.Init(State.Idle);

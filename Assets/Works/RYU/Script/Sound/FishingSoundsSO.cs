@@ -11,6 +11,9 @@ namespace Works.RYU.Script.Sound
         [field: SerializeField] public SoundClipSO Cast { get; private set; }       // 휙 + 줄 풀림
         [field: SerializeField] public SoundClipSO Land { get; private set; }       // 풍덩
         [field: SerializeField] public SoundClipSO Bite { get; private set; }       // 입질 쿵
+        [field: SerializeField] public SoundClipSO Early { get; private set; }      // 너무 일찍 챔 (빈 바늘)
+        [field: SerializeField] public SoundClipSO Hook { get; private set; }       // 챔질 성공 끼익
+        [field: SerializeField] public SoundClipSO Yank { get; private set; }       // 끌어올리기 신호
         [field: SerializeField] public SoundClipSO Catch { get; private set; }      // 첨벙 + 띠리링
         [field: SerializeField] public SoundClipSO Lost { get; private set; }       // 놓침
         [field: SerializeField] public SoundClipSO ReelGreen { get; private set; }  // 릴 딱

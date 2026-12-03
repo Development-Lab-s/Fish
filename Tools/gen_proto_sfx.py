@@ -127,6 +127,11 @@ if __name__ == "__main__":
     make("lost", 0.55,
          lambda b: tone(b, 300, .25, "triangle", .12, 0, -140),
          lambda b: tone(b, 200, .3, "triangle", .1, .2, -80))
+    make("early", 0.24, lambda b: tone(b, 520, .2, "sine", .08, 0, -320))          # 너무 일찍 챔
+    make("hook", 0.24,
+         lambda b: tone(b, 420, .12, "sawtooth", .05, 0, -120),                   # creak
+         lambda b: tone(b, 380, .1, "sawtooth", .04, .09, -90))
+    make("yank", 0.54, lambda b: tone(b, 240, .5, "sawtooth", .14, 0, 260))
 
     # 드랙 '지이익': 빨강으로 감을 때 dragSound(0.6) → 대역 1300+0.6*2600 Hz, 게인 0.32*0.6
     save("drag_loop", loop(2.0, "bandpass", 1300 + 0.6 * 2600, 6, 0.32 * 0.6))
