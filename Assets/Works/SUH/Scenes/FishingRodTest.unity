@@ -119,52 +119,19 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1 &205850464
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 205850466}
-  - component: {fileID: 205850465}
-  m_Layer: 0
-  m_Name: RodTestDriver
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
 --- !u!114 &205850465
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 205850464}
+  m_GameObject: {fileID: 1895441500}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0270cfc4970bf0c46b3f605d673b67a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Works.SUH._Scripts.Rod.RodTestDriver
-  rod: {fileID: 40405131439877660}
   chargeTime: 1.2
---- !u!4 &205850466
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 205850464}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &705507993
 GameObject:
   m_ObjectHideFlags: 0
@@ -262,56 +229,23 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
---- !u!1 &1153410331
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1153410333}
-  - component: {fileID: 1153410332}
-  m_Layer: 0
-  m_Name: RyuFishingEventBridge
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
 --- !u!114 &1153410332
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1153410331}
+  m_GameObject: {fileID: 1895441500}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: cdb0075ccd2e97346b86e15b963a5dcf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Works.SUH._Scripts.Rod.RyuFishingEventBridge
-  rod: {fileID: 40405131439877660}
   castEvent: {fileID: 11400000, guid: 8e9ae0f8a61969c4dac3b601ec0b034a, type: 2}
   startEvent: {fileID: 11400000, guid: 8b0ceb6766dfe5f44833cf88a277667a, type: 2}
   catchEvent: {fileID: 11400000, guid: a54871ccbb994cc4ab11c1aa985f5799, type: 2}
   resultEvent: {fileID: 11400000, guid: 80b4375b8c6b41d4aa1fbf70092d504b, type: 2}
   failEvent: {fileID: 11400000, guid: 5823653e932b96f47860dad959c3a52a, type: 2}
---- !u!4 &1153410333
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1153410331}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1548568372
 GameObject:
   m_ObjectHideFlags: 0
@@ -501,6 +435,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1895441501}
+  - component: {fileID: 205850465}
+  - component: {fileID: 1153410332}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -867,5 +803,3 @@ SceneRoots:
   - {fileID: 1701028353}
   - {fileID: 1895441501}
   - {fileID: 7564429525190211533}
-  - {fileID: 205850466}
-  - {fileID: 1153410333}

@@ -2,23 +2,27 @@ using UnityEngine;
 using Works.RYU.Script.EventChannel;
 using Works.RYU.Script.EventChannel.SO;
 using Works.RYU.Script.FSM;
+using Works.SUH._Scripts.Rod.Interface;
 
 namespace Works.SUH._Scripts.Rod
 {
     public sealed class RyuFishingEventBridge : MonoBehaviour
     {
-        [SerializeField] private FishingRod rod;
         [SerializeField] private GameEventSO castEvent;
         [SerializeField] private GameEventSO startEvent;
         [SerializeField] private GameEventSO catchEvent;
         [SerializeField] private BoolEventSO resultEvent;
         [SerializeField] private FailReasonEventSO failEvent;
 
+        private IFishingRod _rod;
+
+        private void Awake() => _rod = GetComponentInChildren<IFishingRod>();
+
         private void OnEnable()
         {
             castEvent.OnEventRaised += HandleCast;
-            startEvent.OnEventRaised += rod.HookSet;
-            catchEvent.OnEventRaised += rod.Yank;
+            startEvent.OnEventRaised += _rod.HookSet;
+            catchEvent.OnEventRaised += _rod.Yank;
             resultEvent.OnEventRaised += HandleResult;
             failEvent.OnEventRaised += HandleFail;
         }
@@ -26,17 +30,17 @@ namespace Works.SUH._Scripts.Rod
         private void OnDisable()
         {
             castEvent.OnEventRaised -= HandleCast;
-            startEvent.OnEventRaised -= rod.HookSet;
-            catchEvent.OnEventRaised -= rod.Yank;
+            startEvent.OnEventRaised -= _rod.HookSet;
+            catchEvent.OnEventRaised -= _rod.Yank;
             resultEvent.OnEventRaised -= HandleResult;
             failEvent.OnEventRaised -= HandleFail;
         }
 
-        private void HandleCast() => rod.Cast(1f);
+        private void HandleCast() => _rod.Cast(1f);
 
         private void HandleResult(bool success)
         {
-            if (success) rod.Tension();
+            if (success) _rod.Tension();
         }
 
         private void HandleFail(FailReason reason)
@@ -45,11 +49,11 @@ namespace Works.SUH._Scripts.Rod
             {
                 case FailReason.Miss:
                 case FailReason.EarlyStrike:
-                    rod.Yank();
+                    _rod.Yank();
                     break;
                 case FailReason.Escape:
                 case FailReason.YankFail:
-                    rod.Snap();
+                    _rod.Snap();
                     break;
             }
         }

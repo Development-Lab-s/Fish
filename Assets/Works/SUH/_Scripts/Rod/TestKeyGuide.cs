@@ -43,9 +43,16 @@ namespace Works.SUH._Scripts.Rod
         private LookAroundCamera _look;
         private GUIStyle _style;
         private GUIStyle _boxStyle;
+        private GUIContent _lookGuide;
+        private GUIContent _noclipGuide;
         private bool _visible = true;
 
-        private void Awake() => _look = GetComponent<LookAroundCamera>();
+        private void Awake()
+        {
+            _look = GetComponent<LookAroundCamera>();
+            _lookGuide = new GUIContent(RodKeys + LookKeys + string.Format(CommonKeys, "꺼짐"));
+            _noclipGuide = new GUIContent(RodKeys + NoclipKeys + string.Format(CommonKeys, "<color=#7CFC7C>켜짐</color>"));
+        }
 
         private void Update()
         {
@@ -67,16 +74,15 @@ namespace Works.SUH._Scripts.Rod
                 return;
             }
 
-            string text = RodKeys + (_look.IsNoclip ? NoclipKeys : LookKeys)
-                          + string.Format(CommonKeys, _look.IsNoclip ? "<color=#7CFC7C>켜짐</color>" : "꺼짐");
-            Vector2 size = _style.CalcSize(new GUIContent(text));
+            GUIContent guide = _look.IsNoclip ? _noclipGuide : _lookGuide;
+            Vector2 size = _style.CalcSize(guide);
             Rect area = new Rect(12f, 12f, size.x + 28f, size.y + 20f);
 
             Color previous = GUI.color;
             GUI.color = new Color(0f, 0f, 0f, 0.55f);
             GUI.Box(area, GUIContent.none, _boxStyle);
             GUI.color = previous;
-            GUI.Label(new Rect(area.x + 14f, area.y + 10f, size.x, size.y), text, _style);
+            GUI.Label(new Rect(area.x + 14f, area.y + 10f, size.x, size.y), guide, _style);
         }
 
         private GUIStyle CreateStyle() => new GUIStyle(GUI.skin.label)

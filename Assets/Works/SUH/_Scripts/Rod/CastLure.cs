@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using Works.SUH._Scripts.Rod.Data;
 
 namespace Works.SUH._Scripts.Rod
 {
@@ -41,39 +42,48 @@ namespace Works.SUH._Scripts.Rod
 
             Vector3 delta = target - from;
             _launchVelocity = delta / flightTime;
-            _launchVelocity.y = (delta.y + 0.5f * data.Gravity * flightTime * flightTime) / flightTime;
+            _launchVelocity.y = (delta.y + 0.5f * data.gravity * flightTime * flightTime) / flightTime;
 
             transform.position = from;
             _phase = Phase.Flying;
             gameObject.SetActive(true);
         }
 
-        public void Tug(float depth) => _tug = Mathf.Max(_tug, depth);
-
-        public void Hook()
+        public bool TryTug(float depth)
         {
-            if (_phase != Phase.Floating) return;
+            if (_phase != Phase.Floating) return false;
 
-            _hooked = true;
-            _anchor = transform.position;
-            _swimSeed = UnityEngine.Random.value * 100f;
-            _phase = Phase.Hooked;
+            _tug = Mathf.Max(_tug, depth);
+            return true;
         }
 
-        public void Reel(bool on, bool yank = false)
+        public bool TryHook()
         {
-            if (_phase == Phase.Hidden || _phase == Phase.Flying) return;
+            if (_phase != Phase.Floating) return false;
 
+            _hooked = true;
+            _swimSeed = UnityEngine.Random.value * 100f;
+            _anchor = transform.position - SwimOffset();
+            _phase = Phase.Hooked;
+            return true;
+        }
+
+        public bool TryReel(bool on, bool yank = false)
+        {
             if (on)
             {
-                _reelSpeed = yank ? data.YankSpeed : data.ReelSpeed;
+                if (_phase == Phase.Hidden || _phase == Phase.Flying) return false;
+
+                _reelSpeed = yank ? data.yankSpeed : data.reelSpeed;
                 _phase = Phase.Reeling;
-                return;
+                return true;
             }
 
-            if (_phase != Phase.Reeling) return;
-            _anchor = transform.position;
+            if (_phase != Phase.Reeling) return false;
+
+            _anchor = transform.position - (_hooked ? SwimOffset() : Vector3.zero);
             _phase = _hooked ? Phase.Hooked : Phase.Floating;
+            return true;
         }
 
         public void Hide()
@@ -84,7 +94,7 @@ namespace Works.SUH._Scripts.Rod
 
         public void Tick(float deltaTime, Vector3 tip)
         {
-            _tug = Mathf.Lerp(_tug, 0f, 1f - Mathf.Exp(-data.TugRecovery * deltaTime));
+            _tug = Mathf.Lerp(_tug, 0f, 1f - Mathf.Exp(-data.tugRecovery * deltaTime));
 
             switch (_phase)
             {
@@ -106,7 +116,7 @@ namespace Works.SUH._Scripts.Rod
             if (_elapsed < _flightTime)
             {
                 transform.position = _launchPoint + _launchVelocity * _elapsed
-                                     + 0.5f * data.Gravity * _elapsed * _elapsed * Vector3.down;
+                                     + 0.5f * data.gravity * _elapsed * _elapsed * Vector3.down;
                 return;
             }
 
@@ -119,24 +129,31 @@ namespace Works.SUH._Scripts.Rod
 
         private void TickFloat()
         {
-            float bob = Mathf.Sin(Time.time * data.BobFrequency * Mathf.PI * 2f) * data.BobAmplitude;
+            float bob = Mathf.Sin(Time.time * data.bobFrequency * Mathf.PI * 2f) * data.bobAmplitude;
             transform.position = new Vector3(_anchor.x, _waterY + bob - _tug, _anchor.z);
         }
 
         private void TickHooked()
         {
-            float time = Time.time * data.SwimSpeed + _swimSeed;
-            float sideX = (Mathf.PerlinNoise(time, 0f) - 0.5f) * 2f * data.SwimRadius;
-            float sideZ = (Mathf.PerlinNoise(0f, time) - 0.5f) * data.SwimRadius;
-            transform.position = new Vector3(_anchor.x + sideX, _waterY - data.HookedDepth - _tug, _anchor.z + sideZ);
+            Vector3 position = _anchor + SwimOffset();
+            position.y = _waterY - data.hookedDepth - _tug;
+            transform.position = position;
+        }
+
+        private Vector3 SwimOffset()
+        {
+            float time = Time.time * data.swimSpeed + _swimSeed;
+            float x = (Mathf.PerlinNoise(time, 0f) - 0.5f) * 2f * data.swimRadius;
+            float z = (Mathf.PerlinNoise(0f, time) - 0.5f) * data.swimRadius;
+            return new Vector3(x, 0f, z);
         }
 
         private void TickReel(float deltaTime, Vector3 tip)
         {
             Vector3 next = Vector3.MoveTowards(transform.position, tip, _reelSpeed * deltaTime);
             Vector2 flat = new Vector2(next.x - tip.x, next.z - tip.z);
-            if (flat.sqrMagnitude > data.StowDistance * data.StowDistance)
-                next.y = _hooked ? _waterY - data.HookedDepth * 0.5f : _waterY;
+            if (flat.sqrMagnitude > data.stowDistance * data.stowDistance)
+                next.y = _hooked ? _waterY - data.hookedDepth * 0.5f : _waterY;
 
             transform.position = next;
             if ((next - tip).sqrMagnitude > ReturnDistanceSqr) return;

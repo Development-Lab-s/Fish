@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2f8505b19b41854b876ae080bc80031, type: 3}
+  m_Name: CastLineData
+  m_EditorClassIdentifier: Assembly-CSharp::Works.SUH._Scripts.Rod.Data.CastLineSO
+  <minCastDistance>k__BackingField: 6
+  <maxCastDistance>k__BackingField: 24
+  <minFlightTime>k__BackingField: 0.55
+  <flightTimePerMeter>k__BackingField: 0.045
+  <gravity>k__BackingField: 9.81
+  <bobAmplitude>k__BackingField: 0.025
+  <bobFrequency>k__BackingField: 1.6
+  <nibbleDepth>k__BackingField: 0.08
+  <biteDepth>k__BackingField: 0.35
+  <tugRecovery>k__BackingField: 5
+  <hookedDepth>k__BackingField: 0.6
+  <swimRadius>k__BackingField: 2.5
+  <swimSpeed>k__BackingField: 0.6
+  <reelSpeed>k__BackingField: 5
+  <yankSpeed>k__BackingField: 22
+  <stowDistance>k__BackingField: 1.2
+  <flightSag>k__BackingField: 0.02
+  <slackSag>k__BackingField: 0.12
+  <tautSag>k__BackingField: 0.004
+  <sagSharpness>k__BackingField: 6
+  <segmentLength>k__BackingField: 0.6
+  <minSegments>k__BackingField: 6
+  <maxSegments>k__BackingField: 32

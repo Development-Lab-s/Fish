@@ -1,9 +1,11 @@
 using System;
 using UnityEngine;
+using Works.SUH._Scripts.Rod.Data;
+using Works.SUH._Scripts.Rod.Interface;
 
 namespace Works.SUH._Scripts.Rod
 {
-    public sealed class FishingRod : MonoBehaviour
+    public sealed class FishingRod : MonoBehaviour, IFishingRod
     {
         private static readonly Vector3 CollapsedScale = Vector3.one * 0.0001f;
 
@@ -74,57 +76,52 @@ namespace Works.SUH._Scripts.Rod
             direction.Normalize();
 
             Vector3 from = tip.position;
-            float distance = Mathf.Lerp(data.MinCastDistance, data.MaxCastDistance, _castPower);
+            float distance = Mathf.Lerp(data.minCastDistance, data.maxCastDistance, _castPower);
             Vector3 target = from + direction * distance;
             target.y = water.position.y;
-            float flightTime = Mathf.Max(data.MinFlightTime, distance * data.FlightTimePerMeter);
+            float flightTime = Mathf.Max(data.minFlightTime, distance * data.flightTimePerMeter);
 
             lure.Launch(from, target, flightTime, water.position.y);
-            line.Show(from, from, data.FlightSag);
+            line.Show(from, from, data.flightSag);
         }
 
         public void Nibble()
         {
-            if (!lure.IsOut || lure.IsTaut) return;
-            lure.Tug(data.NibbleDepth);
+            if (!lure.TryTug(data.nibbleDepth)) return;
             _animator.Play(RodPose.Nibble);
         }
 
         public void Bite()
         {
-            if (!lure.IsOut || lure.IsTaut) return;
-            lure.Tug(data.BiteDepth);
+            if (!lure.TryTug(data.biteDepth)) return;
             _animator.Play(RodPose.Bite);
         }
 
         public void HookSet()
         {
-            if (!lure.IsOut) return;
-            lure.Hook();
-            line.SetSlack(data.TautSag);
+            if (!lure.TryHook()) return;
+            line.SetSlack(data.tautSag);
             _animator.Play(RodPose.HookSet);
         }
 
         public void Tension()
         {
             if (!lure.IsOut) return;
-            line.SetSlack(data.TautSag);
+            line.SetSlack(data.tautSag);
             _animator.Play(RodPose.Tension);
         }
 
         public void Reel(bool on)
         {
-            if (!lure.IsOut) return;
-            lure.Reel(on);
-            line.SetSlack(on || lure.IsTaut ? data.TautSag : data.SlackSag);
+            if (!lure.TryReel(on)) return;
+            line.SetSlack(on || lure.IsTaut ? data.tautSag : data.slackSag);
             _animator.Play(on ? RodPose.Pumping : lure.IsTaut ? RodPose.Fight : RodPose.WaitBite);
         }
 
         public void Yank()
         {
-            if (!lure.IsOut) return;
-            lure.Reel(true, true);
-            line.SetSlack(data.TautSag);
+            if (!lure.TryReel(true, true)) return;
+            line.SetSlack(data.tautSag);
             _animator.Play(RodPose.Yank);
         }
 
@@ -139,7 +136,7 @@ namespace Works.SUH._Scripts.Rod
 
         private void HandleLanded()
         {
-            line.SetSlack(data.SlackSag);
+            line.SetSlack(data.slackSag);
             OnLanded?.Invoke();
         }
 

@@ -1,4 +1,5 @@
 using UnityEngine;
+using Works.SUH._Scripts.Rod.Data;
 
 namespace Works.SUH._Scripts.Rod
 {
@@ -24,7 +25,7 @@ namespace Works.SUH._Scripts.Rod
             _line.useWorldSpace = true;
             _line.positionCount = 0;
             _line.enabled = false;
-            _points = new Vector3[data.MaxSegments + 1];
+            _points = new Vector3[data.maxSegments + 1];
         }
 
         public void Show(Vector3 start, Vector3 end, float sagRatio)
@@ -49,7 +50,7 @@ namespace Works.SUH._Scripts.Rod
         public void Draw(Vector3 start, Vector3 end, float deltaTime)
         {
             float length = Vector3.Distance(start, end);
-            float blend = 1f - Mathf.Exp(-data.SagSharpness * deltaTime);
+            float blend = 1f - Mathf.Exp(-data.sagSharpness * deltaTime);
             _sag = Mathf.Lerp(_sag, length * _sagRatio, blend);
 
             bool moved = (start - _lastStart).sqrMagnitude > MoveThresholdSqr
@@ -60,7 +61,7 @@ namespace Works.SUH._Scripts.Rod
             _lastEnd = end;
             _lastSag = _sag;
 
-            int segments = Mathf.Clamp(Mathf.CeilToInt(length / data.SegmentLength), data.MinSegments, data.MaxSegments);
+            int segments = Mathf.Clamp(Mathf.CeilToInt(length / data.segmentLength), data.minSegments, data.maxSegments);
             Vector3 control = (start + end) * 0.5f;
             control.y = Mathf.Max(control.y - _sag * 2f, _floorY * 2f - (start.y + end.y) * 0.5f);
 
