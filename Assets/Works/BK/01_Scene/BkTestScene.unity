@@ -982,9 +982,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc658ae279901b94993f57b38ad9e090, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TestSpwanFish
-  prefabs:
-  - {fileID: 3989676491676708285, guid: 680fdf939fba77f4dbaee45e7fdbb6f0, type: 3}
-  - {fileID: 3989676491676708285, guid: 16c3ec1b0c71e8f4580d7517ba63f0a6, type: 3}
+  fishes:
+  - {fileID: 11400000, guid: e5a379a4a85ffde458984278d5071220, type: 2}
+  - {fileID: 11400000, guid: c4ae1fc758467fe4eaea4a1496f2cbac, type: 2}
   _text: {fileID: 1419913911}
   playerSave: {fileID: 11400000, guid: de833cbbd56f56d48a4ec1f6af4e638e, type: 2}
 --- !u!1 &1977723104
