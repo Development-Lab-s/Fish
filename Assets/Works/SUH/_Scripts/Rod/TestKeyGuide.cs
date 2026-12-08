@@ -9,7 +9,8 @@ namespace Works.SUH._Scripts.Rod
 
         private const string RodKeys =
             "<b>낚싯대</b>\n" +
-            "Space 꾹 → 떼기   캐스팅 (오래 누를수록 멀리)\n" +
+            "Space 꾹   뒤로 젖히며 힘 모으기\n" +
+            "Space 떼기   캐스팅 (오래 누를수록 멀리)\n" +
             "N   톡톡 입질\n" +
             "B   큰 입질\n" +
             "H   챔질 → 파이트\n" +

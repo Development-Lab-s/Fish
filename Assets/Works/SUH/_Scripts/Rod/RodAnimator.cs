@@ -13,7 +13,19 @@ namespace Works.SUH._Scripts.Rod
 
         public RodAnimator(Animator animator) => _animator = animator;
 
-        public void Play(RodPose pose) => _animator.CrossFadeInFixedTime(PoseHashes[(int)pose], FadeTime);
+        public void Play(RodPose pose)
+        {
+            _animator.speed = 1f;
+            _animator.CrossFadeInFixedTime(PoseHashes[(int)pose], FadeTime);
+        }
+
+        public void Hold(RodPose pose, float normalizedTime)
+        {
+            _animator.speed = 0f;
+            _animator.Play(PoseHashes[(int)pose], 0, normalizedTime);
+        }
+
+        public void Resume() => _animator.speed = 1f;
 
         private static int[] CreateHashes()
         {

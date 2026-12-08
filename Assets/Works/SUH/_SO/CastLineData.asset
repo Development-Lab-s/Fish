@@ -17,6 +17,9 @@ MonoBehaviour:
   <minFlightTime>k__BackingField: 0.55
   <flightTimePerMeter>k__BackingField: 0.045
   <gravity>k__BackingField: 9.81
+  <windUpTime>k__BackingField: 0.3
+  <chargeShake>k__BackingField: 0.008
+  <chargeShakeFrequency>k__BackingField: 38
   <bobAmplitude>k__BackingField: 0.025
   <bobFrequency>k__BackingField: 1.6
   <nibbleDepth>k__BackingField: 0.08

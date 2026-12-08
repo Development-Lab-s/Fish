@@ -19,6 +19,7 @@ namespace Works.SUH._Scripts.Rod
         private RodAnimator _animator;
         private float _castPower;
         private bool _castPending;
+        private bool _charging;
 
         public event Action OnLanded;
         public event Action OnReturned;
@@ -57,13 +58,28 @@ namespace Works.SUH._Scripts.Rod
                 line.Draw(tipPosition, lure.Eye, deltaTime);
         }
 
+        public void Charge(float power)
+        {
+            if (IsLineOut) return;
+
+            _castPower = Mathf.Clamp01(power);
+            _charging = true;
+
+            float windUp = 1f - (1f - _castPower) * (1f - _castPower);
+            float shake = _castPower >= 1f ? Mathf.Sin(Time.time * data.chargeShakeFrequency) * data.chargeShake : 0f;
+            _animator.Hold(RodPose.Cast, windUp * data.windUpTime + shake);
+        }
+
         public void Cast(float power)
         {
             if (IsLineOut) return;
 
             _castPower = Mathf.Clamp01(power);
             _castPending = true;
-            _animator.Play(RodPose.Cast);
+
+            if (_charging) _animator.Resume();
+            else _animator.Play(RodPose.Cast);
+            _charging = false;
         }
 
         public void ReleaseLine()

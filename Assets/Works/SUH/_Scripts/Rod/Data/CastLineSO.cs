@@ -11,6 +11,10 @@ namespace Works.SUH._Scripts.Rod.Data
         [field: SerializeField] public float flightTimePerMeter { get; private set; } = 0.045f;
         [field: SerializeField] public float gravity { get; private set; } = 9.81f;
 
+        [field: SerializeField] public float windUpTime { get; private set; } = 0.3f;
+        [field: SerializeField] public float chargeShake { get; private set; } = 0.008f;
+        [field: SerializeField] public float chargeShakeFrequency { get; private set; } = 38f;
+
         [field: SerializeField] public float bobAmplitude { get; private set; } = 0.025f;
         [field: SerializeField] public float bobFrequency { get; private set; } = 1.6f;
         [field: SerializeField] public float nibbleDepth { get; private set; } = 0.08f;
