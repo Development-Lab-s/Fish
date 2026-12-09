@@ -3,7 +3,6 @@ using Works.RYU.Script.MiniGame.Rod;
 
 namespace Works.RYU.Script.MiniGame
 {
-    // 판정 규칙: "회전 방향이 줄을 고르고, 그 줄에서 기준선 위 띠 색이 결과를 정한다."
     public class ReelJudge
     {
         // 1도당 게이지 변화. 초록에서 한 바퀴 = -21.6, 빨강에서 한 바퀴 = +7.2
@@ -19,20 +18,17 @@ namespace Works.RYU.Script.MiniGame
         {
             if (rotation == 0f) return 0f;
 
-            ReelDirection dir = rotation > 0f ? ReelDirection.Clockwise : ReelDirection.CounterClockwise;
             float amount = System.Math.Abs(rotation);
-            ReelLane lane = board.LaneFor(dir);
-            bool wrongDir = lane == null;   // 이 방향으로 흐르는 줄이 없음 = 반대로 돌리는 중
             float delta = 0f;
 
             foreach (ReferencePoint r in board.References)
             {
-                ReelBand band = wrongDir ? board.AnyBandAt(r.Position) : lane.BandAt(r.Position, board.Loop);
+                ReelBand band = board.AnyBandAt(r.Position);
                 if (band == null) continue;
 
-                if (band.Color == BandColor.Green && !wrongDir)
+                if (band.Color == BandColor.Green)
                     delta -= amount * GreenRate * _rod.GreenMultiplier;
-                else if (band.Color == BandColor.Red || band.Color == BandColor.Green)
+                else if (band.Color == BandColor.Red)
                     delta += _rod.RedBecomesGray ? 0f : amount * RedRate * _rod.RedMultiplier;
             }
             return delta;

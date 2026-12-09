@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b67c71677d84409bf44cd6fdcd61717, type: 3}
+  m_Name: Fish_butterfly_fish
+  m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
+  id: butterfly_fish
+  displayName: "\uB098\uBE44\uACE0\uAE30"
+  sprite: {fileID: 0}
+  prefab: {fileID: 6102525883946029901, guid: eb4347bde8641e747b56205bd349357b, type: 3}
+  minSize: 8
+  maxSize: 20
+  minSellPrice: 20
+  maxSellPrice: 50
+  fishGrade: 0
+  catchType: 0

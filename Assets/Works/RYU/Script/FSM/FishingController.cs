@@ -15,17 +15,17 @@ namespace Works.RYU.Script.FSM
     {
         [field: SerializeField] public float CastAngle { get; private set; } = 30f;
         [field: SerializeField] public float ChargeTime { get; private set; } = 2f;
-        [field: SerializeField] public float ReadyDelay { get; private set; } = 0.5f;  // 차징 시작 후 이만큼 지나면 진동 → 그 뒤에 던질 수 있음
-        [field: SerializeField] public float SwingAngle { get; private set; } = 20f;   // 최고점에서 이만큼 휘둘러야 던져짐
-        [field: SerializeField] public float StrikeAngle { get; private set; } = 16f;  // 챔질: 0.3초 안에 이만큼 들어 올림
-        [field: SerializeField] public float YankAngle { get; private set; } = 30f;    // 끌어올리기: 이만큼 뒤로 제침
+        [field: SerializeField] public float ReadyDelay { get; private set; } = 0.5f;  
+        [field: SerializeField] public float SwingAngle { get; private set; } = 20f;  
+        [field: SerializeField] public float StrikeAngle { get; private set; } = 16f;  
+        [field: SerializeField] public float YankAngle { get; private set; } = 30f;   
         
         [field:SerializeField] public GameEventSO CastEvent { get; private set; }
         [field:SerializeField] public FailReasonEventSO FailedEvent { get; private set; }
         [field:SerializeField] public GameEventSO StartEvent { get; private set; }
         [field:SerializeField] public BoolEventSO ResultEvent { get; private set; }
-        [field:SerializeField] public GameEventSO CatchEvent { get; private set; }     // 잡음 → 결과 화면 띄우기
-        [field:SerializeField] public GameEventSO ConfirmEvent { get; private set; }   // 결과 화면 확인 버튼
+        [field:SerializeField] public GameEventSO CatchEvent { get; private set; }     
+        [field:SerializeField] public GameEventSO ConfirmEvent { get; private set; }   
 
         [field:SerializeField] public FishingSoundsSO Sounds { get; private set; }
 
@@ -64,7 +64,6 @@ namespace Works.RYU.Script.FSM
 
         public void PlaySfx(SoundClipSO clip) => ServiceLocator.Get<IAudioService>().PlaySfx(clip);
 
-        // 조용한 때(대기, 입질 대기) 가끔 새소리. 평균 9초에 한 번
         public void TryPlayBird()
         {
             if (UnityEngine.Random.value < Time.deltaTime / 9f)

@@ -5,7 +5,6 @@ using Works.RYU.Script.MiniGame.Strategy.Reference;
 
 namespace Works.RYU.Script.MiniGame.Rod
 {
-    // 낚싯대 = 부품 조합 + 배율. 새 낚싯대는 코드 수정 없이 에셋으로 만든다.
     [CreateAssetMenu(menuName = "SO/Reel/Rod")]
     public class RodSO : ScriptableObject
     {

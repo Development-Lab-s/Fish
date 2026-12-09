@@ -64,22 +64,22 @@ namespace Works.RYU.Script.FSM.States
 
         private void UpdateCharging()
         {
-            float angle = Owner.Sensor.ReturnAngle();  
-            if (Owner.PlayerInput.IsTouching)
+            float angle = Owner.Sensor.ReturnAngle();
+            _peak = Mathf.Max(_peak, angle);
+            if (!_timer.IsInTime(_nextPulse))
             {
-                _peak = Mathf.Max(_peak, angle);
-                if (!_timer.IsInTime(_nextPulse))
-                {
-                    Vibration.Vibrate(PulseMs, 255);
-                    _nextPulse = _timer.SetTimer(PulseInterval);
-                    if (!_ready) Owner.PlaySfx(Owner.Sounds.Ready);
-                    _ready = true;
-                }
-                return;
+                Vibration.Vibrate(PulseMs, 255);
+                _nextPulse = _timer.SetTimer(PulseInterval);
+                if (!_ready) Owner.PlaySfx(Owner.Sounds.Ready);
+                _ready = true;
             }
 
             float swing = _peak - angle;
-            if (_ready && _timer.IsInTime(_deadLine) && swing >= Owner.SwingAngle)
+            bool timeOver = !_timer.IsInTime(_deadLine);
+            if (!timeOver && swing < Owner.SwingAngle)
+                return;
+
+            if (_ready && !timeOver)
             {
                 Vibration.VibratePattern(FlightPattern);
                 Owner.PlaySfx(Owner.Sounds.Cast);

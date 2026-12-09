@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b67c71677d84409bf44cd6fdcd61717, type: 3}
+  m_Name: Fish_red_snapper
+  m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
+  id: red_snapper
+  displayName: "\uB808\uB4DC \uC2A4\uB0B4\uD37C"
+  sprite: {fileID: 0}
+  prefab: {fileID: 5909393273966906847, guid: 3dc33a76c1b034442ab5d07eef2363d7, type: 3}
+  minSize: 30
+  maxSize: 90
+  minSellPrice: 100
+  maxSellPrice: 230
+  fishGrade: 1
+  catchType: 0

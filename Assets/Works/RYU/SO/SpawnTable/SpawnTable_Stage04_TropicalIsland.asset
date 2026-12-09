@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91fcd42835f24420bc099faeed9eb3b3, type: 3}
+  m_Name: SpawnTable_Stage04_TropicalIsland
+  m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.SpawnTableSO
+  entries:
+  - fishData: {fileID: 11400000, guid: 19578db412381634bb81e441ed237762, type: 2}
+    weight: 40
+  - fishData: {fileID: 11400000, guid: 989d61fcbfdc003469a48191fa8261b6, type: 2}
+    weight: 40
+  - fishData: {fileID: 11400000, guid: 9859cc6e7ebc7594f8658b90c1850a75, type: 2}
+    weight: 25
+  - fishData: {fileID: 11400000, guid: 15ea1a2686b0b794790c4ab1a76b4965, type: 2}
+    weight: 25
+  - fishData: {fileID: 11400000, guid: 97a603c3acb14a043bf6e8a0bf8fb2d3, type: 2}
+    weight: 25
+  - fishData: {fileID: 11400000, guid: 1a3fca74fe05f0745b9fc3c77163de96, type: 2}
+    weight: 10
+  - fishData: {fileID: 11400000, guid: 6b74726187d019e4c8c1156401f768e8, type: 2}
+    weight: 10
+  - fishData: {fileID: 11400000, guid: 4c7868470e882404ba71ae38f6a3434b, type: 2}
+    weight: 10
+  - fishData: {fileID: 11400000, guid: a8678d044686f3142b41b92e8fedd212, type: 2}
+    weight: 3
+  - fishData: {fileID: 11400000, guid: 351cf0802abf2dc4dbfd5fe817b3f9c0, type: 2}
+    weight: 3
+  - fishData: {fileID: 11400000, guid: e233d7df641bbfc449a8f3e181eafda3, type: 2}
+    weight: 1

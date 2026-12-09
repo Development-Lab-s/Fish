@@ -17,7 +17,7 @@ MonoBehaviour:
   thumbnail: {fileID: 0}
   unlockCost: 0
   previousStage: {fileID: 0}
-  spawnTable: {fileID: 0}
+  spawnTable: {fileID: 11400000, guid: c895f9354e6541740b4ce781b2366bc0, type: 2}
   waterMaterial: {fileID: 2100000, guid: 961e27f21e0ba354cbda55045fe9409d, type: 2}
   skybox: {fileID: 2100000, guid: 4b79756b3d8aac2478737f822b773623, type: 2}
   sunColor: {r: 1, g: 0.97, b: 0.9, a: 1}

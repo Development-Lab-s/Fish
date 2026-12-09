@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b67c71677d84409bf44cd6fdcd61717, type: 3}
+  m_Name: Fish_coral_grouper
+  m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
+  id: coral_grouper
+  displayName: "\uCF54\uB784 \uADF8\uB8E8\uD37C"
+  sprite: {fileID: 0}
+  prefab: {fileID: 6107335808854676768, guid: 3d576a8ae0a4f1344bc5b5787bdbb657, type: 3}
+  minSize: 30
+  maxSize: 110
+  minSellPrice: 300
+  maxSellPrice: 600
+  fishGrade: 2
+  catchType: 0

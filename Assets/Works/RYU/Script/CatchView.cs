@@ -4,8 +4,6 @@ using Works.RYU.Script.EventChannel;
 
 namespace Works.RYU.Script
 {
-    // 잡은 물고기 화면: CatchEvent가 오면 보이고, 확인 버튼을 누르면 숨기고 ConfirmEvent를 보낸다.
-    // 상태 머신을 모르고 이벤트 에셋만 안다 (ReelMiniGame과 같은 방식)
     public class CatchView : MonoBehaviour
     {
         [SerializeField] private GameEventSO catchEvent;

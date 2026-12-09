@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b67c71677d84409bf44cd6fdcd61717, type: 3}
+  m_Name: Fish_striped_bass
+  m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
+  id: striped_bass
+  displayName: "\uC904\uB18D\uC5B4"
+  sprite: {fileID: 0}
+  prefab: {fileID: 7399366815072904026, guid: 9b4e1ce52a1caa14bb46c3398bc388ce, type: 3}
+  minSize: 30
+  maxSize: 90
+  minSellPrice: 80
+  maxSellPrice: 200
+  fishGrade: 1
+  catchType: 0

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91fcd42835f24420bc099faeed9eb3b3, type: 3}
+  m_Name: SpawnTable_Stage05_OpenSea
+  m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.SpawnTableSO
+  entries:
+  - fishData: {fileID: 11400000, guid: a8678d044686f3142b41b92e8fedd212, type: 2}
+    weight: 3
+  - fishData: {fileID: 11400000, guid: 54fec82fba91090459be207edd65d13e, type: 2}
+    weight: 10
+  - fishData: {fileID: 11400000, guid: 0b358ba9ec5fb30468b0a072da6e28f2, type: 2}
+    weight: 3
+  - fishData: {fileID: 11400000, guid: f6ab07d687817114cad86076286c98df, type: 2}
+    weight: 3
+  - fishData: {fileID: 11400000, guid: 46208b8a0641adb4baf1f6dc42c1695e, type: 2}
+    weight: 3
+  - fishData: {fileID: 11400000, guid: d5217b81b1fd5ee49bb7b56c20d56912, type: 2}
+    weight: 1
+  - fishData: {fileID: 11400000, guid: 34c11f72d1730eb46b87127ac0ea4b04, type: 2}
+    weight: 1
