@@ -50,6 +50,12 @@ namespace Works.SUH._Scripts.Rod
 
         private void Awake()
         {
+            if (Application.isMobilePlatform)
+            {
+                enabled = false;
+                return;
+            }
+
             _look = GetComponent<LookAroundCamera>();
             _lookGuide = new GUIContent(RodKeys + LookKeys + string.Format(CommonKeys, "꺼짐"));
             _noclipGuide = new GUIContent(RodKeys + NoclipKeys + string.Format(CommonKeys, "<color=#7CFC7C>켜짐</color>"));
