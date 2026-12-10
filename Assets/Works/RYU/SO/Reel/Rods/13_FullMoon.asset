@@ -13,6 +13,9 @@ MonoBehaviour:
   m_Name: 13_FullMoon
   m_EditorClassIdentifier: Assembly-CSharp::Works.RYU.Script.MiniGame.Rod.RodSO
   <DisplayName>k__BackingField: "\uBCF4\uB984\uB2EC"
+  <Description>k__BackingField: "\uBB34\uC9C0\uAC1C\uAC00 \uC644\uC804\uD55C \uC6D0.
+    \uC274 \uD2C8 \uC5C6\uC774 \uACC4\uC18D \uAE4E\uC544"
+  <Price>k__BackingField: 3000
   <Reference>k__BackingField: {fileID: 11400000, guid: eac576aba981dee47a3dc480552d4a2c, type: 2}
   <Flow>k__BackingField: {fileID: 11400000, guid: abedb3e08e9fb1647987c79bb91d4ad3, type: 2}
   <Display>k__BackingField: {fileID: 11400000, guid: bd47bd06f4a87974fadbf9fdd8a928b1, type: 2}

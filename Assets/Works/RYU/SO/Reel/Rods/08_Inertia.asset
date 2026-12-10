@@ -13,6 +13,9 @@ MonoBehaviour:
   m_Name: 08_Inertia
   m_EditorClassIdentifier: Assembly-CSharp::Works.RYU.Script.MiniGame.Rod.RodSO
   <DisplayName>k__BackingField: "\uAD00\uC131"
+  <Description>k__BackingField: "\uB3CC\uB9AC\uB294 \uCABD\uC73C\uB85C \uAE30\uC900\uC120\uC774
+    \uBC00\uB9AC\uACE0, \uBA48\uCD94\uBA74 \uAC00\uC6B4\uB370\uB85C \uB3CC\uC544\uC640"
+  <Price>k__BackingField: 1200
   <Reference>k__BackingField: {fileID: 11400000, guid: ebd40b90d6c974c4b93aa6205d282b78, type: 2}
   <Flow>k__BackingField: {fileID: 11400000, guid: 066708307e9bd7843bde7d13da0467cb, type: 2}
   <Display>k__BackingField: {fileID: 11400000, guid: bd47bd06f4a87974fadbf9fdd8a928b1, type: 2}

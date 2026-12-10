@@ -19,6 +19,8 @@ namespace Works.RYU.Script.Stage
         [SerializeField] private int previewStage;
 
         public StageDataSO Current { get; private set; }
+        public StageDataSO[] Stages => stages;
+        public PlayerSaveSO Save => playerSave;
 
         private void Start()
         {
@@ -93,6 +95,22 @@ namespace Works.RYU.Script.Stage
             if (stages == null || stages.Length == 0) return;
             EnableCameraPost();
             Apply(stages[Mathf.Clamp(previewStage, 0, stages.Length - 1)]);
+        }
+
+        public void Move(int index)
+        {
+            playerSave.nowStage = index;
+            playerSave.Save();
+            Apply(stages[index]);
+        }
+
+        public FishDataSO FindFish(string fishId)
+        {
+            foreach (StageDataSO stage in stages)
+                foreach (SpawnTableSO.Entry entry in stage.spawnTable.entries)
+                    if (entry.fishData.id == fishId)
+                        return entry.fishData;
+            return null;
         }
     }
 }

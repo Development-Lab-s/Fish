@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: trigger_fish
   displayName: "\uD2B8\uB9AC\uAC70\uD53C\uC2DC"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: 9f486423e0c0d714885af5e6d2503932, type: 3}
   prefab: {fileID: 9043729431555566020, guid: 7e507fcbfa316e34abb8da6db6a19512, type: 3}
   minSize: 20
   maxSize: 50

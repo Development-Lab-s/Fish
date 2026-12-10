@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: butterfly_fish
   displayName: "\uB098\uBE44\uACE0\uAE30"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: 59caa2d266fb2824a96a7bceed06be65, type: 3}
   prefab: {fileID: 6102525883946029901, guid: eb4347bde8641e747b56205bd349357b, type: 3}
   minSize: 8
   maxSize: 20

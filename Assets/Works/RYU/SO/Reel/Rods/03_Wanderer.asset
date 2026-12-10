@@ -13,6 +13,9 @@ MonoBehaviour:
   m_Name: 03_Wanderer
   m_EditorClassIdentifier: Assembly-CSharp::Works.RYU.Script.MiniGame.Rod.RodSO
   <DisplayName>k__BackingField: "\uB5A0\uB3CC\uC774"
+  <Description>k__BackingField: "\uAE30\uC900\uC120\uC774 \uC800\uC808\uB85C \uC654\uB2E4
+    \uAC14\uB2E4 \uD574"
+  <Price>k__BackingField: 800
   <Reference>k__BackingField: {fileID: 11400000, guid: 5189f60bd43bd6e42a3d105d48a417be, type: 2}
   <Flow>k__BackingField: {fileID: 11400000, guid: 066708307e9bd7843bde7d13da0467cb, type: 2}
   <Display>k__BackingField: {fileID: 11400000, guid: bd47bd06f4a87974fadbf9fdd8a928b1, type: 2}

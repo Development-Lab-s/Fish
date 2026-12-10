@@ -3,7 +3,6 @@ using Works.RYU.Script.MiniGame.Board;
 
 namespace Works.RYU.Script.MiniGame.Strategy.Display
 {
-    // 안개: 기준선 근처 띠가 안 보임
     [CreateAssetMenu(menuName = "SO/Reel/Display/Fog")]
     public class FogDisplaySO : DisplayStrategySO
     {

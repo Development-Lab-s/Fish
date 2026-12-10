@@ -3,7 +3,6 @@ using Works.RYU.Script.MiniGame.Board;
 
 namespace Works.RYU.Script.MiniGame.Strategy.Flow
 {
-    // 보름달: 원 한 바퀴, 띠가 계속 공전
     [CreateAssetMenu(menuName = "SO/Reel/Flow/Orbit")]
     public class OrbitFlowSO : FlowStrategySO
     {

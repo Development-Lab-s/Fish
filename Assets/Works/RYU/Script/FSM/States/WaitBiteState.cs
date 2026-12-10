@@ -10,7 +10,6 @@ namespace Works.RYU.Script.FSM.States
     {
         private enum Phase { Wait, Nibble, Bite }
 
-        private const float LandDelay = 0.5f;     // 던지기 진동(약 0.35초)이 끝난 뒤 '풍덩'
         private const float Grace = 1.2f;         // 풍덩 직후엔 폰이 흔들려도 챔질로 안 봄
         private const float BiteWindow = 1.3f;    // 쿵 뒤 챌 수 있는 시간
         private const float StrikeWindow = 0.3f;  // 이 시간 안에 StrikeAngle만큼 들면 챔질
@@ -18,7 +17,6 @@ namespace Works.RYU.Script.FSM.States
 
         private ITimerService _timer;
         private Phase _phase;
-        private float _landAt;
         private bool _landed;
         private float _graceUntil;
         private float _next;          // Wait: 톡톡 시작 / Nibble: 다음 톡 / Bite: 챔질 마감
@@ -35,22 +33,24 @@ namespace Works.RYU.Script.FSM.States
         {
             _timer ??= ServiceLocator.Get<ITimerService>();
             _phase = Phase.Wait;
-            _landAt = _timer.SetTimer(LandDelay);
             _landed = false;
-            _graceUntil = _timer.SetTimer(LandDelay + Grace);
-            _next = _timer.SetTimer(LandDelay + Random.Range(3f, 8f));
-            _nextAmbient = _timer.SetTimer(2f);
             _fakeDone = false;
+            Owner.LandedEvent.OnEventRaised += HandleLanded;
+        }
+
+        private void HandleLanded()
+        {
+            Vibration.Vibrate(18);
+            Owner.PlaySfx(Owner.Sounds.Land);
+            _landed = true;
+            _graceUntil = _timer.SetTimer(Grace);
+            _next = _timer.SetTimer(Random.Range(3f, 8f));
+            _nextAmbient = _timer.SetTimer(2f);
         }
 
         public override void UpdateState()
         {
-            if (!_landed && !_timer.IsInTime(_landAt))
-            {
-                Vibration.Vibrate(18);
-                Owner.PlaySfx(Owner.Sounds.Land);
-                _landed = true;
-            }
+            if (!_landed) return;
 
             switch (_phase)
             {
@@ -149,6 +149,7 @@ namespace Works.RYU.Script.FSM.States
 
         public override void Exit()
         {
+            Owner.LandedEvent.OnEventRaised -= HandleLanded;
         }
     }
 }

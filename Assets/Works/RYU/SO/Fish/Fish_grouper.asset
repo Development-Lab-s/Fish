@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: grouper
   displayName: "\uB2A5\uC131\uC5B4"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: 6920e43e9e1f80640bbf62f40c2cbbdd, type: 3}
   prefab: {fileID: 6497519390350471762, guid: a8db521a605c5334399327fda7b1af30, type: 3}
   minSize: 50
   maxSize: 150

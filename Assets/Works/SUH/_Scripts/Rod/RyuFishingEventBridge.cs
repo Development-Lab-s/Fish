@@ -13,6 +13,7 @@ namespace Works.SUH._Scripts.Rod
         [SerializeField] private GameEventSO catchEvent;
         [SerializeField] private BoolEventSO resultEvent;
         [SerializeField] private FailReasonEventSO failEvent;
+        [SerializeField] private GameEventSO landedEvent;
 
         private IFishingRod _rod;
 
@@ -25,6 +26,7 @@ namespace Works.SUH._Scripts.Rod
             catchEvent.OnEventRaised += _rod.Yank;
             resultEvent.OnEventRaised += HandleResult;
             failEvent.OnEventRaised += HandleFail;
+            _rod.OnLanded += landedEvent.Raise;
         }
 
         private void OnDisable()
@@ -34,6 +36,7 @@ namespace Works.SUH._Scripts.Rod
             catchEvent.OnEventRaised -= _rod.Yank;
             resultEvent.OnEventRaised -= HandleResult;
             failEvent.OnEventRaised -= HandleFail;
+            _rod.OnLanded -= landedEvent.Raise;
         }
 
         private void HandleCast() => _rod.Cast(1f);

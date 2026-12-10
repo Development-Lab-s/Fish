@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: tripletail
   displayName: "\uBC31\uBBF8\uB3D4"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: 638a4a648f07b4d4397cd0f75f33308f, type: 3}
   prefab: {fileID: 7110005121076553887, guid: 7a30594144a7ee649ac78b96a5702d57, type: 3}
   minSize: 40
   maxSize: 100

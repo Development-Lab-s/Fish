@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: vundu
   displayName: "\uBD84\uB450"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: 1a82fc6ac48167c48bb29444fdb97a24, type: 3}
   prefab: {fileID: 4623112588642591014, guid: 7e207c6181ac28c4f9f7423de5bfd660, type: 3}
   minSize: 60
   maxSize: 150

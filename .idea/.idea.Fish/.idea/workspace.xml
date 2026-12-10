@@ -12,103 +12,98 @@
   <component name="ChangeListManager">
     <list default="true" id="f6fc7675-f713-499f-8c44-5792bbf9ef6a" name="변경" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Fish/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Fish/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/African fish/African bonytongue/african bonytongue.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/African fish/African bonytongue/african bonytongue.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/African fish/Electric catfish/electric catfish.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/African fish/Electric catfish/electric catfish.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/African fish/Giant cichlid/giant cichlid.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/African fish/Giant cichlid/giant cichlid.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/African fish/Goliath tigerfish/Goliath tigerfish.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/African fish/Goliath tigerfish/Goliath tigerfish.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/African fish/Nembwe/Nembwe.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/African fish/Nembwe/Nembwe.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/African fish/Niger barb/niger barb.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/African fish/Niger barb/niger barb.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/African fish/Nile perch/Nile perch.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/African fish/Nile perch/Nile perch.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/African fish/Nile tilapia/Nile tilapia.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/African fish/Nile tilapia/Nile tilapia.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/African fish/Vundu/Vundu.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/African fish/Vundu/Vundu.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/African fish/other/water.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/African fish/other/water.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Eagle ray/materials/eagle ray_D.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Eagle ray/materials/eagle ray_D.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Grouper/materials/grouper_D.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Grouper/materials/grouper_D.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Leervis/materials/leervis_D.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Leervis/materials/leervis_D.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Mako shark/Materials/mako shark material.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Mako shark/Materials/mako shark material.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Manta ray/materials/manta ray_D.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Manta ray/materials/manta ray_D.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Red snapper/materials/red snapper_D.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Red snapper/materials/red snapper_D.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Steenbras/materials/steenbras_D.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Steenbras/materials/steenbras_D.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Striped bass/materials/striped bass_D.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Striped bass/materials/striped bass_D.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Texture/Water.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Texture/Water.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Tiger shark/Materials/Tiger shark.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Tiger shark/Materials/Tiger shark.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Tripletail/materials/tripletail_D.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Tripletail/materials/tripletail_D.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Turtles/Green turtle/materials/green turtle.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Turtles/Green turtle/materials/green turtle.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Turtles/Olive ridley turtle/materials/olive ridley.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Turtles/Olive ridley turtle/materials/olive ridley.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Whale shark/materials/whale shark_D.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Whale shark/materials/whale shark_D.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Yellowfin bream/Materials/bream_D.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Saltwater fish/Yellowfin bream/Materials/bream_D.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Barracuda/barracuda.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Barracuda/barracuda.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Blue tang/blue tang.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Blue tang/blue tang.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Butterfly fish/butterfly fish.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Butterfly fish/butterfly fish.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Coral grouper/coral grouper.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Coral grouper/coral grouper.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Emperor angelfish/emperor angelfish.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Emperor angelfish/emperor angelfish.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Humphead wrasse/humphead wrasse.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Humphead wrasse/humphead wrasse.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Lion fish/Lion fish.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Lion fish/Lion fish.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Parrot fish/Parrot fish.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Parrot fish/Parrot fish.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Queen angelfish/queen angelfish.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Queen angelfish/queen angelfish.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Trigger fish/Triggerfish.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Fish/Tropical reef fish/Trigger fish/Triggerfish.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Settings/UniversalRP.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Settings/UniversalRP.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UniversalRenderPipelineGlobalSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UniversalRenderPipelineGlobalSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/PerformanceTestRunInfo.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/PerformanceTestRunInfo.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/PerformanceTestRunSettings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/PerformanceTestRunSettings.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/BK/00_Script/Enum/FishGrade.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/BK/00_Script/Enum/FishGrade.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Works/BK/00_Script/SO/FishDataSO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/BK/00_Script/SO/FishDataSO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/BK/00_Script/SO/PlayerSaveSO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/BK/00_Script/SO/PlayerSaveSO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/BK/04_GameModule/PlayerSave.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/BK/04_GameModule/PlayerSave.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Fonts/malgun SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Fonts/malgun SDF.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/Bobber_Red.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/Bobber_Red.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/Bobber_White.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/Bobber_White.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/FishingLine.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/FishingLine.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/Hill.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/Hill.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/Rock.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/Rock.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/Rod_Blank.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/Rod_Blank.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/Rod_Grip.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/Rod_Grip.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/Rod_Reel.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/Rod_Reel.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/Wood_Pier.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/Wood_Pier.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/Wood_Post.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Env/Wood_Post.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Seabed_Sand.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Seabed_Sand.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Sky_Harbor.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Sky_Harbor.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Sky_JungleRiver.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Sky_JungleRiver.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Sky_OldPond.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Sky_OldPond.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Sky_OpenSea.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Sky_OpenSea.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Sky_TropicalIsland.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Sky_TropicalIsland.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Water_Harbor.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Water_Harbor.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Water_JungleRiver.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Water_JungleRiver.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Water_OldPond.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Water_OldPond.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Water_OpenSea.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Water_OpenSea.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Water_TropicalIsland.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Materials/Stage/Water_TropicalIsland.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Fonts/malgunbd SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Fonts/malgunbd SDF.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Prefab/Fish/Fish_blue_tang.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Prefab/Fish/Fish_blue_tang.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_african_bonytongue.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_african_bonytongue.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_barracuda.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_barracuda.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_blue_tang.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_blue_tang.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_bream.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_bream.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_butterfly_fish.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_butterfly_fish.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_coral_grouper.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_coral_grouper.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_eagle_ray.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_eagle_ray.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_electric_catfish.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_electric_catfish.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_emperor_angelfish.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_emperor_angelfish.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_giant_cichlid.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_giant_cichlid.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_goliath_tigerfish.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_goliath_tigerfish.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_green_turtle.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_green_turtle.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_grouper.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_grouper.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_humphead_wrasse.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_humphead_wrasse.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_leervis.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_leervis.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_lion_fish.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_lion_fish.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_mako_shark.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_mako_shark.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_manta_ray.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_manta_ray.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_nembwe.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_nembwe.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_niger_barb.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_niger_barb.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_nile_perch.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_nile_perch.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_nile_tilapia.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_nile_tilapia.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_olive_ridley.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_olive_ridley.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_parrot_fish.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_parrot_fish.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_queen_angelfish.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_queen_angelfish.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_red_snapper.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_red_snapper.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_steenbras.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_steenbras.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_striped_bass.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_striped_bass.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_tiger_shark.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_tiger_shark.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_trigger_fish.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_trigger_fish.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_tripletail.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_tripletail.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_vundu.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_vundu.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_whale_shark.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Fish/Fish_whale_shark.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/01_Sprout.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/01_Sprout.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/02_Basic.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/02_Basic.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/03_Wanderer.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/03_Wanderer.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/04_Elastic.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/04_Elastic.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/05_Fog.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/05_Fog.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/06_HandFeel.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/06_HandFeel.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/07_Twin.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/07_Twin.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/08_Inertia.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/08_Inertia.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/09_Wave.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/09_Wave.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/10_Afterimage.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/10_Afterimage.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/11_Safe.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/11_Safe.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/12_Blade.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/12_Blade.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/13_FullMoon.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/13_FullMoon.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/14_Reverse.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/14_Reverse.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Stage/Stage01_OldPond.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Stage/Stage01_OldPond.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Stage/Stage02_JungleRiver.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Stage/Stage02_JungleRiver.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Stage/Stage03_Harbor.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Stage/Stage03_Harbor.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Stage/Stage04_TropicalIsland.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Stage/Stage04_TropicalIsland.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Stage/Stage05_OpenSea.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Stage/Stage05_OpenSea.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/CatchView.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/CatchView.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/EventChannel/SO/FailReasonEventSO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/EventChannel/SO/FailReasonEventSO.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/FishingController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/FishingController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Board/ReelBoard.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Board/ReelBoard.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/ReelCardView.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/ReelCardView.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/ReelJudge.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/ReelJudge.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/Sound/FishingSoundsSO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/Sound/FishingSoundsSO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/AimingState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/AimingState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/CatchState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/CatchState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/IdleState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/IdleState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/WaitBiteState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/WaitBiteState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/ReelMiniGame.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/ReelMiniGame.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Rod/RodSO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Rod/RodSO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Display/AfterimageDisplaySO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Display/AfterimageDisplaySO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Display/DisplayStrategySO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Display/DisplayStrategySO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Display/FogDisplaySO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Display/FogDisplaySO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Display/HiddenGreenDisplaySO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Display/HiddenGreenDisplaySO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Flow/ElasticFlowSO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Flow/ElasticFlowSO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Flow/FlowStrategySO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Flow/FlowStrategySO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Flow/OrbitFlowSO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Flow/OrbitFlowSO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Flow/StaticFlowSO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Flow/StaticFlowSO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Flow/StreamFlowSO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Flow/StreamFlowSO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Flow/WaveFlowSO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Flow/WaveFlowSO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Reference/FixedReferenceSO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Reference/FixedReferenceSO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Reference/InertiaReferenceSO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Reference/InertiaReferenceSO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Reference/ReferenceStrategySO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Reference/ReferenceStrategySO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Reference/WanderReferenceSO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/Strategy/Reference/WanderReferenceSO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/Stage/StageApplier.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/Stage/StageApplier.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Works/SUH/Scenes/FishingRodRyu.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/SUH/Scenes/FishingRodRyu.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/SUH/_Scripts/Rod/Interface/IFishingRod.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/SUH/_Scripts/Rod/Interface/IFishingRod.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/SUH/_Scripts/Rod/RyuFishingEventBridge.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/SUH/_Scripts/Rod/RyuFishingEventBridge.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -121,8 +116,6 @@
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/Assets/Works/BK/00_Script/Logging.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/BK/00_Script/SO/PlayerSaveSO.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Works/BK/00_Script/SO/RegionDataSO.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Works/BK/00_Script/TestFish.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/EventChannel/GameEventSO.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/EventChannel/GameEventSOGeneric.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/EventChannel/SO/BoolEventSO.cs" root0="FORCE_HIGHLIGHTING" />
@@ -138,10 +131,13 @@
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/ReelMiniGame.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/ReelMiniGameDebug.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/PlayerInput/PlayerInputSO.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/Quest/QuestDataManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/Quest/QuestDataSO.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/SO/Fishes.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/SensorController.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/Services/Timer/ITimerService.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/Services/Timer/ServiceTimer.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/Stage/StageDataSO.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/Tutorial/TutorialManager.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/UIManager.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/Vibration.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
@@ -161,27 +157,27 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "cidr.known.project.marker": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.lookFeel",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;RYU&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Unity 에디터에 연결.Unity 에디터에 연결">
     <configuration name="유닛 테스트(배치 모드)" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.3.20f1\Editor\Unity.exe" />
@@ -232,7 +228,10 @@
       <workItem from="1795701889483" duration="131000" />
       <workItem from="1796208806275" duration="3350000" />
       <workItem from="1796285485378" duration="5966000" />
-      <workItem from="1796793134399" duration="698000" />
+      <workItem from="1796793134399" duration="5414000" />
+      <workItem from="1796827559335" duration="1117000" />
+      <workItem from="1796859207544" duration="6464000" />
+      <workItem from="1796889487580" duration="1198000" />
     </task>
     <servers />
   </component>

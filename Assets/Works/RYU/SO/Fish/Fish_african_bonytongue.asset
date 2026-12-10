@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: african_bonytongue
   displayName: "\uC544\uD504\uB9AC\uCE74 \uBCF8\uD145"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: c9e09b61b32737a4bbc2342a218f2aaa, type: 3}
   prefab: {fileID: 8419715634701004599, guid: b8f1225051a94124f870b4c52353a9b4, type: 3}
   minSize: 50
   maxSize: 100

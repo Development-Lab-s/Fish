@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: goliath_tigerfish
   displayName: "\uACE8\uB9AC\uC557 \uD0C0\uC774\uAC70\uD53C\uC2DC"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: 1ce8eb7db8a94d04fa2457117eafeff4, type: 3}
   prefab: {fileID: 3395983988216014958, guid: f68c2b6c072edc94ea60d4d320eb621c, type: 3}
   minSize: 50
   maxSize: 150

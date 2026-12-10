@@ -3,7 +3,6 @@ using Works.RYU.Script.MiniGame.Board;
 
 namespace Works.RYU.Script.MiniGame.Strategy.Reference
 {
-    // 떠돌이 / 역전: 기준선이 저절로 왕복
     [CreateAssetMenu(menuName = "SO/Reel/Reference/Wander")]
     public class WanderReferenceSO : ReferenceStrategySO
     {

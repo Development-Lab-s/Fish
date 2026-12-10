@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: lion_fish
   displayName: "\uC3E0\uBC30\uAC10\uD3AD"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: bf22bd11766b0eb46a5435d5711c4374, type: 3}
   prefab: {fileID: 8762324044786315263, guid: 580a51d46511bc54ba5d8adb97e03865, type: 3}
   minSize: 20
   maxSize: 40

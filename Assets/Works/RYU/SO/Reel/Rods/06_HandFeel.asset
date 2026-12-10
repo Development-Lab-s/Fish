@@ -13,6 +13,9 @@ MonoBehaviour:
   m_Name: 06_HandFeel
   m_EditorClassIdentifier: Assembly-CSharp::Works.RYU.Script.MiniGame.Rod.RodSO
   <DisplayName>k__BackingField: "\uC190\uB9DB"
+  <Description>k__BackingField: "\uCD08\uB85D\uC774 \uC548 \uBCF4\uC5EC. \uC9C4\uB3D9\uC73C\uB85C\uB9CC
+    \uC54C\uB824\uC918"
+  <Price>k__BackingField: 10000
   <Reference>k__BackingField: {fileID: 11400000, guid: 8c3defcfec042d045b751d78fc55b3f1, type: 2}
   <Flow>k__BackingField: {fileID: 11400000, guid: 066708307e9bd7843bde7d13da0467cb, type: 2}
   <Display>k__BackingField: {fileID: 11400000, guid: d48d70ef72f05a24dbd1b90461da1fd8, type: 2}

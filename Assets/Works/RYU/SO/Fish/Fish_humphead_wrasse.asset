@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: humphead_wrasse
   displayName: "\uB098\uD3F4\uB808\uC639\uD53C\uC2DC"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: 4cbcfed02827f91489af3b114ca9a79d, type: 3}
   prefab: {fileID: 1295719879895560698, guid: 454eb680b2b21c240905a5d5463c8e90, type: 3}
   minSize: 60
   maxSize: 200

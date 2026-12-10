@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: whale_shark
   displayName: "\uACE0\uB798\uC0C1\uC5B4"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: 672d0ababdd2e2c44912a2d4422ffcc7, type: 3}
   prefab: {fileID: 4905299444919692615, guid: 5971b903bddb0bf4ea6ef147c7b1dd1c, type: 3}
   minSize: 400
   maxSize: 1200

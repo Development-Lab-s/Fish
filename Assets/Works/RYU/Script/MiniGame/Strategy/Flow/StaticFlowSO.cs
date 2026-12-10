@@ -3,7 +3,6 @@ using Works.RYU.Script.MiniGame.Board;
 
 namespace Works.RYU.Script.MiniGame.Strategy.Flow
 {
-    // 역전: 띠는 무지개 위에 고정, 무지개 자체가 흔들림 (기준선은 Wander와 조합)
     [CreateAssetMenu(menuName = "SO/Reel/Flow/Static")]
     public class StaticFlowSO : FlowStrategySO
     {

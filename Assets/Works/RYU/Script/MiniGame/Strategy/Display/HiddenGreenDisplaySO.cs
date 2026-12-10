@@ -3,7 +3,6 @@ using Works.RYU.Script.MiniGame.Board;
 
 namespace Works.RYU.Script.MiniGame.Strategy.Display
 {
-    // 손맛: 초록이 안 보이고 진동으로만 알려줌
     [CreateAssetMenu(menuName = "SO/Reel/Display/HiddenGreen")]
     public class HiddenGreenDisplaySO : DisplayStrategySO
     {
