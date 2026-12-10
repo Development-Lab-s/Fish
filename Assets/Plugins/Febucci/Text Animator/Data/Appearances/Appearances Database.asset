@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 103e863f5c0347be8a512f431aaf5ec1, type: 3}
+  m_Name: Appearances Database
+  m_EditorClassIdentifier: Febucci.TextAnimator.Runtime::Febucci.UI.Effects.AnimationsDatabase
+  data:
+  - {fileID: 11400000, guid: 709d3907cfb8c3f4dac9146970988dc1, type: 2}
+  - {fileID: 11400000, guid: 60711bc45ea99d848816116b2e11a574, type: 2}
+  - {fileID: 11400000, guid: 43f79b8db0949da4ba6eef5ccf4a6780, type: 2}
+  - {fileID: 11400000, guid: 4d7ba265bdc9de84ab69cc6eacc792ea, type: 2}
+  - {fileID: 11400000, guid: a82a7bb1ffc5325409c1dbed87ced814, type: 2}
+  - {fileID: 11400000, guid: b94d4b4d236f8be42a9b825f72f7761e, type: 2}
+  - {fileID: 11400000, guid: 61571f8a26622cd43a6fb861e71fe586, type: 2}
+  - {fileID: 11400000, guid: 484e1b530ebefc040a7fcb315e35727f, type: 2}
