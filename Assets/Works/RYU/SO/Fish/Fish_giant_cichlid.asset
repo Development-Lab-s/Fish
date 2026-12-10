@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: giant_cichlid
   displayName: "\uC790\uC774\uC5B8\uD2B8 \uC2DC\uD074\uB9AC\uB4DC"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: cc97fb006795f1b43bcf0e23d6988421, type: 3}
   prefab: {fileID: 4922199737611115427, guid: b8f0c6294f1bed744bec603e490202c2, type: 3}
   minSize: 25
   maxSize: 70

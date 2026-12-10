@@ -7,6 +7,8 @@ using Works.RYU.Script.EventChannel.SO;
 using Works.RYU.Script.FSM.States;
 using Works.RYU.Script.PlayerInput;
 using Works.RYU.Script.Sound;
+using Works.RYU.Script.Stage;
+using Works.RYU.Script.UI;
 
 namespace Works.RYU.Script.FSM
 {
@@ -25,7 +27,11 @@ namespace Works.RYU.Script.FSM
         [field:SerializeField] public GameEventSO StartEvent { get; private set; }
         [field:SerializeField] public BoolEventSO ResultEvent { get; private set; }
         [field:SerializeField] public GameEventSO CatchEvent { get; private set; }     
-        [field:SerializeField] public GameEventSO ConfirmEvent { get; private set; }   
+        [field:SerializeField] public GameEventSO ConfirmEvent { get; private set; }
+        [field:SerializeField] public GameEventSO LandedEvent { get; private set; }
+        [field:SerializeField] public FishCaughtEventSO FishCaughtEvent { get; private set; }
+        [field:SerializeField] public StageApplier Stage { get; private set; }
+        [field:SerializeField] public TabBar Tabs { get; private set; }
 
         [field:SerializeField] public FishingSoundsSO Sounds { get; private set; }
 

@@ -684,11 +684,25 @@ PlayerSettings:
   webWasm2023: 0
   webEnableSubmoduleStrippingCompatibility: 0
   scriptingDefineSymbols:
-    Android: HAW_SHORELINE;HAW_SHORELINE_1_0;HAW_SHORELINE_1_1
+    Android: HAW_SHORELINE;HAW_SHORELINE_1_0;HAW_SHORELINE_1_1;DOTWEEN
+    EmbeddedLinux: DOTWEEN
+    GameCoreScarlett: DOTWEEN
+    GameCoreXboxOne: DOTWEEN
+    Kepler: DOTWEEN
+    LinuxHeadlessSimulation: DOTWEEN
+    Nintendo Switch: DOTWEEN
+    Nintendo Switch 2: DOTWEEN
+    PS4: DOTWEEN
+    PS5: DOTWEEN
+    QNX: DOTWEEN
     Server: HAW_SHORELINE;HAW_SHORELINE_1_0;HAW_SHORELINE_1_1
-    Standalone: HAW_SHORELINE;HAW_SHORELINE_1_0;HAW_SHORELINE_1_1
-    WebGL: HAW_SHORELINE;HAW_SHORELINE_1_0;HAW_SHORELINE_1_1
-    iPhone: HAW_SHORELINE;HAW_SHORELINE_1_0;HAW_SHORELINE_1_1
+    Standalone: HAW_SHORELINE;HAW_SHORELINE_1_0;HAW_SHORELINE_1_1;DOTWEEN
+    VisionOS: DOTWEEN
+    WebGL: HAW_SHORELINE;HAW_SHORELINE_1_0;HAW_SHORELINE_1_1;DOTWEEN
+    Windows Store Apps: DOTWEEN
+    XboxOne: DOTWEEN
+    iPhone: HAW_SHORELINE;HAW_SHORELINE_1_0;HAW_SHORELINE_1_1;DOTWEEN
+    tvOS: DOTWEEN
   additionalCompilerArguments: {}
   platformArchitecture: {}
   scriptingBackend:

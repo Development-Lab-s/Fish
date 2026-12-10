@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: nembwe
   displayName: "\uB134\uBE0C\uC6E8"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: 92024de05a947054da1c3a27ca4b8e1f, type: 3}
   prefab: {fileID: 1213418331746559166, guid: 76607fa0984ea144b8d686e76bb2635c, type: 3}
   minSize: 25
   maxSize: 55

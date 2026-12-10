@@ -1,5 +1,7 @@
 using DevLib.ServiceLocator;
 using UnityEngine;
+using Works.BK._00_Script.SO;
+using Works.RYU.Script.EventChannel.SO;
 using Works.RYU.Script.Services.Timer;
 
 namespace Works.RYU.Script.FSM.States
@@ -28,6 +30,11 @@ namespace Works.RYU.Script.FSM.States
             Vibration.VibratePattern(CatchPattern);
             Owner.PlaySfx(Owner.Sounds.Catch);
             Owner.CatchEvent.Raise();
+
+            FishDataSO data = Owner.Stage.Current.spawnTable.Pick();
+            CaughtFish fish = data.Catch();
+            Owner.Stage.Save.AddCatch(fish);
+            Owner.FishCaughtEvent.Raise(new CatchResult(data, fish));
         }
 
         private void HandleConfirm() => StateMachine.ChangeState(State.Idle);

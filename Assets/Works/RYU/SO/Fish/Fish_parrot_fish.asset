@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: parrot_fish
   displayName: "\uD30C\uB791\uBE44\uB298\uB3D4"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: bffff375b6831b047897bcf09ef1ccb7, type: 3}
   prefab: {fileID: 1825801982790100074, guid: 4a5907cbc4437034b89da6275ae467a6, type: 3}
   minSize: 30
   maxSize: 90

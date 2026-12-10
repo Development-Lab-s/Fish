@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: nile_perch
   displayName: "\uB098\uC77C \uB18D\uC5B4"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: 0cca15b3184452a43a4eab2566d2f65a, type: 3}
   prefab: {fileID: 4719228264748679574, guid: 0fddee1dbef3bf34192b870c694e0503, type: 3}
   minSize: 60
   maxSize: 200

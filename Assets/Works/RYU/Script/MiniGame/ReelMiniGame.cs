@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Works.BK._00_Script.SO;
 using Works.RYU.Script.EventChannel;
 using Works.RYU.Script.EventChannel.SO;
 using Works.RYU.Script.MiniGame.Board;
@@ -16,7 +17,8 @@ namespace Works.RYU.Script.MiniGame
         [SerializeField] private BoolEventSO resultEvent;
         [SerializeField] private PlayerInputSO playerInput;
 
-        [SerializeField] private RodSO rod;
+        [SerializeField] private RodSO[] rods;
+        [SerializeField] private PlayerSaveSO save;
         [SerializeField] private float gaugeMax = 100f;
         [SerializeField] private float gaugeStart = 50f;
         [SerializeField] private List<BandSpec> pattern = new();   
@@ -25,7 +27,8 @@ namespace Works.RYU.Script.MiniGame
         public float GaugeMax => gaugeMax;
         public bool IsPlaying { get; private set; }
         public ReelBoard Board { get; private set; }
-        public RodSO Rod => rod;
+        public RodSO[] Rods => rods;
+        public RodSO Rod => rods[save.nowRod];
         public ReelDial Dial => dial;
         public float LastJudge { get; private set; }  
         public bool IsTurning { get; private set; }
@@ -44,9 +47,9 @@ namespace Works.RYU.Script.MiniGame
         private void StartGame()
         {
             Board = new ReelBoard(pattern);
-            rod.Reference.Begin(Board);
-            rod.Flow.Begin(Board);
-            _judge = new ReelJudge(rod);
+            Rod.Reference.Begin(Board);
+            Rod.Flow.Begin(Board);
+            _judge = new ReelJudge(Rod);
 
             Gauge = gaugeStart;
             dial.ResetDial();
@@ -65,8 +68,8 @@ namespace Works.RYU.Script.MiniGame
             IsTurning = rotated != 0f;
 
             Board.Time += dt;
-            rod.Flow.Tick(Board, dt);
-            rod.Reference.Tick(Board, rotated, dt);
+            Rod.Flow.Tick(Board, dt);
+            Rod.Reference.Tick(Board, rotated, dt);
 
             Gauge += 5f * dt;
             LastJudge = _judge.Evaluate(Board, rotated);

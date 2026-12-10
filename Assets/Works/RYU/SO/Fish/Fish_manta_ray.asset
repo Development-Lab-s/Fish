@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: manta_ray
   displayName: "\uC950\uAC00\uC624\uB9AC"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: 02bffacdfb6fe3b45a2464303c7a8a82, type: 3}
   prefab: {fileID: 5571171037436151257, guid: 124055ce75c14d44cb2349c06686c809, type: 3}
   minSize: 200
   maxSize: 700

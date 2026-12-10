@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: electric_catfish
   displayName: "\uC804\uAE30\uBA54\uAE30"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: e172f248b43002345ab0b568b37bcb1a, type: 3}
   prefab: {fileID: 2566906679640879904, guid: 063d8ef33057c3043a2e185abd7e8f51, type: 3}
   minSize: 20
   maxSize: 100

@@ -2,7 +2,6 @@ using UnityEngine;
 
 namespace Works.RYU.Script.MiniGame.Strategy.Flow
 {
-    // 고무줄: 띠 길이가 늘었다 줄었다
     [CreateAssetMenu(menuName = "SO/Reel/Flow/Elastic")]
     public class ElasticFlowSO : StreamFlowSO
     {

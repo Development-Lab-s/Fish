@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: eagle_ray
   displayName: "\uB9E4\uAC00\uC624\uB9AC"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: a3a750519e5a1aa48a058c6c848a939e, type: 3}
   prefab: {fileID: 3978252881142900474, guid: 9c16375d163596a4c9f81cb79cd5b9a8, type: 3}
   minSize: 80
   maxSize: 250

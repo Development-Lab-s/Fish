@@ -13,6 +13,9 @@ MonoBehaviour:
   m_Name: 09_Wave
   m_EditorClassIdentifier: Assembly-CSharp::Works.RYU.Script.MiniGame.Rod.RodSO
   <DisplayName>k__BackingField: "\uBB3C\uACB0"
+  <Description>k__BackingField: "\uCD08\uB85D\uC774 \uBE68\uB77C\uC84C\uB2E4 \uB290\uB824\uC84C\uB2E4
+    \uD558\uBA74\uC11C \uC640"
+  <Price>k__BackingField: 1200
   <Reference>k__BackingField: {fileID: 11400000, guid: 8c3defcfec042d045b751d78fc55b3f1, type: 2}
   <Flow>k__BackingField: {fileID: 11400000, guid: e5bb77a18376f684e851c819fb57a548, type: 2}
   <Display>k__BackingField: {fileID: 11400000, guid: bd47bd06f4a87974fadbf9fdd8a928b1, type: 2}

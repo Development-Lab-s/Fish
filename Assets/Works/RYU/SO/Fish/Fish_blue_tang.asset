@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: blue_tang
   displayName: "\uBE14\uB8E8\uD0F1"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: 5b1745c93e7cb8847bf62b65a815ac9f, type: 3}
   prefab: {fileID: 1268828380784382881, guid: 80b09b9088fb88a4a96f86c8c8c8155b, type: 3}
   minSize: 15
   maxSize: 35

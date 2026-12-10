@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: leervis
   displayName: "\uB9AC\uC5B4\uBE44\uC2A4"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: 0c913354e8dee4d4da35dc301df9ba69, type: 3}
   prefab: {fileID: 6610341737389345436, guid: 4c59b23076697c149833d752ba8f09ad, type: 3}
   minSize: 50
   maxSize: 150

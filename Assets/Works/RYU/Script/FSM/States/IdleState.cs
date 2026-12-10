@@ -1,3 +1,7 @@
+using System.Collections.Generic;
+using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
+
 namespace Works.RYU.Script.FSM.States
 {
     public class IdleState : AbstractGameState
@@ -7,10 +11,12 @@ namespace Works.RYU.Script.FSM.States
         }
 
         private bool _waitRelease;
+        private readonly List<RaycastResult> _hits = new();
 
         public override void Enter()
         {
             _waitRelease = Owner.PlayerInput.IsTouching;
+            Owner.Tabs.gameObject.SetActive(true);
         }
 
         public override void UpdateState()
@@ -26,6 +32,12 @@ namespace Works.RYU.Script.FSM.States
 
             if (Owner.PlayerInput.IsTouching)
             {
+                if (IsOverUI())
+                {
+                    _waitRelease = true;
+                    return;
+                }
+
                 UIManager.Instance.SetnoticeText("");
                 StateMachine.ChangeState(State.Aiming);
                 
@@ -34,6 +46,15 @@ namespace Works.RYU.Script.FSM.States
 
         public override void Exit()
         {
+            Owner.Tabs.Open(0);
+            Owner.Tabs.gameObject.SetActive(false);
+        }
+
+        private bool IsOverUI()
+        {
+            var pointer = new PointerEventData(EventSystem.current) { position = Pointer.current.position.ReadValue() };
+            EventSystem.current.RaycastAll(pointer, _hits);
+            return _hits.Count > 0;
         }
     }
 }

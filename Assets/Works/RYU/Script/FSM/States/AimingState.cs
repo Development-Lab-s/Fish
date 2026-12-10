@@ -12,11 +12,11 @@ namespace Works.RYU.Script.FSM.States
         private float _deadLine;
         private Phase _phase;
         private float _peak;   
-        private float _nextPulse;   // 다음 '징' 시각 (첫 징은 ReadyDelay 뒤)
-        private bool _ready;        // 진동이 울렸는지 (울린 뒤에만 던질 수 있음)
+        private float _nextPulse;  
+        private bool _ready;       
 
-        private const long PulseMs = 70;            // 징 한 번 길이
-        private const float PulseInterval = 0.15f;  // 징 간격 (징징징징)
+        private const long PulseMs = 70;            
+        private const float PulseInterval = 0.15f;  
         private static readonly long[] FlightPattern = { 6, 25, 6, 32, 6, 42, 6, 55, 6, 70, 5, 90 };   // 줄 풀리는 드르륵
 
         public AimingState(StateMachine stateMachine, FishingController owner) : base(stateMachine, owner)

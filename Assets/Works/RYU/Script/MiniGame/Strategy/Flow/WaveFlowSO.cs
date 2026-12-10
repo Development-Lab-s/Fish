@@ -2,7 +2,6 @@ using UnityEngine;
 
 namespace Works.RYU.Script.MiniGame.Strategy.Flow
 {
-    // 물결: 흐름 속도가 출렁임
     [CreateAssetMenu(menuName = "SO/Reel/Flow/Wave")]
     public class WaveFlowSO : StreamFlowSO
     {

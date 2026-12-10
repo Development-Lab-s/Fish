@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: green_turtle
   displayName: "\uD478\uB978\uBC14\uB2E4\uAC70\uBD81"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: 7547412652b54fa4aa7a4b22fb1b89c9, type: 3}
   prefab: {fileID: 5485200170108335691, guid: dade1b6e9b188574f9a8fc96a0ac2144, type: 3}
   minSize: 60
   maxSize: 150

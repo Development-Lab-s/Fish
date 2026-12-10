@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: red_snapper
   displayName: "\uB808\uB4DC \uC2A4\uB0B4\uD37C"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: 496180d4fd6f4c2408e41cdd76fee895, type: 3}
   prefab: {fileID: 5909393273966906847, guid: 3dc33a76c1b034442ab5d07eef2363d7, type: 3}
   minSize: 30
   maxSize: 90

@@ -3,7 +3,6 @@ using Works.RYU.Script.MiniGame.Board;
 
 namespace Works.RYU.Script.MiniGame.Strategy.Reference
 {
-    // 관성: 회전하면 그 방향으로 밀리고, 스프링처럼 가운데로 복귀
     [CreateAssetMenu(menuName = "SO/Reel/Reference/Inertia")]
     public class InertiaReferenceSO : ReferenceStrategySO
     {

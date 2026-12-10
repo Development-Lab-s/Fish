@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: nile_tilapia
   displayName: "\uB098\uC77C \uD2F8\uB77C\uD53C\uC544"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: 188ee9285bfb05942a88914c2e95c617, type: 3}
   prefab: {fileID: 1389277291384741861, guid: 0213603d95684fb4eb7d670ba64824d2, type: 3}
   minSize: 15
   maxSize: 45

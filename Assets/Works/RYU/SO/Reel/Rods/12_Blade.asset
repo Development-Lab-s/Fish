@@ -13,6 +13,9 @@ MonoBehaviour:
   m_Name: 12_Blade
   m_EditorClassIdentifier: Assembly-CSharp::Works.RYU.Script.MiniGame.Rod.RodSO
   <DisplayName>k__BackingField: "\uCE7C\uB0A0"
+  <Description>k__BackingField: "\uBE68\uAC15 \uBC8C\uCE59\uC774 3\uBC30, \uB300\uC2E0
+    \uCD08\uB85D \uAC10\uC18C\uB7C9\uB3C4 2\uBC30"
+  <Price>k__BackingField: 2500
   <Reference>k__BackingField: {fileID: 11400000, guid: 8c3defcfec042d045b751d78fc55b3f1, type: 2}
   <Flow>k__BackingField: {fileID: 11400000, guid: 066708307e9bd7843bde7d13da0467cb, type: 2}
   <Display>k__BackingField: {fileID: 11400000, guid: bd47bd06f4a87974fadbf9fdd8a928b1, type: 2}

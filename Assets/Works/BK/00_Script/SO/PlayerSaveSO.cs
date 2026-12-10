@@ -19,6 +19,10 @@ namespace Works.BK._00_Script.SO
         public int sellMoney;
         public int lastOnTime;
 
+        public List<CaughtFish> dex = new();
+        public List<int> ownedRods = new();
+        public int nowRod;
+
         private static string SavePath => Path.Combine(Application.persistentDataPath, "player_save.json");
 
         public void Save()
@@ -30,6 +34,19 @@ namespace Works.BK._00_Script.SO
         {
             if (File.Exists(SavePath))
                 JsonUtility.FromJsonOverwrite(File.ReadAllText(SavePath), this);
+        }
+
+        public CaughtFish BestOf(string fishId) => dex.Find(d => d.fishId == fishId);
+
+        public void AddCatch(CaughtFish fish)
+        {
+            caughtFish.Add(fish);
+            CaughtFish best = BestOf(fish.fishId);
+            if (best == null)
+                dex.Add(new CaughtFish { fishId = fish.fishId, size = fish.size });
+            else
+                best.size = Mathf.Max(best.size, fish.size);
+            Save();
         }
     }
 }

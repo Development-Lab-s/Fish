@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: niger_barb
   displayName: "\uB2C8\uC81C\uB974 \uBC14\uBE0C"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: aa0ec7be1a8869c4991ed81787044420, type: 3}
   prefab: {fileID: 2784440940596910490, guid: cf9faccf123460c4eae50349b6da66b3, type: 3}
   minSize: 8
   maxSize: 20

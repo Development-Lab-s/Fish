@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
   id: olive_ridley
   displayName: "\uC62C\uB9AC\uBE0C\uAC01\uC2DC\uBC14\uB2E4\uAC70\uBD81"
-  sprite: {fileID: 0}
+  sprite: {fileID: 21300000, guid: 2d1acd43ea213ac44835f11090ac1d11, type: 3}
   prefab: {fileID: 4090677491190457235, guid: b47a3fbba13bbb2428ce47ab845afbaa, type: 3}
   minSize: 50
   maxSize: 80
