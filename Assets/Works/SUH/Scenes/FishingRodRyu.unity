@@ -6503,6 +6503,11 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1455676318}
   m_SourcePrefab: {fileID: 100100000, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+--- !u!4 &1455676316 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+  m_PrefabInstance: {fileID: 1455676315}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1455676317 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 76c46f9713966204b80758bed79419cc, type: 3}
@@ -6518,17 +6523,12 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5d2c8a7e41b94f0c9a3e6b1f2d7c4e85, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Works.SUH._Scripts.Environment.BoatCruise
   routeRadius: {x: 7, y: 12}
   cruiseSpeed: 1.3
   tiltSharpness: 2
   turnLean: 1.5
---- !u!4 &1455676316 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 76c46f9713966204b80758bed79419cc, type: 3}
-  m_PrefabInstance: {fileID: 1455676315}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1462057375
 GameObject:
   m_ObjectHideFlags: 0
@@ -8321,7 +8321,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -40}
+  m_AnchoredPosition: {x: 0, y: -39.999878}
   m_SizeDelta: {x: 0, y: -440}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1755799747
