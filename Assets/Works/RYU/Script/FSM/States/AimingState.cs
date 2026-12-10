@@ -11,12 +11,12 @@ namespace Works.RYU.Script.FSM.States
         private ITimerService _timer;
         private float _deadLine;
         private Phase _phase;
-        private float _peak;   
-        private float _nextPulse;  
+        private float _nextPulse;
         private bool _ready;       
 
         private const long PulseMs = 70;            
-        private const float PulseInterval = 0.15f;  
+        private const float PulseInterval = 0.15f;
+        private const float SwingWindow = 0.2f;
         private static readonly long[] FlightPattern = { 6, 25, 6, 32, 6, 42, 6, 55, 6, 70, 5, 90 };   // 줄 풀리는 드르륵
 
         public AimingState(StateMachine stateMachine, FishingController owner) : base(stateMachine, owner)
@@ -51,7 +51,6 @@ namespace Works.RYU.Script.FSM.States
             if (angle >= Owner.CastAngle)
             {
                 UIManager.Instance.SetnoticeText("");
-                _peak = angle;
                 _deadLine = _timer.SetTimer(Owner.ChargeTime);
                 _nextPulse = _timer.SetTimer(Owner.ReadyDelay);
                 _ready = false;
@@ -64,8 +63,6 @@ namespace Works.RYU.Script.FSM.States
 
         private void UpdateCharging()
         {
-            float angle = Owner.Sensor.ReturnAngle();
-            _peak = Mathf.Max(_peak, angle);
             if (!_timer.IsInTime(_nextPulse))
             {
                 Vibration.Vibrate(PulseMs, 255);
@@ -74,7 +71,7 @@ namespace Works.RYU.Script.FSM.States
                 _ready = true;
             }
 
-            float swing = _peak - angle;
+            float swing = Owner.Sensor.AngleDrop(SwingWindow);
             bool timeOver = !_timer.IsInTime(_deadLine);
             if (!timeOver && swing < Owner.SwingAngle)
                 return;

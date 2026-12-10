@@ -58,6 +58,17 @@ namespace Works.RYU.Script
             return _lastAngle - min;
         }
 
+        public float AngleDrop(float window)
+        {
+            float max = _lastAngle;
+            foreach (var (time, angle) in _history)
+            {
+                if (time >= Time.time - window)
+                    max = Mathf.Max(max, angle);
+            }
+            return max - _lastAngle;
+        }
+
         private void CheckDevice()
         {
             PlayerInput.SetDevice();
