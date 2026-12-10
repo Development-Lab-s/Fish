@@ -1,16 +1,16 @@
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using Works.BK._00_Script;
 using Works.BK._00_Script.SO;
 
 namespace Works.RYU.Script.UI
 {
     public class DexPanel : TabPanel
     {
-        private static readonly string[] GradeNames = { "잔챙이", "씨알", "대물", "괴물", "히든" };
-
         [SerializeField] private TextMeshProUGUI headerPrefab;
         [SerializeField] private Transform gridPrefab;
+        [SerializeField] private DexDetailPopup detailPopup;
 
         protected override void Fill()
         {
@@ -26,25 +26,30 @@ namespace Works.RYU.Script.UI
                 {
                     FishDataSO fish = entry.fishData;
                     CaughtFish best = Save.BestOf(fish.id);
-                    string grade = GradeNames[(int)fish.fishGrade];
+                    UIConfigSO.GradeStyle grade = config.Grade(fish.fishGrade);
                     ListItem card = Instantiate(itemPrefab, grid);
                     allFish.Add(fish);
 
                     if (best != null)
                     {
-                        card.Set(fish.sprite, fish.displayName, $"{grade}\n최대 {best.size}cm");
+                        card.Set(fish.sprite, fish.displayName, string.Format(config.dexCardFormat, grade.name, best.size));
+                        card.SetFrame(grade.color);
+                        card.SetClick(() => detailPopup.Show(fish, best, stageData));
                         found++;
                     }
                     else
                     {
-                        card.Set(fish.sprite, "???", grade, true);
+                        string gradeName = fish.fishGrade == FishGrade.Hidden ? config.unknownName : grade.name;
+                        card.Set(fish.sprite, config.unknownName, gradeName, true);
+                        card.SetFrame(config.unknownColor);
+                        card.SetClick(null);
                     }
                 }
 
-                header.SetText($"{stageData.displayName}  {found}/{entries.Count}");
+                header.SetText(string.Format(config.dexHeaderFormat, stageData.displayName, found, entries.Count));
             }
 
-            info.SetText($"{Save.dex.Count}/{allFish.Count}종 발견");
+            info.SetText(string.Format(config.dexInfoFormat, Save.dex.Count, allFish.Count));
         }
     }
 }

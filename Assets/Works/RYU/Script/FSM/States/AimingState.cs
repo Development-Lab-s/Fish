@@ -58,7 +58,7 @@ namespace Works.RYU.Script.FSM.States
                 return;
             }
 
-            UIManager.Instance.SetnoticeText("화면을 앞으로 더 기울여 주세요");
+            UIManager.Instance.SetnoticeText(UIManager.Instance.Config.tiltGuide);
         }
 
         private void UpdateCharging()

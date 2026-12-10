@@ -29,6 +29,7 @@ namespace Works.RYU.Script.FSM
         [field:SerializeField] public GameEventSO CatchEvent { get; private set; }     
         [field:SerializeField] public GameEventSO ConfirmEvent { get; private set; }
         [field:SerializeField] public GameEventSO LandedEvent { get; private set; }
+        [field:SerializeField] public GameEventSO SellEvent { get; private set; }
         [field:SerializeField] public FishCaughtEventSO FishCaughtEvent { get; private set; }
         [field:SerializeField] public StageApplier Stage { get; private set; }
         [field:SerializeField] public TabBar Tabs { get; private set; }

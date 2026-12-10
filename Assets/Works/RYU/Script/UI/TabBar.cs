@@ -9,6 +9,7 @@ namespace Works.RYU.Script.UI
         [SerializeField] private GameObject[] panels;
         [SerializeField] private Color onColor;
         [SerializeField] private Color offColor;
+        [SerializeField] private Color selectedColor;
 
         private int _current;
 
@@ -28,6 +29,7 @@ namespace Works.RYU.Script.UI
             {
                 if (panels[i] != null)
                     panels[i].SetActive(i == index);
+                tabs[i].image.color = i == index ? selectedColor : Color.clear;
                 foreach (Graphic graphic in tabs[i].GetComponentsInChildren<Graphic>())
                     if (graphic != tabs[i].image)
                         graphic.color = i == index ? onColor : offColor;

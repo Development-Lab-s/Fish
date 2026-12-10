@@ -7,11 +7,15 @@ namespace Works.RYU.Script.EventChannel.SO
     {
         public readonly FishDataSO Data;
         public readonly CaughtFish Fish;
+        public readonly bool IsNew;
+        public readonly bool IsRecord;
 
-        public CatchResult(FishDataSO data, CaughtFish fish)
+        public CatchResult(FishDataSO data, CaughtFish fish, bool isNew, bool isRecord)
         {
             Data = data;
             Fish = fish;
+            IsNew = isNew;
+            IsRecord = isRecord;
         }
     }
 

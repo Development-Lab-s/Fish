@@ -1,9 +1,10 @@
-using System;
+using DG.Tweening;
 using TMPro;
 using UnityEngine;
 using Works.RYU.Script.EventChannel;
 using Works.RYU.Script.EventChannel.SO;
 using Works.RYU.Script.FSM;
+using Works.RYU.Script.UI;
 
 namespace Works.RYU.Script
 {
@@ -11,13 +12,19 @@ namespace Works.RYU.Script
    {
       public static UIManager Instance;
 
+      [SerializeField] private UIConfigSO config;
       [SerializeField] private FailReasonEventSO failEvent;
+      [SerializeField] private GameObject noticeRoot;
       
       [SerializeField] private TextMeshProUGUI gyroText;
       [SerializeField] private TextMeshProUGUI angleText;
       [SerializeField] private TextMeshProUGUI onTuchText;
       [SerializeField] private TextMeshProUGUI noticeText;
       [SerializeField] private TextMeshProUGUI stateText;
+
+      private Tween _noticeHide;
+
+      public UIConfigSO Config => config;
 
       private void Awake()
       {
@@ -32,32 +39,20 @@ namespace Works.RYU.Script
          failEvent.OnEventRaised += HandleFailEvent;
       }
 
+      private void Start()
+      {
+         SetnoticeText("");
+      }
+
       private void OnDisable()
       {
          failEvent.OnEventRaised -= HandleFailEvent;
+         _noticeHide?.Kill();
       }
 
       private void HandleFailEvent(FailReason obj)
       {
-         switch (obj)
-         {
-            case FailReason.CastFail:
-               noticeText.SetText("던지기 실패");
-               break;
-            case FailReason.Escape:
-               noticeText.SetText("물고기 탈출");
-               break;
-            case FailReason.Miss:
-               noticeText.SetText("놓쳤어! 큰 진동이 오면 바로 폰을 확 들어");
-               break;
-            case FailReason.EarlyStrike:
-               noticeText.SetText("빈 바늘… 너무 일찍 챘어! 크게 \"쿵\" 올 때까지 기다려");
-               break;
-            case FailReason.YankFail:
-               noticeText.SetText("타이밍을 놓쳤어. 엄청 큰 진동이 오면 바로 뒤로 제쳐!");
-               break;
-               
-         }
+         SetnoticeText(config.failMessages[(int)obj]);
       }
 
       public void SetGyroText(float x, float y, float z)
@@ -79,6 +74,9 @@ namespace Works.RYU.Script
       public void SetnoticeText(string text)
       {
          noticeText.SetText(text);
+         noticeRoot.SetActive(text != "");
+         _noticeHide?.Kill();
+         _noticeHide = DOVirtual.DelayedCall(3f, () => noticeRoot.SetActive(false));
       }
 
       public void SetStateText(string text)
