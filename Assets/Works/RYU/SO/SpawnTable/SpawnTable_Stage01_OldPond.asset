@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91fcd42835f24420bc099faeed9eb3b3, type: 3}
+  m_Name: SpawnTable_Stage01_OldPond
+  m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.SpawnTableSO
+  entries:
+  - fishData: {fileID: 11400000, guid: 523f9bdc9f6c22242a10cf0b698008c9, type: 2}
+    weight: 40
+  - fishData: {fileID: 11400000, guid: 87f20d46db328b849b74c18bbefce0e5, type: 2}
+    weight: 40
+  - fishData: {fileID: 11400000, guid: 58c2fd8338efe9e4b871c1493cf5aad0, type: 2}
+    weight: 25
+  - fishData: {fileID: 11400000, guid: d6ecfa853a2290e4489c4bb806f9edb2, type: 2}
+    weight: 25
+  - fishData: {fileID: 11400000, guid: f775f6d6e11612a4a8e21e69d136f60f, type: 2}
+    weight: 10

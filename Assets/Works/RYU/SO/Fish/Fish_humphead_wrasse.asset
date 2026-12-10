@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b67c71677d84409bf44cd6fdcd61717, type: 3}
+  m_Name: Fish_humphead_wrasse
+  m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
+  id: humphead_wrasse
+  displayName: "\uB098\uD3F4\uB808\uC639\uD53C\uC2DC"
+  sprite: {fileID: 0}
+  prefab: {fileID: 1295719879895560698, guid: 454eb680b2b21c240905a5d5463c8e90, type: 3}
+  minSize: 60
+  maxSize: 200
+  minSellPrice: 1200
+  maxSellPrice: 2500
+  fishGrade: 3
+  catchType: 0

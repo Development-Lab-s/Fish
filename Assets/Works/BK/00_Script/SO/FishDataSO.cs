@@ -8,6 +8,7 @@ namespace Works.BK._00_Script.SO
         public string id;
         public string displayName;
         public Sprite sprite;
+        public GameObject prefab;
         [Min(0)]public float minSize;
         [Min(0)]public float maxSize;
         [Min(0)]public int minSellPrice;

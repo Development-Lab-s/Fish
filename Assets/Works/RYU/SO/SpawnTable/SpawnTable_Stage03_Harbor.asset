@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91fcd42835f24420bc099faeed9eb3b3, type: 3}
+  m_Name: SpawnTable_Stage03_Harbor
+  m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.SpawnTableSO
+  entries:
+  - fishData: {fileID: 11400000, guid: b3a058e5fb8eef64b98b5c0e88bde38e, type: 2}
+    weight: 40
+  - fishData: {fileID: 11400000, guid: 297c131f7c06ac54a956e3b8e764ea4d, type: 2}
+    weight: 25
+  - fishData: {fileID: 11400000, guid: 9b0d1c48d4830b342b692c4a99d4057b, type: 2}
+    weight: 25
+  - fishData: {fileID: 11400000, guid: 6cfe484fd47ea2b408312aeb7c532d08, type: 2}
+    weight: 25
+  - fishData: {fileID: 11400000, guid: 43361ce2c0b3ac94699a22248cb1f169, type: 2}
+    weight: 10
+  - fishData: {fileID: 11400000, guid: d4af83b8567ad3041a49da6b05023eae, type: 2}
+    weight: 10
+  - fishData: {fileID: 11400000, guid: ba04cf3dbd240914d8e3cf294030377d, type: 2}
+    weight: 3

@@ -5,7 +5,6 @@ namespace Works.RYU.Script.MiniGame.Board
 {
     public enum BandColor { Red, Green, Yellow, Gray }
 
-    // 위치 0 = 무지개 왼쪽 끝, 1 = 오른쪽 끝. 왼→오 흐름 = 시계방향.
     public enum ReelDirection { Clockwise, CounterClockwise }
 
     [Serializable]
@@ -18,10 +17,10 @@ namespace Works.RYU.Script.MiniGame.Board
     public class ReelBand
     {
         public BandColor Color;
-        public float Head;     // 진행 방향 앞쪽 끝
-        public float Length;   // 기본 길이 (고무줄 배율 적용 전)
-        public float Min, Max; // 실제 차지 구간 (흐름 전략이 매 프레임 갱신)
-        public bool Used;      // 노랑 보너스 1회 사용 여부
+        public float Head;     
+        public float Length;   
+        public float Min, Max; 
+        public bool Used;     
 
         public bool Covers(float pos) => pos >= Min && pos <= Max;
     }
@@ -33,8 +32,6 @@ namespace Works.RYU.Script.MiniGame.Board
         public float Velocity;
     }
 
-    // 한 방향으로 흐르는 띠 줄. Direction = 맞춰야 하는 회전 방향.
-    // 규칙: 띠가 오는 쪽으로 돌린다 (오른쪽에서 오면 시계, 왼쪽에서 오면 반시계) → 띠의 움직임과 반대.
     public class ReelLane
     {
         public readonly ReelDirection Direction;
@@ -50,7 +47,6 @@ namespace Works.RYU.Script.MiniGame.Board
             End = end;
         }
 
-        // 띠가 움직이는 방향 (+ = 위치 0→1, 왼쪽→오른쪽). 시계로 돌려야 하는 줄의 띠는 오른쪽에서 왼쪽으로 온다.
         public int Sign => Direction == ReelDirection.Clockwise ? -1 : 1;
 
         public void UpdateBounds(ReelBand band, float lengthScale)
@@ -71,7 +67,6 @@ namespace Works.RYU.Script.MiniGame.Board
         }
     }
 
-    // 무지개 위의 모든 상태. 판정과 화면이 둘 다 이것만 읽는다.
     public class ReelBoard
     {
         public readonly List<ReelLane> Lanes = new();
@@ -79,12 +74,10 @@ namespace Works.RYU.Script.MiniGame.Board
         public readonly IReadOnlyList<BandSpec> Pattern;
         public float Time;
         public float LengthScale = 1f;
-        public float ViewOffset;   // 무지개 자체 회전 각도 (역전)
-        public bool Loop;          // 보름달: 원형으로 이어짐
+        public float ViewOffset;   
+        public bool Loop;        
 
         public ReelBoard(IReadOnlyList<BandSpec> pattern) => Pattern = pattern;
-
-        public ReelLane LaneFor(ReelDirection dir) => Lanes.Find(l => l.Direction == dir);
 
         public ReelBand AnyBandAt(float pos)
         {

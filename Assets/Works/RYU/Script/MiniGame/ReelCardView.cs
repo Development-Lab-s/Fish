@@ -38,7 +38,7 @@ namespace Works.RYU.Script.MiniGame
             escapeLabel.SetText(g > 80f ? $"도망치기 직전! {g:F0}%" : $"{g:F0}% · 0이 되면 잡아");
 
             float j = miniGame.IsTurning ? miniGame.LastJudge : 0f;
-            directionLabel.SetText(j < 0f ? "잘 감기는 중" : j > 0f ? "빨강! 멈추거나 반대로" : "");
+            directionLabel.SetText(j < 0f ? "잘 감기는 중" : j > 0f ? "빨강! 잠깐 멈춰" : "");
             directionLabel.color = j < 0f ? good : bad;
         }
     }
