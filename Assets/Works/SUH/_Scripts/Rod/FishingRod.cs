@@ -78,7 +78,7 @@ namespace Works.SUH._Scripts.Rod
             _castPending = true;
 
             if (_charging) _animator.Resume();
-            else _animator.Play(RodPose.Cast);
+            else _animator.PlayFrom(RodPose.Cast, data.windUpTime);
             _charging = false;
         }
 

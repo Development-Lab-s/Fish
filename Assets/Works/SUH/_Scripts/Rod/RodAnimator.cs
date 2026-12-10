@@ -6,6 +6,7 @@ namespace Works.SUH._Scripts.Rod
     public sealed class RodAnimator
     {
         private const float FadeTime = 0.12f;
+        private const float SkipFadeTime = 0.03f;
 
         private static readonly int[] PoseHashes = CreateHashes();
 
@@ -17,6 +18,12 @@ namespace Works.SUH._Scripts.Rod
         {
             _animator.speed = 1f;
             _animator.CrossFadeInFixedTime(PoseHashes[(int)pose], FadeTime);
+        }
+
+        public void PlayFrom(RodPose pose, float normalizedTime)
+        {
+            _animator.speed = 1f;
+            _animator.CrossFade(PoseHashes[(int)pose], SkipFadeTime, 0, normalizedTime);
         }
 
         public void Hold(RodPose pose, float normalizedTime)
