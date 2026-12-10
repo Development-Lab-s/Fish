@@ -83,7 +83,7 @@ Material:
     m_Colors:
     - _DeepColor: {r: 0.06, g: 0.48, b: 0.55, a: 0.95}
     - _FoamColor: {r: 0.85, g: 0.85, b: 0.6, a: 0.8}
-    - _HorizonColor: {r: 0.78, g: 0.94, b: 0.97, a: 0.45}
+    - _HorizonColor: {r: 0.98, g: 0.9, b: 0.78, a: 0.45}
     - _ScrollPhase: {r: 0, g: 0, b: 0, a: 0}
     - _ShallowColor: {r: 0.45, g: 0.88, b: 0.78, a: 0.5}
     - _SpecularColor: {r: 1, g: 1, b: 1, a: 1}
