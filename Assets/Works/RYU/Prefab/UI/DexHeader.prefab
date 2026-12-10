@@ -68,8 +68,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\uC9C0\uC5ED"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 71cf94c10a423694e97cdcc04f89fd11, type: 2}
-  m_sharedMaterial: {fileID: 8326112521637041625, guid: 71cf94c10a423694e97cdcc04f89fd11, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 277c63d88953b604883d07a9f740f4b0, type: 2}
+  m_sharedMaterial: {fileID: 6359503835208457468, guid: 277c63d88953b604883d07a9f740f4b0, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
