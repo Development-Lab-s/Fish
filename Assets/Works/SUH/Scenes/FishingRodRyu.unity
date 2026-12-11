@@ -909,6 +909,57 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 176100136}
   m_CullTransparentMesh: 1
+--- !u!1 &236727108
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 236727109}
+  - component: {fileID: 236727110}
+  m_Layer: 0
+  m_Name: Environment
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &236727109
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 236727108}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &236727110
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 236727108}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6884773930c508e449e5f87eabf7c1ce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Works.SUH._Scripts.Environment.StageScenery
+  applier: {fileID: 508800786}
+  maps:
+  - Map01_OldPond
+  - Map02_JungleRiver
+  - Map03_Harbor
+  - Map04_TropicalIsland
+  - Map05_OpenSea
 --- !u!1 &263613302
 GameObject:
   m_ObjectHideFlags: 0
@@ -10371,7 +10422,7 @@ Transform:
   m_GameObject: {fileID: 1700000001}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.95, y: 0.9, z: 1}
+  m_LocalPosition: {x: 0.42, y: 0.98, z: 0.2}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -10431,15 +10482,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9162398551337323073, guid: 0863105f826658c47a9532021b74ecff, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.5
+      value: 0.85
       objectReference: {fileID: 0}
     - target: {fileID: 9162398551337323073, guid: 0863105f826658c47a9532021b74ecff, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.5
+      value: 0.85
       objectReference: {fileID: 0}
     - target: {fileID: 9162398551337323073, guid: 0863105f826658c47a9532021b74ecff, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.5
+      value: 0.85
       objectReference: {fileID: 0}
     - target: {fileID: 9162398551337323073, guid: 0863105f826658c47a9532021b74ecff, type: 3}
       propertyPath: m_LocalPosition.x
@@ -10455,7 +10506,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9162398551337323073, guid: 0863105f826658c47a9532021b74ecff, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.7084971
+      value: 0.6946584
       objectReference: {fileID: 0}
     - target: {fileID: 9162398551337323073, guid: 0863105f826658c47a9532021b74ecff, type: 3}
       propertyPath: m_LocalRotation.x
@@ -10463,7 +10514,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9162398551337323073, guid: 0863105f826658c47a9532021b74ecff, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.7057137
+      value: -0.7193398
       objectReference: {fileID: 0}
     - target: {fileID: 9162398551337323073, guid: 0863105f826658c47a9532021b74ecff, type: 3}
       propertyPath: m_LocalRotation.z
@@ -10475,7 +10526,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9162398551337323073, guid: 0863105f826658c47a9532021b74ecff, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: -89.775
+      value: -92
       objectReference: {fileID: 0}
     - target: {fileID: 9162398551337323073, guid: 0863105f826658c47a9532021b74ecff, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -10639,6 +10690,56 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1733480003}
   m_CullTransparentMesh: 1
+--- !u!1 &1753864116
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1753864118}
+  - component: {fileID: 1753864117}
+  m_Layer: 0
+  m_Name: DevMode
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1753864117
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1753864116}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 123fc1ecb6866194fb469fad68495647, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Works.SUH._Scripts.Dev.DevUnlock
+  applier: {fileID: 508800786}
+  miniGame: {fileID: 1593974099}
+  enableInReleaseBuild: 1
+  addMoneyAmount: 10000
+  devIconSprite: {fileID: 0}
+  font: {fileID: 0}
+--- !u!4 &1753864118
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1753864116}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1755081350
 GameObject:
   m_ObjectHideFlags: 0
@@ -13257,103 +13358,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2133734733}
   m_CullTransparentMesh: 1
---- !u!1 &236727108
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 236727109}
-  - component: {fileID: 236727110}
-  m_Layer: 0
-  m_Name: Environment
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &236727109
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 236727108}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &236727110
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 236727108}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6884773930c508e449e5f87eabf7c1ce, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Works.SUH._Scripts.Environment.StageScenery
-  applier: {fileID: 508800786}
-  maps:
-  - Map01_OldPond
-  - Map02_JungleRiver
-  - Map03_Harbor
-  - Map04_TropicalIsland
-  - Map05_OpenSea
---- !u!1 &1753864116
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1753864118}
-  - component: {fileID: 1753864117}
-  m_Layer: 0
-  m_Name: DevMode
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1753864117
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1753864116}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 123fc1ecb6866194fb469fad68495647, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Works.SUH._Scripts.Dev.DevUnlock
-  applier: {fileID: 508800786}
-  miniGame: {fileID: 1593974099}
---- !u!4 &1753864118
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1753864116}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

@@ -1,5 +1,7 @@
 Sketchfab models - CC Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/)
 Changes: meshes cleaned and rescaled, textures resized and merged, billboard images rendered from the models.
+Old Lighthouse and Harbor Navigation Buoy: base color textures repainted because the source maps were empty.
+Old Concrete Building Pack: walls simplified to quads, window emission maps added.
 
 Rusty Railing - tomrevill - https://sketchfab.com/3d-models/8bf0e725e33a4e6d90f6803610118eaa
 Damaged Chainlink Fence - Arsen Ismailov - https://sketchfab.com/3d-models/2de20806f13e42179db627d263901ff4
@@ -10,6 +12,12 @@ Breakwater and Roadblock - Arash_hamrah - https://sketchfab.com/3d-models/5e2e0a
 Coconut Palm - evolveduk - https://sketchfab.com/3d-models/26e787f2ff2e4c0fb004c3b0210805a3
 Kauai Island, Hawaii - Pacific Ocean - Nate Loper - https://sketchfab.com/3d-models/a108514634fe439b9bade0456bfd5bd8
 Fishing Ship game-ready asset - Dominik Biały - https://sketchfab.com/3d-models/f791868a8b5f4996a49a3c8cd99336f6
+Old Lighthouse - nirved - https://sketchfab.com/3d-models/19e1ff049db74dc8b6173976417c1048
+Harbor Navigation Buoy - TGVMisterH - https://sketchfab.com/3d-models/62f7c151f4c048508b8cf5526f8588f9
+Old Concrete Building Pack | Lowpoly - Fridqeir - https://sketchfab.com/3d-models/4387dbb08a37418e8c07c992a5a9500a
+
+Sketchfab Standard License (https://sketchfab.com/licenses)
+5 Ocean Buoys Collection - rescue3d - https://sketchfab.com/3d-models/6ba2de66b36c46acb4adcdf6cca09412
 
 Poly Haven textures - CC0
 Weathered Planks - https://polyhaven.com/a/weathered_planks
