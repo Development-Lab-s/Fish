@@ -26,7 +26,7 @@ namespace Works.RYU.Script.FSM.States
             _refAt = _timer.SetTimer(RefDelay);
             Vibration.Vibrate(1000);
             Owner.PlaySfx(Owner.Sounds.Yank);
-            UIManager.Instance.SetnoticeText("지금! 폰을 뒤로 확 제쳐!");
+            UIManager.Instance.SetnoticeText(UIManager.Instance.Config.yankGuide);
         }
 
         public override void UpdateState()

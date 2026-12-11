@@ -15,6 +15,8 @@ namespace Works.RYU.Script.FSM.States
         private ITimerService _timer;
         private float _enterTime;
         private float _nextFlap;
+        private FishDataSO _data;
+        private CaughtFish _fish;
 
         public CatchState(StateMachine stateMachine, FishingController owner) : base(stateMachine, owner)
         {
@@ -27,17 +29,33 @@ namespace Works.RYU.Script.FSM.States
             _nextFlap = _timer.SetTimer(Random.Range(0.35f, 0.6f));
 
             Owner.ConfirmEvent.OnEventRaised += HandleConfirm;
+            Owner.SellEvent.OnEventRaised += HandleSell;
             Vibration.VibratePattern(CatchPattern);
             Owner.PlaySfx(Owner.Sounds.Catch);
             Owner.CatchEvent.Raise();
 
-            FishDataSO data = Owner.Stage.Current.spawnTable.Pick();
-            CaughtFish fish = data.Catch();
-            Owner.Stage.Save.AddCatch(fish);
-            Owner.FishCaughtEvent.Raise(new CatchResult(data, fish));
+            _data = Owner.Stage.Current.spawnTable.Pick();
+            _fish = _data.Catch();
+            CaughtFish best = Owner.Stage.Save.BestOf(_data.id);
+            bool isNew = best == null;
+            bool isRecord = !isNew && _fish.size > best.size;
+            Owner.Stage.Save.AddCatch(_fish);
+            Owner.FishCaughtEvent.Raise(new CatchResult(_data, _fish, isNew, isRecord));
         }
 
         private void HandleConfirm() => StateMachine.ChangeState(State.Idle);
+
+        private void HandleSell()
+        {
+            PlayerSaveSO save = Owner.Stage.Save;
+            int price = _data.PriceOf(_fish.size);
+            save.caughtFish.Remove(_fish);
+            save.money += price;
+            save.sellMoney += price;
+            save.Save();
+            UIManager.Instance.SetnoticeText(string.Format(UIManager.Instance.Config.soldFormat, price));
+            StateMachine.ChangeState(State.Idle);
+        }
 
         public override void UpdateState()
         {
@@ -58,6 +76,7 @@ namespace Works.RYU.Script.FSM.States
         public override void Exit()
         {
             Owner.ConfirmEvent.OnEventRaised -= HandleConfirm;
+            Owner.SellEvent.OnEventRaised -= HandleSell;
         }
     }
 }

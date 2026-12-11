@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
@@ -23,11 +24,21 @@ namespace Works.BK._00_Script.SO
         public List<int> ownedRods = new();
         public int nowRod;
 
+        public bool tutorialDone;
+
+        public bool vibrationOn = true;
+        public float soundVolume = 1f;
+        public bool soundMuted;
+        public bool showDebug;
+
+        public event Action OnChanged;
+
         private static string SavePath => Path.Combine(Application.persistentDataPath, "player_save.json");
 
         public void Save()
         {
             File.WriteAllText(SavePath, JsonUtility.ToJson(this));
+            OnChanged?.Invoke();
         }
 
         public void Load()

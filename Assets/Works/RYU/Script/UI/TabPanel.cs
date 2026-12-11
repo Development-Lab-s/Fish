@@ -8,6 +8,8 @@ namespace Works.RYU.Script.UI
     public abstract class TabPanel : MonoBehaviour
     {
         [SerializeField] protected StageApplier stage;
+        [SerializeField] protected UIConfigSO config;
+        [SerializeField] protected ConfirmPopup confirm;
         [SerializeField] protected Transform content;
         [SerializeField] protected TextMeshProUGUI info;
         [SerializeField] protected ListItem itemPrefab;
@@ -24,5 +26,18 @@ namespace Works.RYU.Script.UI
         }
 
         protected abstract void Fill();
+
+        protected Color StateColor(ItemState state) => config.stateColors[(int)state];
+
+        protected void Buy(string itemName, int price, System.Action onBought)
+        {
+            confirm.Show(string.Format(config.buyConfirmFormat, itemName, price), () =>
+            {
+                Save.money -= price;
+                onBought();
+                Save.Save();
+                Refresh();
+            });
+        }
     }
 }

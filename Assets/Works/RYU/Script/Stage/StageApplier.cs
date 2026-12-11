@@ -22,9 +22,13 @@ namespace Works.RYU.Script.Stage
         public StageDataSO[] Stages => stages;
         public PlayerSaveSO Save => playerSave;
 
-        private void Start()
+        private void Awake()
         {
             playerSave.Load();
+        }
+
+        private void Start()
+        {
             EnableCameraPost();
             Apply(stages[Mathf.Clamp(playerSave.nowStage, 0, stages.Length - 1)]);
         }
@@ -100,8 +104,8 @@ namespace Works.RYU.Script.Stage
         public void Move(int index)
         {
             playerSave.nowStage = index;
-            playerSave.Save();
             Apply(stages[index]);
+            playerSave.Save();
         }
 
         public FishDataSO FindFish(string fishId)
