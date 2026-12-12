@@ -18,10 +18,7 @@ namespace Works.RYU.Script.MiniGame
         [SerializeField] private float readRadius = 294f;
 
         [Header("색")]
-        [SerializeField] private Color red = new(0.91f, 0.35f, 0.31f);
-        [SerializeField] private Color green = new(0.435f, 0.827f, 0.561f);
-        [SerializeField] private Color yellow = new(0.949f, 0.757f, 0.306f);
-        [SerializeField] private Color gray = new(0.54f, 0.58f, 0.6f);
+        [SerializeField] private Color[] bandColors;
         [SerializeField] private Color good = new(0.498f, 0.82f, 0.545f);
         [SerializeField] private Color bad = new(1f, 0.478f, 0.4f);
         [SerializeField] private Color idle = new(0.953f, 0.929f, 0.886f, 0.35f);
@@ -74,9 +71,9 @@ namespace Works.RYU.Script.MiniGame
                 {
                     float tail = lane.Sign > 0 ? band.Min : band.Max;
                     float end = tail - lane.Sign * display.TrailLength;
-                    DrawBand(Mathf.Min(tail, end), Mathf.Max(tail, end), green, alpha * 0.35f, board, span);
+                    DrawBand(Mathf.Min(tail, end), Mathf.Max(tail, end), bandColors[(int)BandColor.Green], alpha * 0.35f, board, span);
                 }
-                DrawBand(band.Min, band.Max, ColorOf(band.Color), alpha, board, span);
+                DrawBand(band.Min, band.Max, bandColors[(int)band.Color], alpha, board, span);
             }
             for (int i = _bandUsed; i < _bandPool.Count; i++)
                 _bandPool[i].gameObject.SetActive(false);
@@ -167,13 +164,5 @@ namespace Works.RYU.Script.MiniGame
                 Vibration.Vibrate(60);
             _wasOnGreen = onGreen;
         }
-
-        private Color ColorOf(BandColor c) => c switch
-        {
-            BandColor.Green => green,
-            BandColor.Yellow => yellow,
-            BandColor.Gray => gray,
-            _ => red
-        };
     }
 }

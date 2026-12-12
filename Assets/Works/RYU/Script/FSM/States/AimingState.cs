@@ -73,10 +73,11 @@ namespace Works.RYU.Script.FSM.States
 
             float swing = Owner.Sensor.AngleDrop(SwingWindow);
             bool timeOver = !_timer.IsInTime(_deadLine);
-            if (!timeOver && swing < Owner.SwingAngle)
+            bool swung = _ready && swing >= Owner.SwingAngle;
+            if (!timeOver && !swung)
                 return;
 
-            if (_ready && !timeOver)
+            if (swung)
             {
                 Vibration.VibratePattern(FlightPattern);
                 Owner.PlaySfx(Owner.Sounds.Cast);

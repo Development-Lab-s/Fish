@@ -30,7 +30,7 @@ namespace Works.RYU.Script.UI
                     : config.lockedLabel;
 
                 List<SpawnTableSO.Entry> entries = data.spawnTable.entries;
-                int found = entries.Count(e => Save.BestOf(e.fishData.id) != null);
+                int found = entries.Count(e => Caught.BestOf(e.fishData.id) != null);
                 string detail = !open && !next ? config.lockedReason : string.Format(itemPrefab.DetailFormat, found, entries.Count);
 
                 ListItem item = Instantiate(itemPrefab, content);

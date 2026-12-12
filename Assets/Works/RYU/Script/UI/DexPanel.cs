@@ -14,21 +14,22 @@ namespace Works.RYU.Script.UI
 
         protected override void Fill()
         {
-            var allFish = new HashSet<FishDataSO>();
+            FishDataSO[] allFish = stage.FishList.fishes;
             foreach (StageDataSO stageData in stage.Stages)
             {
                 List<SpawnTableSO.Entry> entries = stageData.spawnTable.entries;
                 TextMeshProUGUI header = Instantiate(headerPrefab, content);
                 Transform grid = Instantiate(gridPrefab, content);
                 int found = 0;
+                int total = 0;
 
-                foreach (SpawnTableSO.Entry entry in entries)
+                foreach (FishDataSO fish in allFish)
                 {
-                    FishDataSO fish = entry.fishData;
-                    CaughtFish best = Save.BestOf(fish.id);
+                    if (!entries.Exists(e => e.fishData == fish)) continue;
+                    CaughtFish best = Caught.BestOf(fish.id);
                     UIConfigSO.GradeStyle grade = config.Grade(fish.fishGrade);
                     ListItem card = Instantiate(itemPrefab, grid);
-                    allFish.Add(fish);
+                    total++;
 
                     if (best != null)
                     {
@@ -46,10 +47,10 @@ namespace Works.RYU.Script.UI
                     }
                 }
 
-                header.SetText(string.Format(headerPrefab.text, stageData.displayName, found, entries.Count));
+                header.SetText(string.Format(headerPrefab.text, stageData.displayName, found, total));
             }
 
-            info.SetText(string.Format(InfoFormat, Save.dex.Count, allFish.Count));
+            info.SetText(string.Format(InfoFormat, Caught.fishes.Count, allFish.Length));
         }
     }
 }

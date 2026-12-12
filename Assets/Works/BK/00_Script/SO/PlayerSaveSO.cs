@@ -19,7 +19,6 @@ namespace Works.BK._00_Script.SO
         public int sellMoney;
         public int lastOnTime;
 
-        public List<CaughtFish> dex = new();
         public List<int> ownedRods = new();
         public int nowRod;
 
@@ -46,16 +45,9 @@ namespace Works.BK._00_Script.SO
                 JsonUtility.FromJsonOverwrite(File.ReadAllText(SavePath), this);
         }
 
-        public CaughtFish BestOf(string fishId) => dex.Find(d => d.fishId == fishId);
-
         public void AddCatch(CaughtFish fish)
         {
             caughtFish.Add(fish);
-            CaughtFish best = BestOf(fish.fishId);
-            if (best == null)
-                dex.Add(new CaughtFish { fishId = fish.fishId, size = fish.size });
-            else
-                best.size = Mathf.Max(best.size, fish.size);
             Save();
         }
     }

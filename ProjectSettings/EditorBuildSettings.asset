@@ -6,26 +6,8 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Works/SUH/Scenes/FishingRodRyu.unity
-    guid: f2d469d9b381494eb4d15ca15097e051
-  - enabled: 1
-    path: Assets/Works/RYU/Scenes/SampleScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
-  - enabled: 1
-    path: Assets/Works/SUH/Scenes/Maps/Map01_OldPond.unity
-    guid: 7e6a35c1af0022c43b01c57afdfe6902
-  - enabled: 1
-    path: Assets/Works/SUH/Scenes/Maps/Map02_JungleRiver.unity
-    guid: 345dd34c9f1a35a40b6a465ba2e762bb
-  - enabled: 1
-    path: Assets/Works/SUH/Scenes/Maps/Map03_Harbor.unity
-    guid: b842973aed649384cac40946d43e5629
-  - enabled: 1
-    path: Assets/Works/SUH/Scenes/Maps/Map04_TropicalIsland.unity
-    guid: 0bd4fd5ac7fd0db47b16475f45e6414b
-  - enabled: 1
-    path: Assets/Works/SUH/Scenes/Maps/Map05_OpenSea.unity
-    guid: 76568ff6b3c496d47b756486db8b3802
+    path: Assets/Works/RYU/Scenes/MainScene.unity
+    guid: 88ece230162973348a73fd2cceb47f42
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

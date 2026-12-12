@@ -79,6 +79,7 @@ namespace Works.RYU.Script
         public void SetReference()
         {
             _referenceAttitude = PlayerInput.AttitudeRotation;
+            _history.Clear();
         }
 
         public float ReturnAngle()

@@ -2,6 +2,8 @@ using UnityEngine;
 
 namespace Works.BK._00_Script.SO
 {
+    public enum FishShape { Fish, Shark, Ray, Turtle }
+
     [UnityEngine.CreateAssetMenu(fileName = "FishData", menuName = "SO/FishDataSO", order = 0)]
     public class FishDataSO : ScriptableObject
     {
@@ -15,6 +17,8 @@ namespace Works.BK._00_Script.SO
         [Min(0)]public int maxSellPrice;
         public FishGrade fishGrade;
         public CatchType catchType;
+        public FishShape shape;
+        [Range(0.5f, 1f)] public float previewPadding = 1f;
 
         public float RollSize()
         {

@@ -142,7 +142,7 @@ namespace Works.RYU.Script
             shine.gameObject.SetActive(true);
             fishImage.ForceUpdateRectTransforms();
             Rect fishRect = fishImage.rect;
-            preview.Show(result.Data.prefab, result.Data.id, fishRect.width / Mathf.Max(1f, fishRect.height));
+            preview.Show(result.Data, fishRect.width / Mathf.Max(1f, fishRect.height));
             PlayReveal(result.IsNew);
         }
 
