@@ -77,6 +77,9 @@ Shader "Fish/GradientSky"
             CBUFFER_END
 
             float4 _FishSunDirection;
+            float4 _FishMoonDirection;
+            float4 _FishStarAxis;
+            float _FishNight;
 
             struct Attributes
             {
@@ -131,6 +134,124 @@ Shader "Fish/GradientSky"
                 return value * 1.388 + 0.498;
             }
 
+            float3 RotateAround(float3 v, float3 axis, float angle)
+            {
+                float s, c;
+                sincos(angle, s, c);
+                return v * c + cross(axis, v) * s + axis * dot(axis, v) * (1.0 - c);
+            }
+
+            float2 CubeFace(float3 d, out float face)
+            {
+                float3 a = abs(d);
+                if (a.x >= a.y && a.x >= a.z)
+                {
+                    face = d.x > 0 ? 0 : 1;
+                    return d.yz / a.x;
+                }
+                if (a.y >= a.z)
+                {
+                    face = d.y > 0 ? 2 : 3;
+                    return d.xz / a.y;
+                }
+                face = d.z > 0 ? 4 : 5;
+                return d.xy / a.z;
+            }
+
+            half3 StarLayer(float2 faceUV, float face, float scale, float chance, float pixel, float seed, float horizon)
+            {
+                float2 cellPos = faceUV * scale;
+                float2 cell = floor(cellPos);
+                float3 key = float3(cell, face * 131.0 + seed);
+                float pick = Hash31(key);
+                if (pick < 1.0 - chance)
+                    return 0;
+
+                float2 center = float2(Hash31(key + 11.7), Hash31(key + 23.3)) * 0.5 + 0.25;
+                float2 offset = frac(cellPos) - center;
+                float rank = (pick - (1.0 - chance)) / chance;
+                float size = lerp(0.00035, 0.0011, rank * rank) * scale;
+                float radius = max(size, pixel * scale * 0.6);
+                float core = exp(-dot(offset, offset) / (radius * radius)) * (size / radius);
+                float bright = 0.25 + pow(rank, 6.0) * 4.0;
+
+                float warmth = Hash31(key + 51.9);
+                half3 tint = warmth < 0.2 ? half3(1.0, 0.76, 0.56) : (warmth < 0.5 ? half3(0.72, 0.84, 1.0) : half3(1.0, 0.97, 0.94));
+                float shimmer = 1.0 + (0.2 + 0.5 * horizon) * sin(_Time.y * (1.7 + warmth * 4.3) + pick * 91.0);
+                return tint * core * bright * shimmer;
+            }
+
+            half3 MilkyWay(float3 sd, out float band)
+            {
+                const float3 pole = float3(0.36, 0.62, 0.7);
+                float3 n = normalize(pole);
+                float3 t1 = normalize(cross(n, float3(0, 0, 1)));
+                float3 t2 = cross(n, t1);
+                float lat = dot(sd, n);
+                float2 uv = float2(dot(sd, t1), dot(sd, t2)) * 2.6 + lat * 4.0;
+
+                band = exp(-lat * lat * 28.0);
+                float haze = saturate(Fbm(uv + 7.3) * 1.2 - 0.15) * (0.6 + 0.4 * Fbm(uv * 3.1 - 2.4));
+                float dust = smoothstep(0.42, 0.62, Fbm(uv * 2.2 + 31.0)) * exp(-lat * lat * 220.0);
+                float heart = pow(saturate(dot(sd, t1)), 4.0);
+                half3 tint = lerp(half3(0.38, 0.44, 0.78), half3(1.0, 0.82, 0.62), heart * band);
+                return tint * band * haze * (1.0 - dust * 0.75) * (0.2 + heart * 0.35);
+            }
+
+            half3 Moon(float3 dir, float3 moonDir, float pixel, out float cover, out half3 glow)
+            {
+                const float radius = 0.022;
+                float3 right = normalize(cross(float3(0, 1, 0), moonDir));
+                float3 up = cross(moonDir, right);
+                float facing = dot(dir, moonDir);
+                float2 disc = float2(dot(dir, right), dot(dir, up)) / radius;
+                float r = length(disc);
+                cover = facing > 0 ? saturate((1.0 - r) / max(pixel / radius * 1.5, 0.02)) : 0;
+
+                float limb = sqrt(saturate(1.0 - r * r));
+                float maria = smoothstep(0.35, 0.65, Fbm(disc * 1.7 + 4.2));
+                float craters = Fbm(disc * 5.3 - 1.7);
+                half shade = lerp(0.62, 1.0, maria) * lerp(0.9, 1.05, craters) * lerp(0.75, 1.0, limb);
+
+                float lit = saturate(facing);
+                glow = half3(0.55, 0.65, 0.95) * (pow(lit, 2000.0) * 0.5 + pow(lit, 90.0) * 0.12);
+                return half3(1.0, 0.96, 0.88) * shade * 1.6;
+            }
+
+            half3 ShootingStar(float3 dir, float pixel)
+            {
+                const float period = 5.0;
+                const float life = 0.9;
+                float slot = floor(_Time.y / period);
+                float age = _Time.y - slot * period;
+                float roll = Hash31(float3(slot, 3.7, 1.3));
+                if (age > life || roll > 0.65)
+                    return 0;
+
+                float3 forward = -UNITY_MATRIX_V[2].xyz;
+                forward = normalize(float3(forward.x, 0, forward.z) + float3(0, 0, 1e-4));
+                float3 right = normalize(cross(float3(0, 1, 0), forward));
+                float facing = dot(dir, forward);
+                if (facing <= 0.05)
+                    return 0;
+
+                float2 view = float2(dot(dir, right), dir.y) / facing;
+                float side = roll < 0.325 ? 1.0 : -1.0;
+                float2 start = float2(Hash31(float3(slot, 5.1, 9.2)) * 1.6 - 0.8, 0.14 + Hash31(float3(slot, 8.3, 2.9)) * 0.22);
+                float2 travel = normalize(float2(side, -0.35 - Hash31(float3(slot, 1.9, 6.6)) * 0.5));
+                float progress = age / life;
+                float2 head = start + travel * progress * 0.5;
+                float2 tail = head - travel * 0.18 * saturate(progress * 4.0);
+
+                float2 trail = head - tail;
+                float2 toPixel = view - tail;
+                float along = saturate(dot(toPixel, trail) / max(dot(trail, trail), 1e-6));
+                float gap = length(toPixel - trail * along);
+                float width = max(0.002, pixel * 1.2);
+                float streak = exp(-gap * gap / (width * width)) * along * along;
+                return half3(0.9, 0.95, 1.0) * streak * sin(progress * PI) * 2.5;
+            }
+
             Varyings Vert(Attributes input)
             {
                 Varyings output = (Varyings)0;
@@ -144,6 +265,7 @@ Shader "Fish/GradientSky"
             half4 Frag(Varyings input) : SV_Target
             {
                 float3 dir = normalize(input.direction);
+                float pixel = length(fwidth(dir));
                 float height = dir.y - _HorizonOffset;
 
                 half3 color = lerp(_HorizonColor.rgb, _TopColor.rgb, pow(saturate(height), _TopExponent));
@@ -190,6 +312,35 @@ Shader "Fish/GradientSky"
                 float twinkle = 0.6 + 0.4 * sin(_Time.y * 2.5 + starHash * 97.0);
                 color += star * twinkle * _StarIntensity * saturate(dir.y * 4.0) * (1.0 - cloudMask);
             #endif
+
+                UNITY_BRANCH
+                if (_FishNight > 0.001)
+                {
+                    half clear = 1.0 - cloudMask * _CloudOpacity;
+                    half above = saturate(dir.y * 8.0);
+                    half horizon = saturate(1.0 - dir.y * 3.0);
+                    half extinction = lerp(0.35, 1.0, saturate(dir.y * 2.5));
+
+                    float3 starDir = RotateAround(dir, _FishStarAxis.xyz, _FishStarAxis.w);
+                    float band;
+                    half3 galaxy = MilkyWay(starDir, band);
+                    float face;
+                    float2 faceUV = CubeFace(starDir, face);
+                    half3 stars = StarLayer(faceUV, face, 45.0, 0.05, pixel, 1.3, horizon)
+                        + StarLayer(faceUV, face, 95.0, 0.06, pixel, 7.9, horizon)
+                        + StarLayer(faceUV, face, 180.0, 0.05 + band * 0.25, pixel, 15.1, horizon) * 0.6;
+
+                    float moonCover;
+                    half3 moonGlow;
+                    half3 moon = Moon(dir, normalize(_FishMoonDirection.xyz), pixel, moonCover, moonGlow);
+                    half moonUp = saturate(dir.y * 60.0 + 0.5);
+
+                    half3 nightSky = (galaxy + stars) * extinction * clear * above * (1.0 - moonCover * moonUp);
+                    nightSky += ShootingStar(dir, pixel) * clear * above;
+                    nightSky += moonGlow * moonUp * lerp(1.0, 0.6, cloudMask);
+                    color += nightSky * _FishNight;
+                    color = lerp(color, moon, moonCover * moonUp * _FishNight * (1.0 - cloudMask * _CloudOpacity * 0.8));
+                }
 
                 return half4(color, 1);
             }

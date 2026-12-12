@@ -1,0 +1,141 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ec88f15074d44de9570954c59b28255, type: 3}
+  m_Name: DayCycleData
+  m_EditorClassIdentifier: Assembly-CSharp::Works.SUH._Scripts.Environment.Data.DayCycleSO
+  <cycleSeconds>k__BackingField: 300
+  <startPhase>k__BackingField: 0.3
+  <noonTilt>k__BackingField: 30
+  <moonLead>k__BackingField: 0.15
+  <stageKeep>k__BackingField: 0.35
+  <nightDepth>k__BackingField: 25
+  <lightFadeAngle>k__BackingField: 6
+  <nightShadow>k__BackingField: 0.5
+  <environmentRefresh>k__BackingField: 1
+  <moments>k__BackingField:
+  - <phase>k__BackingField: 0
+    <skyTop>k__BackingField: {r: 0.3, g: 0.36, b: 0.62, a: 1}
+    <skyHorizon>k__BackingField: {r: 1, g: 0.62, b: 0.48, a: 1}
+    <skyBottom>k__BackingField: {r: 0.42, g: 0.36, b: 0.42, a: 1}
+    <sunGlow>k__BackingField: {r: 2.4, g: 1.2, b: 0.7, a: 1}
+    <cloudLit>k__BackingField: {r: 1, g: 0.72, b: 0.62, a: 1}
+    <cloudShade>k__BackingField: {r: 0.42, g: 0.36, b: 0.55, a: 1}
+    <light>k__BackingField: {r: 1, g: 0.66, b: 0.48, a: 1}
+    <lightIntensity>k__BackingField: 0.7
+    <fog>k__BackingField: {r: 0.82, g: 0.62, b: 0.56, a: 1}
+    <ambientSky>k__BackingField: {r: 0.45, g: 0.45, b: 0.66, a: 1}
+    <ambientEquator>k__BackingField: {r: 0.72, g: 0.55, b: 0.5, a: 1}
+    <ambientGround>k__BackingField: {r: 0.25, g: 0.2, b: 0.2, a: 1}
+  - <phase>k__BackingField: 0.08
+    <skyTop>k__BackingField: {r: 0.36, g: 0.58, b: 0.9, a: 1}
+    <skyHorizon>k__BackingField: {r: 0.98, g: 0.85, b: 0.72, a: 1}
+    <skyBottom>k__BackingField: {r: 0.55, g: 0.62, b: 0.66, a: 1}
+    <sunGlow>k__BackingField: {r: 2, g: 1.6, b: 1.1, a: 1}
+    <cloudLit>k__BackingField: {r: 1, g: 0.95, b: 0.88, a: 1}
+    <cloudShade>k__BackingField: {r: 0.68, g: 0.72, b: 0.86, a: 1}
+    <light>k__BackingField: {r: 1, g: 0.9, b: 0.76, a: 1}
+    <lightIntensity>k__BackingField: 1.1
+    <fog>k__BackingField: {r: 0.9, g: 0.86, b: 0.8, a: 1}
+    <ambientSky>k__BackingField: {r: 0.58, g: 0.68, b: 0.88, a: 1}
+    <ambientEquator>k__BackingField: {r: 0.8, g: 0.76, b: 0.7, a: 1}
+    <ambientGround>k__BackingField: {r: 0.35, g: 0.32, b: 0.28, a: 1}
+  - <phase>k__BackingField: 0.25
+    <skyTop>k__BackingField: {r: 0.26, g: 0.52, b: 0.92, a: 1}
+    <skyHorizon>k__BackingField: {r: 0.8, g: 0.9, b: 1, a: 1}
+    <skyBottom>k__BackingField: {r: 0.58, g: 0.7, b: 0.78, a: 1}
+    <sunGlow>k__BackingField: {r: 2.2, g: 2, b: 1.7, a: 1}
+    <cloudLit>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
+    <cloudShade>k__BackingField: {r: 0.7, g: 0.78, b: 0.9, a: 1}
+    <light>k__BackingField: {r: 1, g: 0.97, b: 0.92, a: 1}
+    <lightIntensity>k__BackingField: 1.35
+    <fog>k__BackingField: {r: 0.82, g: 0.9, b: 0.98, a: 1}
+    <ambientSky>k__BackingField: {r: 0.6, g: 0.74, b: 0.98, a: 1}
+    <ambientEquator>k__BackingField: {r: 0.78, g: 0.82, b: 0.84, a: 1}
+    <ambientGround>k__BackingField: {r: 0.42, g: 0.4, b: 0.36, a: 1}
+  - <phase>k__BackingField: 0.4
+    <skyTop>k__BackingField: {r: 0.3, g: 0.5, b: 0.86, a: 1}
+    <skyHorizon>k__BackingField: {r: 1, g: 0.88, b: 0.72, a: 1}
+    <skyBottom>k__BackingField: {r: 0.56, g: 0.62, b: 0.66, a: 1}
+    <sunGlow>k__BackingField: {r: 2.1, g: 1.6, b: 1, a: 1}
+    <cloudLit>k__BackingField: {r: 1, g: 0.94, b: 0.84, a: 1}
+    <cloudShade>k__BackingField: {r: 0.66, g: 0.68, b: 0.84, a: 1}
+    <light>k__BackingField: {r: 1, g: 0.86, b: 0.66, a: 1}
+    <lightIntensity>k__BackingField: 1.15
+    <fog>k__BackingField: {r: 0.92, g: 0.84, b: 0.74, a: 1}
+    <ambientSky>k__BackingField: {r: 0.58, g: 0.66, b: 0.88, a: 1}
+    <ambientEquator>k__BackingField: {r: 0.82, g: 0.74, b: 0.64, a: 1}
+    <ambientGround>k__BackingField: {r: 0.36, g: 0.32, b: 0.27, a: 1}
+  - <phase>k__BackingField: 0.47
+    <skyTop>k__BackingField: {r: 0.28, g: 0.3, b: 0.6, a: 1}
+    <skyHorizon>k__BackingField: {r: 1, g: 0.52, b: 0.3, a: 1}
+    <skyBottom>k__BackingField: {r: 0.42, g: 0.3, b: 0.32, a: 1}
+    <sunGlow>k__BackingField: {r: 2.6, g: 1.2, b: 0.45, a: 1}
+    <cloudLit>k__BackingField: {r: 1, g: 0.6, b: 0.42, a: 1}
+    <cloudShade>k__BackingField: {r: 0.48, g: 0.34, b: 0.52, a: 1}
+    <light>k__BackingField: {r: 1, g: 0.55, b: 0.32, a: 1}
+    <lightIntensity>k__BackingField: 0.85
+    <fog>k__BackingField: {r: 0.9, g: 0.55, b: 0.42, a: 1}
+    <ambientSky>k__BackingField: {r: 0.46, g: 0.42, b: 0.68, a: 1}
+    <ambientEquator>k__BackingField: {r: 0.82, g: 0.5, b: 0.4, a: 1}
+    <ambientGround>k__BackingField: {r: 0.28, g: 0.2, b: 0.18, a: 1}
+  - <phase>k__BackingField: 0.52
+    <skyTop>k__BackingField: {r: 0.14, g: 0.14, b: 0.36, a: 1}
+    <skyHorizon>k__BackingField: {r: 0.78, g: 0.36, b: 0.34, a: 1}
+    <skyBottom>k__BackingField: {r: 0.2, g: 0.16, b: 0.24, a: 1}
+    <sunGlow>k__BackingField: {r: 1.4, g: 0.5, b: 0.3, a: 1}
+    <cloudLit>k__BackingField: {r: 0.62, g: 0.36, b: 0.4, a: 1}
+    <cloudShade>k__BackingField: {r: 0.24, g: 0.18, b: 0.32, a: 1}
+    <light>k__BackingField: {r: 0.8, g: 0.45, b: 0.42, a: 1}
+    <lightIntensity>k__BackingField: 0.3
+    <fog>k__BackingField: {r: 0.42, g: 0.28, b: 0.34, a: 1}
+    <ambientSky>k__BackingField: {r: 0.3, g: 0.28, b: 0.48, a: 1}
+    <ambientEquator>k__BackingField: {r: 0.42, g: 0.3, b: 0.34, a: 1}
+    <ambientGround>k__BackingField: {r: 0.14, g: 0.11, b: 0.13, a: 1}
+  - <phase>k__BackingField: 0.57
+    <skyTop>k__BackingField: {r: 0.04, g: 0.06, b: 0.18, a: 1}
+    <skyHorizon>k__BackingField: {r: 0.16, g: 0.2, b: 0.4, a: 1}
+    <skyBottom>k__BackingField: {r: 0.06, g: 0.07, b: 0.14, a: 1}
+    <sunGlow>k__BackingField: {r: 0.3, g: 0.2, b: 0.3, a: 1}
+    <cloudLit>k__BackingField: {r: 0.2, g: 0.22, b: 0.34, a: 1}
+    <cloudShade>k__BackingField: {r: 0.08, g: 0.09, b: 0.16, a: 1}
+    <light>k__BackingField: {r: 0.55, g: 0.65, b: 1, a: 1}
+    <lightIntensity>k__BackingField: 0.3
+    <fog>k__BackingField: {r: 0.12, g: 0.15, b: 0.26, a: 1}
+    <ambientSky>k__BackingField: {r: 0.16, g: 0.2, b: 0.36, a: 1}
+    <ambientEquator>k__BackingField: {r: 0.12, g: 0.14, b: 0.24, a: 1}
+    <ambientGround>k__BackingField: {r: 0.05, g: 0.05, b: 0.08, a: 1}
+  - <phase>k__BackingField: 0.75
+    <skyTop>k__BackingField: {r: 0.01, g: 0.015, b: 0.05, a: 1}
+    <skyHorizon>k__BackingField: {r: 0.05, g: 0.07, b: 0.15, a: 1}
+    <skyBottom>k__BackingField: {r: 0.02, g: 0.025, b: 0.05, a: 1}
+    <sunGlow>k__BackingField: {r: 0, g: 0, b: 0, a: 1}
+    <cloudLit>k__BackingField: {r: 0.12, g: 0.14, b: 0.22, a: 1}
+    <cloudShade>k__BackingField: {r: 0.03, g: 0.04, b: 0.08, a: 1}
+    <light>k__BackingField: {r: 0.55, g: 0.66, b: 1, a: 1}
+    <lightIntensity>k__BackingField: 0.35
+    <fog>k__BackingField: {r: 0.05, g: 0.07, b: 0.13, a: 1}
+    <ambientSky>k__BackingField: {r: 0.1, g: 0.13, b: 0.26, a: 1}
+    <ambientEquator>k__BackingField: {r: 0.07, g: 0.09, b: 0.16, a: 1}
+    <ambientGround>k__BackingField: {r: 0.03, g: 0.03, b: 0.05, a: 1}
+  - <phase>k__BackingField: 0.93
+    <skyTop>k__BackingField: {r: 0.05, g: 0.07, b: 0.2, a: 1}
+    <skyHorizon>k__BackingField: {r: 0.3, g: 0.25, b: 0.42, a: 1}
+    <skyBottom>k__BackingField: {r: 0.07, g: 0.07, b: 0.13, a: 1}
+    <sunGlow>k__BackingField: {r: 0.6, g: 0.3, b: 0.4, a: 1}
+    <cloudLit>k__BackingField: {r: 0.3, g: 0.26, b: 0.38, a: 1}
+    <cloudShade>k__BackingField: {r: 0.1, g: 0.1, b: 0.18, a: 1}
+    <light>k__BackingField: {r: 0.6, g: 0.6, b: 0.9, a: 1}
+    <lightIntensity>k__BackingField: 0.25
+    <fog>k__BackingField: {r: 0.18, g: 0.16, b: 0.26, a: 1}
+    <ambientSky>k__BackingField: {r: 0.18, g: 0.2, b: 0.36, a: 1}
+    <ambientEquator>k__BackingField: {r: 0.2, g: 0.17, b: 0.24, a: 1}
+    <ambientGround>k__BackingField: {r: 0.06, g: 0.05, b: 0.07, a: 1}

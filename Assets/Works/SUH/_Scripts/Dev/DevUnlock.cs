@@ -6,6 +6,7 @@ using Works.BK._00_Script.SO;
 using Works.RYU.Script;
 using Works.RYU.Script.MiniGame;
 using Works.RYU.Script.Stage;
+using Works.RYU.Script.Tutorial;
 using Works.RYU.Script.UI;
 
 namespace Works.SUH._Scripts.Dev
@@ -15,6 +16,7 @@ namespace Works.SUH._Scripts.Dev
         private const float ButtonSize = 112f;
         private const float MarginX = 28f;
         private const float MarginY = 24f;
+        private const float ButtonGap = 16f;
 
         [SerializeField] private StageApplier applier;
         [SerializeField] private ReelMiniGame miniGame;
@@ -49,7 +51,7 @@ namespace Works.SUH._Scripts.Dev
         private void Start()
         {
             if (!IsDevEnabled) return;
-            CreateDevMoneyButton();
+            CreateDevButtons();
         }
 
         private void OnDestroy()
@@ -76,7 +78,23 @@ namespace Works.SUH._Scripts.Dev
                 UIManager.Instance.SetnoticeText($"+{addMoneyAmount:N0}원 (현재 {save.money:N0}원)");
         }
 
-        private void CreateDevMoneyButton()
+        public void SkipTutorial()
+        {
+            if (applier == null || applier.Save == null) return;
+
+            PlayerSaveSO save = applier.Save;
+            save.tutorialDone = true;
+            save.Save();
+
+            TutorialManager tutorial = FindFirstObjectByType<TutorialManager>(FindObjectsInactive.Include);
+            if (tutorial != null)
+                Destroy(tutorial.gameObject);
+
+            if (UIManager.Instance != null)
+                UIManager.Instance.SetnoticeText("튜토리얼 건너뜀");
+        }
+
+        private void CreateDevButtons()
         {
             TabBar tabBar = FindFirstObjectByType<TabBar>(FindObjectsInactive.Include);
             Canvas canvas = tabBar != null
@@ -84,7 +102,21 @@ namespace Works.SUH._Scripts.Dev
                 : FindFirstObjectByType<Canvas>(FindObjectsInactive.Include);
             if (canvas == null) return;
 
-            var buttonObj = new GameObject("DevMoneyButton", typeof(RectTransform), typeof(Image), typeof(Button));
+            Button money = CreateBadge(canvas, tabBar, "DevMoneyButton", 0, devIconSprite != null ? devIconSprite : CreateDevGearSprite());
+            money.onClick.AddListener(AddMoney);
+            money.GetComponentInChildren<TextMeshProUGUI>().SetText($"+{addMoneyAmount:N0}");
+
+            Button speed = CreateBadge(canvas, tabBar, "DevSpeedButton", 1, CreateSpeedSprite());
+            speed.gameObject.AddComponent<DevSpeedButton>().Bind(speed.GetComponentInChildren<TextMeshProUGUI>());
+
+            Button skip = CreateBadge(canvas, tabBar, "DevSkipTutorialButton", 2, CreateSkipSprite());
+            skip.onClick.AddListener(SkipTutorial);
+            skip.GetComponentInChildren<TextMeshProUGUI>().SetText("튜토 스킵");
+        }
+
+        private Button CreateBadge(Canvas canvas, TabBar tabBar, string badgeName, int slot, Sprite icon)
+        {
+            var buttonObj = new GameObject(badgeName, typeof(RectTransform), typeof(Image), typeof(Button));
             var rect = buttonObj.GetComponent<RectTransform>();
             rect.SetParent(canvas.transform, false);
             if (tabBar != null && tabBar.transform.parent == canvas.transform)
@@ -99,7 +131,7 @@ namespace Works.SUH._Scripts.Dev
             rect.anchorMax = Vector2.one;
             rect.pivot = Vector2.one;
             rect.sizeDelta = new Vector2(ButtonSize, ButtonSize);
-            rect.anchoredPosition = new Vector2(-(MarginX + rightInset), -(MarginY + topInset));
+            rect.anchoredPosition = new Vector2(-(MarginX + rightInset + slot * (ButtonSize + ButtonGap)), -(MarginY + topInset));
 
             Image bg = buttonObj.GetComponent<Image>();
             bg.sprite = CreateRoundedBadgeSprite();
@@ -108,7 +140,6 @@ namespace Works.SUH._Scripts.Dev
 
             Button button = buttonObj.GetComponent<Button>();
             button.targetGraphic = bg;
-            button.onClick.AddListener(AddMoney);
 
             var iconObj = new GameObject("Icon", typeof(RectTransform), typeof(Image));
             var iconRect = iconObj.GetComponent<RectTransform>();
@@ -120,7 +151,7 @@ namespace Works.SUH._Scripts.Dev
             iconRect.anchoredPosition = new Vector2(0f, 14f);
 
             Image iconImage = iconObj.GetComponent<Image>();
-            iconImage.sprite = devIconSprite != null ? devIconSprite : CreateDevGearSprite();
+            iconImage.sprite = icon;
             iconImage.color = new Color(0.97f, 0.78f, 0.30f, 1f);
             iconImage.preserveAspect = true;
             iconImage.raycastTarget = false;
@@ -141,7 +172,7 @@ namespace Works.SUH._Scripts.Dev
             label.alignment = TextAlignmentOptions.Center;
             label.color = new Color(0.98f, 0.95f, 0.88f, 1f);
             label.raycastTarget = false;
-            label.SetText($"+{addMoneyAmount:N0}");
+            return button;
         }
 
         private TMP_FontAsset ResolveFont()
@@ -222,6 +253,66 @@ namespace Works.SUH._Scripts.Dev
             tex.SetPixels(pixels);
             tex.Apply();
             return RegisterSprite(tex);
+        }
+
+        private Sprite CreateSpeedSprite()
+        {
+            const int size = 96;
+            float half = (size - 1) * 0.5f;
+
+            var tex = new Texture2D(size, size, TextureFormat.RGBA32, false)
+            {
+                wrapMode = TextureWrapMode.Clamp,
+                filterMode = FilterMode.Bilinear
+            };
+            Color[] pixels = new Color[size * size];
+
+            for (int y = 0; y < size; y++)
+            for (int x = 0; x < size; x++)
+            {
+                float px = (x - half) / half;
+                float py = (y - half) / half;
+                float alpha = Mathf.Max(Arrow(px, py, -0.7f, 0.05f), Arrow(px, py, -0.05f, 0.7f));
+                pixels[y * size + x] = new Color(1f, 1f, 1f, alpha);
+            }
+
+            tex.SetPixels(pixels);
+            tex.Apply();
+            return RegisterSprite(tex);
+        }
+
+        private Sprite CreateSkipSprite()
+        {
+            const int size = 96;
+            float half = (size - 1) * 0.5f;
+
+            var tex = new Texture2D(size, size, TextureFormat.RGBA32, false)
+            {
+                wrapMode = TextureWrapMode.Clamp,
+                filterMode = FilterMode.Bilinear
+            };
+            Color[] pixels = new Color[size * size];
+
+            for (int y = 0; y < size; y++)
+            for (int x = 0; x < size; x++)
+            {
+                float px = (x - half) / half;
+                float py = (y - half) / half;
+                float bar = Mathf.Clamp01(Mathf.Min(Mathf.Min(px - 0.36f, 0.58f - px), 0.6f - Mathf.Abs(py)) * 24f);
+                float alpha = Mathf.Max(Arrow(px, py, -0.58f, 0.3f), bar);
+                pixels[y * size + x] = new Color(1f, 1f, 1f, alpha);
+            }
+
+            tex.SetPixels(pixels);
+            tex.Apply();
+            return RegisterSprite(tex);
+        }
+
+        private static float Arrow(float px, float py, float left, float right)
+        {
+            float halfHeight = (right - px) / (right - left) * 0.6f;
+            float inside = Mathf.Min(px - left, halfHeight - Mathf.Abs(py));
+            return Mathf.Clamp01(inside * 24f);
         }
 
         private Sprite RegisterSprite(Texture2D tex)
