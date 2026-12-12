@@ -1,6 +1,8 @@
+using DevLib.ServiceLocator;
 using TMPro;
 using UnityEngine;
 using Works.BK._00_Script.SO;
+using Works.RYU.Script.Services.GoldService;
 
 public class TestSpwanFish : MonoBehaviour
 {
@@ -25,8 +27,7 @@ public class TestSpwanFish : MonoBehaviour
     public void SellFush()
     {
         if (_fish == null) return;
-        playerSave.money += _data.PriceOf(_fish.size);
-        playerSave.Save();
+        ServiceLocator.Get<IGoldService>().AddGold(_data.PriceOf(_fish.size));
         _fish = null;
     }
 }

@@ -1,6 +1,8 @@
+using DevLib.ServiceLocator;
 using TMPro;
 using UnityEngine;
 using Works.BK._00_Script.SO;
+using Works.RYU.Script.Services.GoldService;
 using Works.RYU.Script.Stage;
 
 namespace Works.RYU.Script.UI
@@ -9,12 +11,15 @@ namespace Works.RYU.Script.UI
     {
         [SerializeField] protected StageApplier stage;
         [SerializeField] protected UIConfigSO config;
-        [SerializeField] protected ConfirmPopup confirm;
         [SerializeField] protected Transform content;
         [SerializeField] protected TextMeshProUGUI info;
         [SerializeField] protected ListItem itemPrefab;
 
         protected PlayerSaveSO Save => stage.Save;
+        protected IGoldService Gold => ServiceLocator.Get<IGoldService>();
+        protected string InfoFormat { get; private set; }
+
+        private void Awake() => InfoFormat = info.text;
 
         private void OnEnable() => Refresh();
 
@@ -32,15 +37,12 @@ namespace Works.RYU.Script.UI
 
         protected Color StateColor(ItemState state) => config.stateColors[(int)state];
 
-        protected void Buy(string itemName, int price, System.Action onBought)
+        protected void Buy(int price, System.Action onBought)
         {
-            confirm.Show(string.Format(config.buyConfirmFormat, itemName, price), () =>
-            {
-                Save.money -= price;
-                onBought();
-                Save.Save();
-                Refresh();
-            });
+            if (!Gold.MinusGold(price)) return;
+            onBought();
+            Save.Save();
+            Refresh();
         }
     }
 }

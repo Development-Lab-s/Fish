@@ -12,11 +12,33 @@
   <component name="ChangeListManager">
     <list default="true" id="f6fc7675-f713-499f-8c44-5792bbf9ef6a" name="변경" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Fish/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Fish/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/BK/00_Script/SO/PlayerSaveSO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/BK/00_Script/SO/PlayerSaveSO.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/BK/00_Script/TestSpwanFish.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/BK/00_Script/TestSpwanFish.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Fonts/Jua SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Fonts/Jua SDF.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Prefab/UI/DexCard.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Prefab/UI/DexCard.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Fonts/malgun SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Fonts/malgun SDF.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/01_Sprout.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/01_Sprout.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/02_Basic.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/02_Basic.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/03_Wanderer.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/03_Wanderer.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/04_Elastic.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/04_Elastic.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/05_Fog.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/05_Fog.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/06_HandFeel.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/06_HandFeel.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/07_Twin.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/07_Twin.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/08_Inertia.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/08_Inertia.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/09_Wave.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/09_Wave.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/10_Afterimage.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/10_Afterimage.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/11_Safe.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/11_Safe.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/12_Blade.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/12_Blade.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/13_FullMoon.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/13_FullMoon.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/14_Reverse.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/SO/Reel/Rods/14_Reverse.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Scenes/FishingRodRyutEST.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Scenes/FishingRodRyutEST.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/UI/SettingsPopup.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/UI/SettingsPopup.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/CatchState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/FSM/States/CatchState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/Stage/StageApplier.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/Stage/StageApplier.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/UI/HudView.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/UI/HudView.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/UI/RegionPanel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/UI/RegionPanel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/UI/ShopPanel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/UI/ShopPanel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/RYU/Script/UI/TabPanel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/RYU/Script/UI/TabPanel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/SUH/Scenes/FishingRodRyu.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/SUH/Scenes/FishingRodRyu.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Works/SUH/_Scripts/Dev/DevUnlock.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Works/SUH/_Scripts/Dev/DevUnlock.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -44,8 +66,6 @@
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/ReelMiniGame.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/MiniGame/ReelMiniGameDebug.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/PlayerInput/PlayerInputSO.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/Quest/QuestDataManager.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/Quest/QuestDataSO.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/SO/Fishes.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/SensorController.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/Services/Timer/ITimerService.cs" root0="FORCE_HIGHLIGHTING" />
@@ -54,6 +74,7 @@
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/UIManager.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Works/RYU/Script/Vibration.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.coplaydev.unity-mcp@7b7db7b31f4e/Editor/Tools/ExecuteCode.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.render-pipelines.core@731b06833851/ShaderLibrary/Sampling/Fibonacci.hlsl" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="McpProjectServerCommands">
     <commands />
@@ -146,6 +167,7 @@
       <workItem from="1796827559335" duration="1117000" />
       <workItem from="1796859207544" duration="6464000" />
       <workItem from="1796889487580" duration="1198000" />
+      <workItem from="1797055162010" duration="895000" />
     </task>
     <servers />
   </component>

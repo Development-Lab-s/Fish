@@ -16,11 +16,7 @@ namespace Works.RYU.Script
       [SerializeField] private FailReasonEventSO failEvent;
       [SerializeField] private GameObject noticeRoot;
       
-      [SerializeField] private TextMeshProUGUI gyroText;
-      [SerializeField] private TextMeshProUGUI angleText;
-      [SerializeField] private TextMeshProUGUI onTuchText;
       [SerializeField] private TextMeshProUGUI noticeText;
-      [SerializeField] private TextMeshProUGUI stateText;
 
       private Tween _noticeHide;
 
@@ -55,33 +51,12 @@ namespace Works.RYU.Script
          SetnoticeText(config.failMessages[(int)obj]);
       }
 
-      public void SetGyroText(float x, float y, float z)
-      {
-         gyroText.SetText($"x: {x} , y: {y}, z: {z}" );
-      }
-
-      public void SetAngleText(float angle)
-      {
-         angleText.SetText("각도: " + angle);
-      }
-
-
-      public void SetonTuchText(string text)
-      {
-         onTuchText.SetText(text);
-      }
-
       public void SetnoticeText(string text)
       {
          noticeText.SetText(text);
          noticeRoot.SetActive(text != "");
          _noticeHide?.Kill();
          _noticeHide = DOVirtual.DelayedCall(3f, () => noticeRoot.SetActive(false));
-      }
-
-      public void SetStateText(string text)
-      {
-         stateText.SetText("상태: " + text);
       }
       
       

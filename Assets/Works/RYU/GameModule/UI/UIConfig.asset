@@ -38,22 +38,11 @@ MonoBehaviour:
     \"\uCFF5\" \uC62C \uB54C\uAE4C\uC9C0 \uAE30\uB2E4\uB824"
   - "\uD0C0\uC774\uBC0D\uC744 \uB193\uCCE4\uC5B4. \uC5C4\uCCAD \uD070 \uC9C4\uB3D9\uC774
     \uC624\uBA74 \uBC14\uB85C \uB4A4\uB85C \uC81C\uCCD0!"
-  tutorialSteps:
-  - "\uD3F0\uC744 \uC55E\uC73C\uB85C \uD718\uB458\uB7EC \uCC0C\uB97C \uB358\uC838\uC694"
-  - "\uAE30\uB2E4\uB824\uC694\u2026 \uD06C\uAC8C \"\uCFF5\" \uC9C4\uB3D9\uC774 \uC624\uBA74
-    \uD3F0\uC744 \uD655 \uB4E4\uC5B4\uC694"
-  - "\uB9B4\uC744 \uAC10\uC544\uC694! \uBB3C\uACE0\uAE30\uAC00 \uB2F9\uAE30\uBA74
-    \uBC84\uD168\uC694"
-  - "\uC9C0\uAE08! \uD3F0\uC744 \uB4A4\uB85C \uD655 \uC81C\uCCD0\uC11C \uB04C\uC5B4\uC62C\uB824\uC694"
   tiltGuide: "\uD654\uBA74\uC744 \uC55E\uC73C\uB85C \uB354 \uAE30\uC6B8\uC5EC \uC8FC\uC138\uC694"
   yankGuide: "\uC9C0\uAE08! \uD3F0\uC744 \uB4A4\uB85C \uD655 \uC81C\uCCD0!"
   unknownName: ???
   moneyFormat: "{0:N0}\uC6D0"
-  sizeFormat: '{0}cm'
-  sellOneFormat: "\uBC14\uB85C \uD314\uAE30 \xB7 {0:N0}\uC6D0"
   soldFormat: "+{0:N0}\uC6D0"
-  newBadge: "\uC0C8\uB85C \uBC1C\uACAC!"
-  recordBadge: "\uCD5C\uB300 \uAE30\uB85D!"
   equippedLabel: "\uC7A5\uCC29 \uC911"
   equipLabel: "\uC7A5\uCC29"
   hereLabel: "\uB09A\uC2DC \uC911"
@@ -61,12 +50,3 @@ MonoBehaviour:
   lockedLabel: "\uC7A0\uAE40"
   lockedReason: "\uC774\uC804 \uC9C0\uC5ED\uC744 \uBA3C\uC800 \uC5F4\uC5B4\uC57C
     \uD574\uC694"
-  regionDetailFormat: "\uBB3C\uACE0\uAE30 {0}/{1}\uC885"
-  dexInfoFormat: "{0}/{1}\uC885 \uBC1C\uACAC"
-  dexHeaderFormat: '{0}  {1}/{2}'
-  buyConfirmFormat: "{0}\n{1:N0}\uC6D0\uC5D0 \uC0B4\uAE4C\uC694?"
-  dexCardFormat: "{0}\n\uCD5C\uB300 {1}cm"
-  dexDetailFormat: "\uCD5C\uB300 \uAE30\uB85D {0}cm\n\uD06C\uAE30 {1}~{2}cm\n\uAC00\uACA9
-    {3:N0}~{4:N0}\uC6D0\n{5}"
-  questFormat: '{0}  {1}/{2}'
-  questDoneFormat: "\uD018\uC2A4\uD2B8 \uC644\uB8CC! +{0:N0}\uC6D0"

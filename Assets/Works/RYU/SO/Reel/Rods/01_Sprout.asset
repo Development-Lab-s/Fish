@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: 01_Sprout
   m_EditorClassIdentifier: Assembly-CSharp::Works.RYU.Script.MiniGame.Rod.RodSO
   <DisplayName>k__BackingField: "\uC0C8\uC2F9"
-  <Description>k__BackingField: "\uAE30\uC900\uC120\uC740 \uC67C\uCABD \uB05D, \uCD08\uB85D\uC740
-    \uC624\uB978\uCABD\uC5D0\uC11C\uB9CC \uC640. \uC544\uBB34 \uBC29\uD5A5\uC73C\uB85C
-    \uB3CC\uB824\uB3C4 \uB3FC"
+  <Description>k__BackingField: "\uCCAB \uB09A\uC2DC\uC5D0 \uB531 \uB9DE\uB294 \uB09A\uC2EF\uB300\uC608\uC694!
+    \uAE30\uC900\uC120\uC774 \uC67C\uCABD\uC5D0 \uAF2D \uBD99\uC5B4 \uC788\uC5B4\uC694."
   <Price>k__BackingField: 0
+  <Grade>k__BackingField: 1
   <Reference>k__BackingField: {fileID: 11400000, guid: 8c3defcfec042d045b751d78fc55b3f1, type: 2}
   <Flow>k__BackingField: {fileID: 11400000, guid: 066708307e9bd7843bde7d13da0467cb, type: 2}
   <Display>k__BackingField: {fileID: 11400000, guid: bd47bd06f4a87974fadbf9fdd8a928b1, type: 2}

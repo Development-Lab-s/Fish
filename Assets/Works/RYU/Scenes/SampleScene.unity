@@ -778,11 +778,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f559a91eded10d4a86d01bf876cfe53, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Works.RYU.Script.CatchView
+  config: {fileID: 0}
   fishCaughtEvent: {fileID: 0}
   confirmEvent: {fileID: 11400000, guid: e02ac5d840c4bf34ab54809854460658, type: 2}
+  sellEvent: {fileID: 0}
   root: {fileID: 1484523920}
   confirmButton: {fileID: 1568048839}
+  sellButton: {fileID: 0}
+  sellText: {fileID: 0}
   fishText: {fileID: 0}
+  gradeLabel: {fileID: 0}
+  gradeText: {fileID: 0}
+  badge: {fileID: 0}
+  badgeText: {fileID: 0}
+  shine: {fileID: 0}
   preview: {fileID: 0}
   fishImage: {fileID: 0}
   background: {fileID: 0}
@@ -1473,6 +1482,7 @@ MonoBehaviour:
   water: {fileID: 1916216129}
   sun: {fileID: 911819245}
   postVolume: {fileID: 0}
+  maps: []
   previewStage: 0
 --- !u!4 &508800787
 Transform:
@@ -1761,12 +1771,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f1f2d683ca632e4b96cdf25952317fc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
+  config: {fileID: 0}
   failEvent: {fileID: 11400000, guid: 5823653e932b96f47860dad959c3a52a, type: 2}
-  gyroText: {fileID: 2133734735}
-  angleText: {fileID: 961711945}
-  onTuchText: {fileID: 746183631}
+  noticeRoot: {fileID: 0}
   noticeText: {fileID: 2088431031}
-  stateText: {fileID: 50269750}
 --- !u!1 &553874310
 GameObject:
   m_ObjectHideFlags: 0
@@ -2095,6 +2103,7 @@ MonoBehaviour:
   <CatchEvent>k__BackingField: {fileID: 11400000, guid: a54871ccbb994cc4ab11c1aa985f5799, type: 2}
   <ConfirmEvent>k__BackingField: {fileID: 11400000, guid: e02ac5d840c4bf34ab54809854460658, type: 2}
   <LandedEvent>k__BackingField: {fileID: 0}
+  <SellEvent>k__BackingField: {fileID: 0}
   <FishCaughtEvent>k__BackingField: {fileID: 0}
   <Stage>k__BackingField: {fileID: 0}
   <Tabs>k__BackingField: {fileID: 0}
@@ -3562,6 +3571,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1411386206}
   - component: {fileID: 1411386207}
+  - component: {fileID: 1411386208}
   m_Layer: 0
   m_Name: TimerService
   m_TagString: Untagged
@@ -3596,6 +3606,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d6ff889abf634196a809394fcfb1a901, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Works.RYU.Script.Services.Timer.ServiceTimer
+--- !u!114 &1411386208
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1411386205}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f97d87ddf72a0749bd15b34d0019897, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Works.RYU.Script.Services.GoldService.GoldService
+  <Gold>k__BackingField: 0
 --- !u!1 &1417434531
 GameObject:
   m_ObjectHideFlags: 0
@@ -4261,7 +4284,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1593974100}
   - component: {fileID: 1593974099}
-  - component: {fileID: 1593974098}
   - component: {fileID: 1593974101}
   m_Layer: 0
   m_Name: ReelMiniGame
@@ -4270,20 +4292,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1593974098
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1593974097}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f2927a0bfff1e6844bcae7628bd70079, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Works.RYU.Script.MiniGame.ReelMiniGameDebug
-  miniGame: {fileID: 1593974099}
-  debugText: {fileID: 1324992110}
 --- !u!114 &1593974099
 MonoBehaviour:
   m_ObjectHideFlags: 0

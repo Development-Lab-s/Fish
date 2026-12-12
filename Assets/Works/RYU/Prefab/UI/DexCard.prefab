@@ -224,7 +224,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uB4F1\uAE09"
+  m_text: "{0}\n\uCD5C\uB300 {1}cm"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 277c63d88953b604883d07a9f740f4b0, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: d7a35e5a7969c294ab3edfc13e354130, type: 2}

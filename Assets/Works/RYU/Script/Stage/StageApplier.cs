@@ -15,6 +15,7 @@ namespace Works.RYU.Script.Stage
         [SerializeField] private WaterSurface water;
         [SerializeField] private Light sun;
         [SerializeField] private Volume postVolume;
+        [SerializeField] private GameObject[] maps;
         [Tooltip("우클릭 > Preview Stage 로 에디터에서 미리 볼 스테이지 번호")]
         [SerializeField] private int previewStage;
 
@@ -39,39 +40,73 @@ namespace Works.RYU.Script.Stage
             water.GetComponent<MeshRenderer>().sharedMaterial = stage.waterMaterial;
             water.RefreshWaveCache();
             RenderSettings.skybox = stage.skybox;
-            ApplySun(stage);
-            ApplyAtmosphere(stage);
-            ApplyPost(stage);
+            ApplyLighting(stage.id);
+            ApplyMap(stage);
             DynamicGI.UpdateEnvironment();
         }
 
-        private void ApplySun(StageDataSO stage)
+        private void ApplyMap(StageDataSO stage)
         {
-            sun.color = stage.sunColor;
-            sun.intensity = stage.sunIntensity;
-            sun.transform.rotation = Quaternion.Euler(stage.sunEuler);
+            int index = System.Array.IndexOf(stages, stage);
+            for (int i = 0; i < maps.Length; i++)
+                maps[i].SetActive(i == index);
+        }
+
+        private void ApplyLighting(string stageId)
+        {
+            var (sunColor, sunIntensity, sunEuler, shadowStrength,
+                fogColor, fogStart, fogEnd,
+                ambientSky, ambientEquator, ambientGround, profileName) = stageId switch
+            {
+                "stage01" => (
+                    new Color(1f, 0.88f, 0.7f), 1.25f, new Vector3(30f, 205f, 0f), 0.75f,
+                    new Color(0.95f, 0.88f, 0.78f), 15f, 550f,
+                    new Color(0.62f, 0.72f, 0.9f), new Color(0.85f, 0.78f, 0.68f), new Color(0.38f, 0.34f, 0.28f), "VP_OldPond"),
+                "stage02" => (
+                    new Color(1f, 0.62f, 0.4f), 1f, new Vector3(9f, 195f, 0f), 0.7f,
+                    new Color(0.88f, 0.6f, 0.48f), 10f, 450f,
+                    new Color(0.5f, 0.48f, 0.7f), new Color(0.8f, 0.55f, 0.45f), new Color(0.3f, 0.22f, 0.2f), "VP_JungleRiver"),
+                "stage03" => (
+                    new Color(0.6f, 0.7f, 1f), 0.45f, new Vector3(32f, 160f, 0f), 0.55f,
+                    new Color(0.12f, 0.16f, 0.27f), 10f, 420f,
+                    new Color(0.18f, 0.24f, 0.42f), new Color(0.12f, 0.15f, 0.25f), new Color(0.05f, 0.05f, 0.08f), "VP_Harbor"),
+                "stage04" => (
+                    new Color(1f, 0.96f, 0.88f), 1.4f, new Vector3(55f, 165f, 0f), 0.8f,
+                    new Color(0.8f, 0.92f, 0.98f), 20f, 650f,
+                    new Color(0.6f, 0.78f, 1f), new Color(0.75f, 0.85f, 0.88f), new Color(0.55f, 0.5f, 0.4f), "VP_TropicalIsland"),
+                "stage05" => (
+                    new Color(0.8f, 0.84f, 0.9f), 0.75f, new Vector3(45f, 200f, 0f), 0.35f,
+                    new Color(0.68f, 0.72f, 0.77f), 8f, 380f,
+                    new Color(0.6f, 0.66f, 0.74f), new Color(0.55f, 0.58f, 0.62f), new Color(0.3f, 0.32f, 0.34f), "VP_OpenSea"),
+                _ => (
+                    Color.white, 1f, new Vector3(35f, 210f, 0f), 0.8f,
+                    new Color(0.85f, 0.85f, 0.85f), 15f, 550f,
+                    new Color(0.6f, 0.68f, 0.8f), new Color(0.6f, 0.6f, 0.6f), new Color(0.3f, 0.28f, 0.25f), null)
+            };
+
+            sun.color = sunColor;
+            sun.intensity = sunIntensity;
+            sun.transform.rotation = Quaternion.Euler(sunEuler);
             sun.shadows = LightShadows.Soft;
-            sun.shadowStrength = stage.shadowStrength;
+            sun.shadowStrength = shadowStrength;
 
             Vector3 toSun = -sun.transform.forward;
             Shader.SetGlobalVector(SunDirectionId, new Vector4(toSun.x, toSun.y, toSun.z, 1f));
-        }
-
-        private static void ApplyAtmosphere(StageDataSO stage)
-        {
             RenderSettings.fog = true;
             RenderSettings.fogMode = FogMode.Linear;
-            RenderSettings.fogColor = stage.fogColor;
-            RenderSettings.fogStartDistance = stage.fogStart;
-            RenderSettings.fogEndDistance = stage.fogEnd;
+            RenderSettings.fogColor = fogColor;
+            RenderSettings.fogStartDistance = fogStart;
+            RenderSettings.fogEndDistance = fogEnd;
 
             RenderSettings.ambientMode = AmbientMode.Trilight;
-            RenderSettings.ambientSkyColor = stage.ambientSky;
-            RenderSettings.ambientEquatorColor = stage.ambientEquator;
-            RenderSettings.ambientGroundColor = stage.ambientGround;
+            RenderSettings.ambientSkyColor = ambientSky;
+            RenderSettings.ambientEquatorColor = ambientEquator;
+            RenderSettings.ambientGroundColor = ambientGround;
+
+            ApplyPost(profileName == null ? null : Resources.Load<VolumeProfile>($"StageProfiles/{profileName}"));
         }
 
-        private void ApplyPost(StageDataSO stage)
+        private void ApplyPost(VolumeProfile profile)
         {
             if (postVolume == null)
             {
@@ -79,8 +114,8 @@ namespace Works.RYU.Script.Stage
                 postVolume.isGlobal = true;
             }
 
-            postVolume.sharedProfile = stage.postProfile;
-            postVolume.enabled = stage.postProfile != null;
+            postVolume.sharedProfile = profile;
+            postVolume.enabled = profile != null;
         }
 
         private static void EnableCameraPost()

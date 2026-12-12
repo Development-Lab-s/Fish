@@ -11,6 +11,7 @@ namespace Works.RYU.Script.MiniGame.Rod
         [field: SerializeField] public string DisplayName { get; private set; }
         [field: SerializeField, TextArea] public string Description { get; private set; }
         [field: SerializeField] public int Price { get; private set; }
+        [field: SerializeField, Range(1, 5)] public int Grade { get; private set; } = 1;
         [field: SerializeField] public ReferenceStrategySO Reference { get; private set; }
         [field: SerializeField] public FlowStrategySO Flow { get; private set; }
         [field: SerializeField] public DisplayStrategySO Display { get; private set; }

@@ -1,10 +1,12 @@
 using System.Collections.Generic;
+using DevLib.ServiceLocator;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 using Works.BK._00_Script.SO;
 using Works.RYU.Script;
 using Works.RYU.Script.MiniGame;
+using Works.RYU.Script.Services.GoldService;
 using Works.RYU.Script.Stage;
 using Works.RYU.Script.UI;
 
@@ -63,17 +65,14 @@ namespace Works.SUH._Scripts.Dev
         /// <summary>Adds configured dev money to save data and updates active UI.</summary>
         public void AddMoney()
         {
-            if (applier == null || applier.Save == null) return;
-
-            PlayerSaveSO save = applier.Save;
-            save.money += addMoneyAmount;
-            save.Save();
+            IGoldService gold = ServiceLocator.Get<IGoldService>();
+            gold.AddGold(addMoneyAmount);
 
             foreach (TabPanel panel in FindObjectsByType<TabPanel>(FindObjectsInactive.Exclude, FindObjectsSortMode.None))
                 panel.RefreshView();
 
             if (UIManager.Instance != null)
-                UIManager.Instance.SetnoticeText($"+{addMoneyAmount:N0}원 (현재 {save.money:N0}원)");
+                UIManager.Instance.SetnoticeText($"+{addMoneyAmount:N0}원 (현재 {gold.Gold:N0}원)");
         }
 
         private void CreateDevMoneyButton()

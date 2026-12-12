@@ -2,6 +2,7 @@ using DevLib.ServiceLocator;
 using UnityEngine;
 using Works.BK._00_Script.SO;
 using Works.RYU.Script.EventChannel.SO;
+using Works.RYU.Script.Services.GoldService;
 using Works.RYU.Script.Services.Timer;
 
 namespace Works.RYU.Script.FSM.States
@@ -50,7 +51,7 @@ namespace Works.RYU.Script.FSM.States
             PlayerSaveSO save = Owner.Stage.Save;
             int price = _data.PriceOf(_fish.size);
             save.caughtFish.Remove(_fish);
-            save.money += price;
+            ServiceLocator.Get<IGoldService>().AddGold(price);
             save.sellMoney += price;
             save.Save();
             UIManager.Instance.SetnoticeText(string.Format(UIManager.Instance.Config.soldFormat, price));

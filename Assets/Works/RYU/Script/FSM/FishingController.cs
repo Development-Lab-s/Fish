@@ -2,6 +2,7 @@
 using DevLib.ServiceLocator;
 using DevLib.SoundSystem.Runtime;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using Works.RYU.Script.EventChannel;
 using Works.RYU.Script.EventChannel.SO;
 using Works.RYU.Script.FSM.States;
@@ -67,6 +68,15 @@ namespace Works.RYU.Script.FSM
         private void Update()
         {
             _stateMachine.CurrentState.UpdateState();
+
+            if (Keyboard.current != null && Keyboard.current.oKey.wasPressedThisFrame && _stateMachine.CurrentState == _stateMachine.StateDict[State.Idle])
+                _stateMachine.ChangeState(State.Catch);
+        }
+
+        private void OnDestroy()
+        {
+            if (_stateMachine.CurrentState != _stateMachine.StateDict[State.Idle])
+                _stateMachine.CurrentState.Exit();
         }
 
         public void PlaySfx(SoundClipSO clip) => ServiceLocator.Get<IAudioService>().PlaySfx(clip);
