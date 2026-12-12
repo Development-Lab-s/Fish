@@ -30,7 +30,6 @@ namespace Works.RYU.Script.FSM
         {
             CurrentState = StateDict[state];
             CurrentState?.Enter();
-            UIManager.Instance?.SetStateText(state.ToString());
         }
 
         public void Add(State key, AbstractGameState value)
@@ -43,7 +42,6 @@ namespace Works.RYU.Script.FSM
             CurrentState?.Exit();
             CurrentState = StateDict[state];
             CurrentState?.Enter();
-            UIManager.Instance.SetStateText(state.ToString());
         }
 
         

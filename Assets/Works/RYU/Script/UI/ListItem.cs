@@ -23,6 +23,9 @@ namespace Works.RYU.Script.UI
         [SerializeField] private TextMeshProUGUI buttonText;
         [SerializeField] private Button cardButton;
 
+        public string TitleFormat => title.text;
+        public string DetailFormat => detail.text;
+
         public void Set(Sprite sprite, string titleText, string detailText, bool silhouette = false)
         {
             icon.gameObject.SetActive(sprite != null);

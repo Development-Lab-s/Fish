@@ -2,7 +2,6 @@
 
 public static class Vibration
 {
-    public static event System.Action<long, long> OnVibrate;
     public static bool Enabled = true;
 
 #if UNITY_ANDROID && !UNITY_EDITOR
@@ -45,18 +44,11 @@ public static class Vibration
     /// <param name="amplitude">세기 1~255, -1 = 기기 기본</param>
     public static void Vibrate(long ms, int amplitude = -1)
     {
-        OnVibrate?.Invoke(ms, ms);
         if (!Enabled) return;
 #if UNITY_ANDROID && !UNITY_EDITOR
-        Debug.Log($"[Vibration] Vibrate called ms={ms} amp={amplitude}");
         try
         {
-            if (Vibrator == null)
-            {
-                Debug.LogWarning("[Vibration] Vibrator is null");
-                return;
-            }
-            Debug.Log($"[Vibration] sdk={_sdk} hasVibrator={Vibrator.Call<bool>("hasVibrator")}");
+            if (Vibrator == null) return;
             if (_sdk >= 26)
             {
                 using var effect = _effectClass.CallStatic<AndroidJavaObject>("createOneShot", ms, amplitude);
@@ -79,13 +71,6 @@ public static class Vibration
     /// <param name="pattern">웹 navigator.vibrate와 같은 순서: [울림, 쉼, 울림, ...] (밀리초)</param>
     public static void VibratePattern(long[] pattern)
     {
-        long on = 0, total = 0;
-        for (int i = 0; i < pattern.Length; i++)
-        {
-            total += pattern[i];
-            if (i % 2 == 0) on += pattern[i];
-        }
-        OnVibrate?.Invoke(on, total);
         if (!Enabled) return;
 #if UNITY_ANDROID && !UNITY_EDITOR
         try

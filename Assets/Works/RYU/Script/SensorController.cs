@@ -2,7 +2,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using Works.RYU.Script.PlayerInput;
-using Gyroscope = UnityEngine.InputSystem.Gyroscope;
 
 namespace Works.RYU.Script
 {
@@ -11,9 +10,7 @@ namespace Works.RYU.Script
         [field:SerializeField] public PlayerInputSO PlayerInput { get; private set; }
 
         [SerializeField] private Quaternion phoneRotation;
-        public float Angle { get; private set; }
 
-        private Gyroscope _gyro => PlayerInput.Gyro;
         private AttitudeSensor AttitudeSensor => PlayerInput.AttitudeSensor;
         private Quaternion _referenceAttitude;
 
@@ -25,15 +22,11 @@ namespace Works.RYU.Script
         private void Update()
         {
             CheckDevice();
-            Gyro();
-            Touching();
 
             if (AttitudeSensor == null)
                 return;
 
             phoneRotation = PlayerInput.AttitudeRotation;
-            Angle = PlayerInput.IsTouching ? ReturnAngle() : 0;
-            UIManager.Instance.SetAngleText(Angle);
             RecordAngle();
         }
 
@@ -72,26 +65,6 @@ namespace Works.RYU.Script
         private void CheckDevice()
         {
             PlayerInput.SetDevice();
-        }
-
-        private void Touching()
-        {
-            if (PlayerInput.IsTouching)
-            {
-                UIManager.Instance.SetonTuchText("터치중");
-            }
-            else
-            {
-                UIManager.Instance.SetonTuchText("터치 안함");
-            }
-        }
-
-        private void Gyro()
-        {
-
-            if (_gyro == null) return;
-            Vector3 speed = PlayerInput.GyroRotation;
-            UIManager.Instance.SetGyroText(speed.x, speed.y, speed.z);
         }
 
         private float GetAngle(Quaternion reference, Quaternion current)

@@ -14,11 +14,11 @@ namespace Works.RYU.Script.UI
         [SerializeField] private TextMeshProUGUI gradeText;
         [SerializeField] private TextMeshProUGUI nameText;
         [SerializeField] private TextMeshProUGUI detailText;
-        [SerializeField] private Button closeButton;
+        private string _detailFormat;
 
         private void Awake()
         {
-            closeButton.onClick.AddListener(() => root.SetActive(false));
+            _detailFormat = detailText.text;
             root.SetActive(false);
         }
 
@@ -29,7 +29,7 @@ namespace Works.RYU.Script.UI
             gradeLabel.color = grade.color;
             gradeText.SetText(grade.name);
             nameText.SetText(fish.displayName);
-            detailText.SetText(string.Format(config.dexDetailFormat, best.size, fish.minSize, fish.maxSize,
+            detailText.SetText(string.Format(_detailFormat, best.size, fish.minSize, fish.maxSize,
                 fish.minSellPrice, fish.maxSellPrice, stageData.displayName));
             root.SetActive(true);
         }

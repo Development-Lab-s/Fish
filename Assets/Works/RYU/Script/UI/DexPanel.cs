@@ -32,7 +32,7 @@ namespace Works.RYU.Script.UI
 
                     if (best != null)
                     {
-                        card.Set(fish.sprite, fish.displayName, string.Format(config.dexCardFormat, grade.name, best.size));
+                        card.Set(fish.sprite, fish.displayName, string.Format(itemPrefab.DetailFormat, grade.name, best.size));
                         card.SetFrame(grade.color);
                         card.SetClick(() => detailPopup.Show(fish, best, stageData));
                         found++;
@@ -46,10 +46,10 @@ namespace Works.RYU.Script.UI
                     }
                 }
 
-                header.SetText(string.Format(config.dexHeaderFormat, stageData.displayName, found, entries.Count));
+                header.SetText(string.Format(headerPrefab.text, stageData.displayName, found, entries.Count));
             }
 
-            info.SetText(string.Format(config.dexInfoFormat, Save.dex.Count, allFish.Count));
+            info.SetText(string.Format(InfoFormat, Save.dex.Count, allFish.Count));
         }
     }
 }

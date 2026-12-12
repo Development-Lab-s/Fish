@@ -8,7 +8,6 @@ namespace Works.BK._00_Script.SO
     [CreateAssetMenu(fileName = "PlayerSave", menuName = "SO/PlayerSaveSO", order = 0)]
     public class PlayerSaveSO : ScriptableObject
     {
-        public int money;
         public int nowStage;
         public int openStage;
 

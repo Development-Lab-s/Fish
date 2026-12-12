@@ -13,10 +13,11 @@ MonoBehaviour:
   m_Name: 02_Basic
   m_EditorClassIdentifier: Assembly-CSharp::Works.RYU.Script.MiniGame.Rod.RodSO
   <DisplayName>k__BackingField: "\uAE30\uBCF8"
-  <Description>k__BackingField: "\uAE30\uC900\uC120\uC740 \uAC00\uC6B4\uB370, \uCD08\uB85D\uC740
-    \uC591\uB05D\uC5D0\uC11C. \uC2DC\uACC4 = \uC624\uB978\uCABD, \uBC18\uC2DC\uACC4
-    = \uC67C\uCABD"
+  <Description>k__BackingField: "\uAE30\uC900\uC120\uC774 \uAC00\uC6B4\uB370 \uC788\uB294
+    \uB09A\uC2EF\uB300\uC608\uC694! \uB3CC\uB9AC\uB294 \uBC29\uD5A5\uC73C\uB85C \uB9DE\uCDB0
+    \uAC10\uC544\uC694."
   <Price>k__BackingField: 200
+  <Grade>k__BackingField: 1
   <Reference>k__BackingField: {fileID: 11400000, guid: eac576aba981dee47a3dc480552d4a2c, type: 2}
   <Flow>k__BackingField: {fileID: 11400000, guid: 31793e36c87d3844c9f6b40f833d6045, type: 2}
   <Display>k__BackingField: {fileID: 11400000, guid: bd47bd06f4a87974fadbf9fdd8a928b1, type: 2}

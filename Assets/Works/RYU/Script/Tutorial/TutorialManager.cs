@@ -4,13 +4,12 @@ using Works.RYU.Script.EventChannel;
 using Works.RYU.Script.EventChannel.SO;
 using Works.RYU.Script.FSM;
 using Works.RYU.Script.Stage;
-using Works.RYU.Script.UI;
 
 namespace Works.RYU.Script.Tutorial
 {
     public class TutorialManager : MonoBehaviour
     {
-        [SerializeField] private UIConfigSO config;
+        [SerializeField, TextArea] private string[] steps;
         [SerializeField] private StageApplier stage;
         [SerializeField] private GameObject root;
         [SerializeField] private TextMeshProUGUI stepText;
@@ -50,7 +49,7 @@ namespace Works.RYU.Script.Tutorial
         private void ShowStep(int step)
         {
             root.SetActive(true);
-            stepText.SetText(config.tutorialSteps[step]);
+            stepText.SetText(steps[step]);
         }
 
         private void ShowBite() => ShowStep(1);

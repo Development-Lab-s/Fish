@@ -20,14 +20,3 @@ MonoBehaviour:
   spawnTable: {fileID: 11400000, guid: ecf7a6fd8e480d64cb6d70699b798235, type: 2}
   waterMaterial: {fileID: 2100000, guid: 9b51fe4e38d35dc45836561ca91d8e75, type: 2}
   skybox: {fileID: 2100000, guid: a6b0c7b627239fa488c9dbb8618911e3, type: 2}
-  sunColor: {r: 0.8, g: 0.84, b: 0.9, a: 1}
-  sunIntensity: 0.75
-  sunEuler: {x: 45, y: 200, z: 0}
-  shadowStrength: 0.35
-  fogColor: {r: 0.68, g: 0.72, b: 0.77, a: 1}
-  fogStart: 8
-  fogEnd: 380
-  ambientSky: {r: 0.6, g: 0.66, b: 0.74, a: 1}
-  ambientEquator: {r: 0.55, g: 0.58, b: 0.62, a: 1}
-  ambientGround: {r: 0.3, g: 0.32, b: 0.34, a: 1}
-  postProfile: {fileID: 11400000, guid: 8e2fa4d2b3d1406586606bc08e8104e1, type: 2}

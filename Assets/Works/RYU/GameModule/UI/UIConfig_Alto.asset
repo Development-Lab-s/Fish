@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 326e057b93a42ab43af972fb0644a661, type: 3}
+  m_Name: UIConfig_Alto
+  m_EditorClassIdentifier: Assembly-CSharp::Works.RYU.Script.UI.UIConfigSO
+  grades:
+  - name: "\uC794\uCC59\uC774"
+    color: {r: 0.5529412, g: 0.7019608, b: 0.41960785, a: 1}
+  - name: "\uC528\uC54C"
+    color: {r: 0.30980393, g: 0.62352943, b: 0.76862746, a: 1}
+  - name: "\uB300\uBB3C"
+    color: {r: 0.6039216, g: 0.43529412, b: 0.72156864, a: 1}
+  - name: "\uAD34\uBB3C"
+    color: {r: 0.8784314, g: 0.4, b: 0.30980393, a: 1}
+  - name: "\uD788\uB4E0"
+    color: {r: 0.9098039, g: 0.72156864, b: 0.24313726, a: 1}
+  unknownColor: {r: 0, g: 0, b: 0, a: 0.55}
+  stateColors:
+  - {r: 1, g: 1, b: 1, a: 0.28}
+  - {r: 0, g: 0, b: 0, a: 0.35}
+  - {r: 0.72156864, g: 0.45490196, b: 0.14117648, a: 1}
+  - {r: 0, g: 0, b: 0, a: 0.2}
+  failMessages:
+  - "\uB358\uC9C0\uAE30 \uC2E4\uD328! \uD3F0\uC744 \uC55E\uC73C\uB85C \uD655 \uD718\uB458\uB7EC\uC694"
+  - "\uB193\uCCE4\uC5B4! \uD070 \uC9C4\uB3D9\uC774 \uC624\uBA74 \uBC14\uB85C \uD3F0\uC744
+    \uD655 \uB4E4\uC5B4"
+  - "\uBB3C\uACE0\uAE30\uAC00 \uB3C4\uB9DD\uAC14\uC5B4\uC694"
+  - "\uBE48 \uBC14\uB298\u2026 \uB108\uBB34 \uC77C\uCC0D \uCC58\uC5B4! \uD06C\uAC8C
+    \"\uCFF5\" \uC62C \uB54C\uAE4C\uC9C0 \uAE30\uB2E4\uB824"
+  - "\uD0C0\uC774\uBC0D\uC744 \uB193\uCCE4\uC5B4. \uC5C4\uCCAD \uD070 \uC9C4\uB3D9\uC774
+    \uC624\uBA74 \uBC14\uB85C \uB4A4\uB85C \uC81C\uCCD0!"
+  tiltGuide: "\uD654\uBA74\uC744 \uC55E\uC73C\uB85C \uB354 \uAE30\uC6B8\uC5EC \uC8FC\uC138\uC694"
+  yankGuide: "\uC9C0\uAE08! \uD3F0\uC744 \uB4A4\uB85C \uD655 \uC81C\uCCD0!"
+  unknownName: ???
+  moneyFormat: "{0:N0}\uC6D0"
+  soldFormat: "+{0:N0}\uC6D0"
+  equippedLabel: "\uC7A5\uCC29 \uC911"
+  equipLabel: "\uC7A5\uCC29"
+  hereLabel: "\uB09A\uC2DC \uC911"
+  moveLabel: "\uC774\uB3D9"
+  lockedLabel: "\uC7A0\uAE40"
+  lockedReason: "\uC774\uC804 \uC9C0\uC5ED\uC744 \uBA3C\uC800 \uC5F4\uC5B4\uC57C
+    \uD574\uC694"
