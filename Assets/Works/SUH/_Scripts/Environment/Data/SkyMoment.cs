@@ -1,6 +1,5 @@
 using System;
 using UnityEngine;
-using Works.BK._00_Script.SO;
 
 namespace Works.SUH._Scripts.Environment.Data
 {
@@ -28,25 +27,21 @@ namespace Works.SUH._Scripts.Environment.Data
         [field: SerializeField] public Color ambientEquator { get; private set; }
         [field: SerializeField] public Color ambientGround { get; private set; }
 
-        public static SkyMoment Of(StageDataSO stage)
+        public static SkyMoment Of(Material sky, Light sun) => new()
         {
-            Material sky = stage.skybox;
-            return new SkyMoment
-            {
-                skyTop = sky.GetColor(TopId),
-                skyHorizon = sky.GetColor(HorizonId),
-                skyBottom = sky.GetColor(BottomId),
-                sunGlow = sky.GetColor(SunGlowId),
-                cloudLit = sky.GetColor(CloudLitId),
-                cloudShade = sky.GetColor(CloudShadeId),
-                light = stage.sunColor,
-                lightIntensity = stage.sunIntensity,
-                fog = stage.fogColor,
-                ambientSky = stage.ambientSky,
-                ambientEquator = stage.ambientEquator,
-                ambientGround = stage.ambientGround
-            };
-        }
+            skyTop = sky.GetColor(TopId),
+            skyHorizon = sky.GetColor(HorizonId),
+            skyBottom = sky.GetColor(BottomId),
+            sunGlow = sky.GetColor(SunGlowId),
+            cloudLit = sky.GetColor(CloudLitId),
+            cloudShade = sky.GetColor(CloudShadeId),
+            light = sun.color,
+            lightIntensity = sun.intensity,
+            fog = RenderSettings.fogColor,
+            ambientSky = RenderSettings.ambientSkyColor,
+            ambientEquator = RenderSettings.ambientEquatorColor,
+            ambientGround = RenderSettings.ambientGroundColor
+        };
 
         public static SkyMoment Lerp(SkyMoment from, SkyMoment to, float t) => new()
         {

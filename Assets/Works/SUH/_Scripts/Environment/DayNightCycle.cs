@@ -21,6 +21,8 @@ namespace Works.SUH._Scripts.Environment
 
         private StageDataSO _stage;
         private SkyMoment _stageMoment;
+        private float _stageShadow;
+        private float _settingYaw;
         private Material _sky;
         private float _phase;
         private float _refreshTimer;
@@ -54,16 +56,19 @@ namespace Works.SUH._Scripts.Environment
 
         private void Adopt(StageDataSO stage)
         {
+            Material stageSky = RenderSettings.skybox;
             Destroy(_sky);
             _stage = stage;
-            _stageMoment = SkyMoment.Of(stage);
-            _sky = new Material(stage.skybox);
+            _stageMoment = SkyMoment.Of(stageSky, sun);
+            _stageShadow = sun.shadowStrength;
+            _settingYaw = sun.transform.eulerAngles.y;
+            _sky = new Material(stageSky);
             _sky.DisableKeyword(LegacyStars);
             RenderSettings.skybox = _sky;
             _refreshTimer = 0f;
         }
 
-        private Vector3 SettingPoint() => -(Quaternion.Euler(0f, _stage.sunEuler.y, 0f) * Vector3.forward);
+        private Vector3 SettingPoint() => -(Quaternion.Euler(0f, _settingYaw, 0f) * Vector3.forward);
 
         private Vector3 NoonPoint() => Quaternion.AngleAxis(data.noonTilt, SettingPoint()) * Vector3.up;
 
@@ -77,7 +82,7 @@ namespace Works.SUH._Scripts.Environment
             sun.transform.rotation = Quaternion.LookRotation(-toLight);
             sun.color = moment.light;
             sun.intensity = moment.lightIntensity * horizonFade;
-            sun.shadowStrength = _stage.shadowStrength * Mathf.Lerp(1f, data.nightShadow, night);
+            sun.shadowStrength = _stageShadow * Mathf.Lerp(1f, data.nightShadow, night);
         }
 
         private static void Tint(SkyMoment moment)
