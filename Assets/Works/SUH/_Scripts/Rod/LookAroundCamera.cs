@@ -10,7 +10,7 @@ namespace Works.SUH._Scripts.Rod
         private const float NoclipPitchLimit = 89f;
         private const float MinFov = 30f;
         private const float MaxFov = 75f;
-        private const float ZoomStep = 0.02f;
+        private const float ZoomStep = 2.4f;
 
         [SerializeField] private float mouseSensitivity = 0.15f;
         [SerializeField] private float keyYawSpeed = 90f;

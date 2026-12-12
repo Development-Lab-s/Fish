@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using Works.BK._00_Script.SO;
@@ -10,6 +11,8 @@ namespace Works.SUH._Scripts.Environment
     {
         [SerializeField] private StageApplier applier;
         [SerializeField] private string[] maps;
+
+        private readonly HashSet<string> _loading = new();
 
         private StageDataSO _shown;
         private string _map;
@@ -36,12 +39,13 @@ namespace Works.SUH._Scripts.Environment
                     SceneManager.UnloadSceneAsync(scene);
             }
 
-            if (!SceneManager.GetSceneByName(_map).isLoaded)
-                SceneManager.LoadSceneAsync(_map, LoadSceneMode.Additive);
+            if (SceneManager.GetSceneByName(_map).isLoaded || !_loading.Add(_map)) return;
+            SceneManager.LoadSceneAsync(_map, LoadSceneMode.Additive);
         }
 
         private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
         {
+            _loading.Remove(scene.name);
             if (scene.name != _map && Array.IndexOf(maps, scene.name) >= 0)
                 SceneManager.UnloadSceneAsync(scene);
         }

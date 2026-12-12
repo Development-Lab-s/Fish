@@ -20,7 +20,11 @@ namespace Works.SUH._Scripts.Rod
         private float _chargeStart = -1f;
         private float _power;
 
-        private void Awake() => _rod = GetComponentInChildren<IFishingRod>();
+        private void Awake()
+        {
+            enabled = Debug.isDebugBuild;
+            _rod = GetComponentInChildren<IFishingRod>();
+        }
 
         private void Update()
         {

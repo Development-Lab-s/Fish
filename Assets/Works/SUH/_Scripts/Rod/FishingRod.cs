@@ -7,6 +7,8 @@ namespace Works.SUH._Scripts.Rod
 {
     public sealed class FishingRod : MonoBehaviour, IFishingRod
     {
+        private const float ReleasePoint = 0.4f;
+
         private static readonly Vector3 CollapsedScale = Vector3.one * 0.0001f;
 
         [SerializeField] private CastLineSO data;
@@ -22,10 +24,11 @@ namespace Works.SUH._Scripts.Rod
         private bool _charging;
 
         public event Action OnLanded;
-        public event Action OnReturned;
 
         public bool IsLineOut => lure.IsOut || _castPending;
         public Vector3 TipPosition => tip.position;
+
+        private float WindUpPoint => Mathf.Min(data.windUpTime, ReleasePoint);
 
         private void Awake()
         {
@@ -67,18 +70,19 @@ namespace Works.SUH._Scripts.Rod
 
             float windUp = 1f - (1f - _castPower) * (1f - _castPower);
             float shake = _castPower >= 1f ? Mathf.Sin(Time.time * data.chargeShakeFrequency) * data.chargeShake : 0f;
-            _animator.Hold(RodPose.Cast, windUp * data.windUpTime + shake);
+            _animator.Hold(RodPose.Cast, windUp * WindUpPoint + shake);
         }
 
         public void Cast(float power)
         {
-            if (IsLineOut) return;
+            if (_castPending) return;
+            if (lure.IsOut) Stow();
 
             _castPower = Mathf.Clamp01(power);
             _castPending = true;
 
             if (_charging) _animator.Resume();
-            else _animator.PlayFrom(RodPose.Cast, data.windUpTime);
+            else _animator.PlayFrom(RodPose.Cast, WindUpPoint);
             _charging = false;
         }
 
@@ -144,9 +148,7 @@ namespace Works.SUH._Scripts.Rod
         public void Snap()
         {
             if (!lure.IsOut) return;
-            lure.Hide();
-            line.Hide();
-            tip.localScale = Vector3.one;
+            Stow();
             _animator.Play(RodPose.LineBreak);
         }
 
@@ -161,7 +163,13 @@ namespace Works.SUH._Scripts.Rod
             line.Hide();
             tip.localScale = Vector3.one;
             _animator.Play(RodPose.Idle);
-            OnReturned?.Invoke();
+        }
+
+        private void Stow()
+        {
+            lure.Hide();
+            line.Hide();
+            tip.localScale = Vector3.one;
         }
     }
 }

@@ -191,6 +191,9 @@ Shader "Fish/GradientSky"
                 float2 uv = float2(dot(sd, t1), dot(sd, t2)) * 2.6 + lat * 4.0;
 
                 band = exp(-lat * lat * 28.0);
+                if (band < 0.004)
+                    return 0;
+
                 float haze = saturate(Fbm(uv + 7.3) * 1.2 - 0.15) * (0.6 + 0.4 * Fbm(uv * 3.1 - 2.4));
                 float dust = smoothstep(0.42, 0.62, Fbm(uv * 2.2 + 31.0)) * exp(-lat * lat * 220.0);
                 float heart = pow(saturate(dot(sd, t1)), 4.0);
@@ -209,8 +212,13 @@ Shader "Fish/GradientSky"
                 cover = facing > 0 ? saturate((1.0 - r) / max(pixel / radius * 1.5, 0.02)) : 0;
 
                 float limb = sqrt(saturate(1.0 - r * r));
-                float maria = smoothstep(0.35, 0.65, Fbm(disc * 1.7 + 4.2));
-                float craters = Fbm(disc * 5.3 - 1.7);
+                float maria = 0;
+                float craters = 0;
+                if (cover > 0)
+                {
+                    maria = smoothstep(0.35, 0.65, Fbm(disc * 1.7 + 4.2));
+                    craters = Fbm(disc * 5.3 - 1.7);
+                }
                 half shade = lerp(0.62, 1.0, maria) * lerp(0.9, 1.05, craters) * lerp(0.75, 1.0, limb);
 
                 float lit = saturate(facing);
