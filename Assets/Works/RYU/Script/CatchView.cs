@@ -66,7 +66,7 @@ namespace Works.RYU.Script
             badge.SetActive(result.IsNew || result.IsRecord);
             badgeText.SetText(result.IsNew ? config.newBadge : config.recordBadge);
             sellText.SetText(string.Format(config.sellOneFormat, result.Data.PriceOf(result.Fish.size)));
-            preview.Show(result.Data.prefab);
+            preview.Show(result.Data.prefab, result.Data.id);
             PlayReveal();
         }
 
