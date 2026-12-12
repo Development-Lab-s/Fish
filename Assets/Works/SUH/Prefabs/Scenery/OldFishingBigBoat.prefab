@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &9098043428515794011
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.006
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.006
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.006
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.76
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.91
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 76.3
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.38268343
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.92387956
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 135
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+      propertyPath: m_Name
+      value: OldFishingBigBoat
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: -8700617353114198275, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+    - {fileID: 65702495048144492, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7649838549379870921}
+  m_SourcePrefab: {fileID: 100100000, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+--- !u!1 &8251676001244803338 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 76c46f9713966204b80758bed79419cc, type: 3}
+  m_PrefabInstance: {fileID: 9098043428515794011}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7649838549379870921
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8251676001244803338}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d2c8a7e41b94f0c9a3e6b1f2d7c4e85, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Works.SUH._Scripts.Environment.BoatCruise
+  routeRadius: {x: 7, y: 12}
+  cruiseSpeed: 1.3
+  tiltSharpness: 2
+  turnLean: 1.5

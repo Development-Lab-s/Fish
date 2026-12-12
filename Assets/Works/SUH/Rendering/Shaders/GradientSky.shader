@@ -91,11 +91,11 @@ Shader "Fish/GradientSky"
                 UNITY_VERTEX_OUTPUT_STEREO
             };
 
-            float Hash21(float2 p)
+            float2 Hash22(float2 p)
             {
-                p = frac(p * float2(123.34, 456.21));
-                p += dot(p, p + 45.32);
-                return frac(p.x * p.y);
+                float3 p3 = frac(p.xyx * float3(0.1031, 0.1030, 0.0973));
+                p3 += dot(p3, p3.yzx + 33.33);
+                return frac((p3.xx + p3.yz) * p3.zy) * 2.0 - 1.0;
             }
 
             float Hash31(float3 p)
@@ -105,29 +105,30 @@ Shader "Fish/GradientSky"
                 return frac((p.x + p.y) * p.z);
             }
 
-            float ValueNoise(float2 p)
+            float GradientNoise(float2 p)
             {
                 float2 i = floor(p);
                 float2 f = frac(p);
-                float2 u = f * f * (3.0 - 2.0 * f);
-                float a = Hash21(i);
-                float b = Hash21(i + float2(1, 0));
-                float c = Hash21(i + float2(0, 1));
-                float d = Hash21(i + float2(1, 1));
+                float2 u = f * f * f * (f * (f * 6.0 - 15.0) + 10.0);
+                float a = dot(Hash22(i), f);
+                float b = dot(Hash22(i + float2(1, 0)), f - float2(1, 0));
+                float c = dot(Hash22(i + float2(0, 1)), f - float2(0, 1));
+                float d = dot(Hash22(i + float2(1, 1)), f - float2(1, 1));
                 return lerp(lerp(a, b, u.x), lerp(c, d, u.x), u.y);
             }
 
             float Fbm(float2 p)
             {
+                const float2x2 rotation = float2x2(0.8, -0.6, 0.6, 0.8);
                 float value = 0;
                 float amplitude = 0.5;
                 for (int octave = 0; octave < 3; octave++)
                 {
-                    value += amplitude * ValueNoise(p);
-                    p = p * 2.03 + 17.1;
+                    value += amplitude * GradientNoise(p);
+                    p = mul(rotation, p) * 2.03 + 17.1;
                     amplitude *= 0.5;
                 }
-                return value / 0.875;
+                return value * 1.388 + 0.498;
             }
 
             Varyings Vert(Attributes input)
@@ -169,7 +170,7 @@ Shader "Fish/GradientSky"
                     cloudMask = smoothstep(threshold - _CloudSoftness, threshold + _CloudSoftness, density) * upward;
 
                     float towardLight = Fbm(uv + sunDir.xz * 0.12);
-                    half shade = saturate((towardLight - density) * 4.0 + 0.45);
+                    half shade = saturate((towardLight - density) * 2.6 + 0.45);
                     half3 cloud = lerp(_CloudShadeColor.rgb, _CloudColor.rgb, shade);
                     cloud += _SunColor.rgb * pow(saturate(sunDot), 8) * 0.5;
                     color = lerp(color, cloud, cloudMask * _CloudOpacity);

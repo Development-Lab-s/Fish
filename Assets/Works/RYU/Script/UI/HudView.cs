@@ -19,8 +19,8 @@ namespace Works.RYU.Script.UI
 
         private void Refresh()
         {
-            regionText.SetText(stage.Stages[stage.Save.nowStage].displayName);
-            moneyText.SetText(config.Money(stage.Save.money));
+            if (regionText != null) regionText.SetText(stage.Stages[stage.Save.nowStage].displayName);
+            if (moneyText != null) moneyText.SetText(config.Money(stage.Save.money));
         }
     }
 }
