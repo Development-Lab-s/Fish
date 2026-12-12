@@ -1,20 +1,19 @@
 ﻿using UnityEngine;
 using UnityEngine.EventSystems;
-using UnityEngine.UI;
+using TankView = Works.SUH._Scripts.Aquarium.AquariumPanel;
 using Works.BK._00_Script;
 using Works.BK._00_Script.SO;
 
 namespace Works.RYU.Script.UI
 {
-    public class AquariumPanel : TabPanel, IPointerClickHandler, IDragHandler
+    public class AquariumPanel : TabPanel, IPointerClickHandler
     {
-        [SerializeField] private Camera tankCamera;
-        [SerializeField] private RawImage view;
+        [SerializeField] private TankView tankView;
         [SerializeField] private AquariumPopup popup;
-        [SerializeField] private float scrollLimit = 3.8f;
 
         private void OnEnable()
         {
+            content.gameObject.SetActive(true);
             for (int i = 0; i < 3; i++)
             {
                 Save.AddCatch(stage.Current.spawnTable.Pick().Catch());
@@ -25,7 +24,6 @@ namespace Works.RYU.Script.UI
         protected override void Fill()
         {
             info.SetText(string.Format(InfoFormat, Save.caughtFish.Count));
-            tankCamera.enabled = true;
             foreach (CaughtFish fish in Save.caughtFish)
             {
                 FishDataSO data = stage.FindFish(fish.fishId);
@@ -38,25 +36,15 @@ namespace Works.RYU.Script.UI
 
         private void OnDisable()
         {
-            if (tankCamera != null)
-                tankCamera.enabled = false;
-        }
-
-        public void OnDrag(PointerEventData eventData)
-        {
-            Vector3 pos = tankCamera.transform.localPosition;
-            pos.x = Mathf.Clamp(pos.x - eventData.delta.x / Screen.width * 5f, -scrollLimit, scrollLimit);
-            tankCamera.transform.localPosition = pos;
+            if (content) content.gameObject.SetActive(false);
         }
 
         public void OnPointerClick(PointerEventData eventData)
         {
-            RectTransform rect = view.rectTransform;
-            RectTransformUtility.ScreenPointToLocalPointInRectangle(rect, eventData.position, eventData.pressEventCamera, out Vector2 local);
-            Ray ray = tankCamera.ViewportPointToRay(Rect.PointToNormalized(rect.rect, local));
-            if (!Physics.Raycast(ray, out RaycastHit hit, 100f, tankCamera.cullingMask)) return;
+            if (!tankView.TryRaycast(eventData, out RaycastHit hit)) return;
 
             AquariumFish swimmer = hit.collider.GetComponentInParent<AquariumFish>();
+            if (!swimmer) return;
             popup.Show(swimmer.Data, swimmer.Fish, Save.BestOf(swimmer.Fish.fishId), () => Sell(swimmer.Data, swimmer.Fish));
         }
 

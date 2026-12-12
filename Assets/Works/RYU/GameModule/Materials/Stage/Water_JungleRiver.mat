@@ -62,7 +62,7 @@ Material:
     - _NormalTiling: 0.15
     - _QualityTier: 1
     - _ReceiveShadowsEnabled: 0
-    - _ReflectionStrength: 0.5
+    - _ReflectionStrength: 0.35
     - _ReflectionsEnabled: 1
     - _RefractionEnabled: 1
     - _RefractionStrength: 0.04
@@ -72,7 +72,7 @@ Material:
     - _ShoreWaveWidth: 0.25
     - _ShoreWavesEnabled: 1
     - _Smoothness: 0.85
-    - _SurfaceFoamAmount: 0.1
+    - _SurfaceFoamAmount: 0.055
     - _SurfaceFoamCrest: 0.5
     - _SurfaceFoamEnabled: 1
     - _WaveCount: 2
@@ -83,11 +83,11 @@ Material:
     - _WaveSpeed: 1
     - _WavesEnabled: 1
     m_Colors:
-    - _DeepColor: {r: 0.22, g: 0.17, b: 0.08, a: 1}
-    - _FoamColor: {r: 1, g: 1, b: 1, a: 1}
-    - _HorizonColor: {r: 0.95, g: 0.62, b: 0.45, a: 0.45}
+    - _DeepColor: {r: 0.065, g: 0.64, b: 0.55, a: 1}
+    - _FoamColor: {r: 0.72, g: 1, b: 0.94, a: 0.34}
+    - _HorizonColor: {r: 0.53, g: 0.79, b: 0.64, a: 0.38}
     - _ScrollPhase: {r: 0, g: 0, b: 0, a: 0}
-    - _ShallowColor: {r: 0.5, g: 0.42, b: 0.25, a: 0.8}
+    - _ShallowColor: {r: 0.47, g: 0.83, b: 0.45, a: 0.88}
     - _SpecularColor: {r: 1, g: 1, b: 1, a: 1}
     - _WaveA: {r: 1, g: 0.2, b: 0.08, a: 6}
     - _WaveB: {r: -0.3, g: 1, b: 0.06, a: 3.5}

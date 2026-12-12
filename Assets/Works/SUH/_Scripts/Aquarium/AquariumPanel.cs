@@ -4,7 +4,8 @@ using UnityEngine.UI;
 
 namespace Works.SUH._Scripts.Aquarium
 {
-    public sealed class AquariumPanel : MonoBehaviour, IDragHandler, IScrollHandler
+    [RequireComponent(typeof(RawImage))]
+    public sealed class AquariumPanel : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler, IScrollHandler
     {
         private const string TankLayer = "CatchPreview";
         private const float MaxTexturePixels = 1600f;
@@ -13,10 +14,10 @@ namespace Works.SUH._Scripts.Aquarium
 
         private static readonly Vector3 TankPosition = new(0f, -100f, 0f);
         private static readonly Quaternion ViewAngle = Quaternion.Euler(7f, 180f, 0f);
-        private static readonly Color DeepWater = new(0.035f, 0.115f, 0.155f, 1f);
 
         [SerializeField] private GameObject aquarium;
         [SerializeField] private RectTransform indicator;
+        [SerializeField] private Transform tankOrigin;
 
         private RawImage _view;
         private GameObject _tank;
@@ -25,6 +26,11 @@ namespace Works.SUH._Scripts.Aquarium
         private Bounds _glass;
         private float _interiorWidth;
         private float _pan = 1.02f;
+        private float _targetPan;
+        private float _velocity;
+        private float _dragSpeed;
+        private float _lastDragTime;
+        private bool _dragging;
         private float _limit;
         private float _width;
 
@@ -32,13 +38,18 @@ namespace Works.SUH._Scripts.Aquarium
         {
             _view = GetComponent<RawImage>();
             int layer = LayerMask.NameToLayer(TankLayer);
-            _tank = Instantiate(aquarium, TankPosition, Quaternion.identity);
+            _tank = Instantiate(aquarium, tankOrigin ? tankOrigin.position : TankPosition, Quaternion.identity, tankOrigin);
             foreach (Transform part in _tank.GetComponentsInChildren<Transform>(true))
                 part.gameObject.layer = layer;
 
             _glass = PartBounds("Glass");
-            _interiorWidth = Mathf.Min(InteriorWidth("Water"), InteriorWidth("Sand"), InteriorWidth("Backdrop"));
+            _interiorWidth = Mathf.Min(InteriorWidth("Water"), InteriorWidth("Sand"));
+            // Let the world behind the UI show through the water and glass.
+            _tank.transform.Find("Backdrop").GetComponent<Renderer>().enabled = false;
             _camera = CreateCamera(layer);
+            _dragging = false;
+            _targetPan = _pan;
+            _velocity = 0f;
             Resize();
         }
 
@@ -49,6 +60,7 @@ namespace Works.SUH._Scripts.Aquarium
 
         private void OnDisable()
         {
+            if (!_camera) return;
             _camera.enabled = false;
             ReleaseTexture();
             _tank.SetActive(false);
@@ -56,14 +68,36 @@ namespace Works.SUH._Scripts.Aquarium
             _camera = null;
         }
 
+        public void OnBeginDrag(PointerEventData eventData)
+        {
+            eventData.eligibleForClick = false;
+            _dragging = true;
+            _targetPan = _pan;
+            _velocity = _dragSpeed = 0f;
+            _lastDragTime = Time.unscaledTime;
+        }
+
         public void OnDrag(PointerEventData eventData)
         {
             RectTransform rect = _view.rectTransform;
+            if (rect.rect.width <= 0f) return;
             Camera eventCamera = eventData.pressEventCamera;
             if (!RectTransformUtility.ScreenPointToLocalPointInRectangle(rect, eventData.position, eventCamera, out Vector2 current)) return;
             if (!RectTransformUtility.ScreenPointToLocalPointInRectangle(rect, eventData.position - eventData.delta, eventCamera, out Vector2 previous)) return;
 
-            Pan((current.x - previous.x) / rect.rect.width * _width);
+            float distance = (current.x - previous.x) / rect.rect.width * _width;
+            float dt = Mathf.Max(0.001f, Mathf.Max(Time.unscaledDeltaTime, Time.unscaledTime - _lastDragTime));
+            _dragSpeed = Mathf.Lerp(_dragSpeed, distance / dt, 1f - Mathf.Exp(-25f * dt));
+            _lastDragTime = Time.unscaledTime;
+            Pan(distance);
+        }
+
+        public void OnEndDrag(PointerEventData eventData)
+        {
+            _dragging = false;
+            // Holding still before lifting the finger cancels the flick.
+            if (Time.unscaledTime - _lastDragTime < 0.09f)
+                Pan(Mathf.Clamp(_dragSpeed * 0.14f, -_width * 0.65f, _width * 0.65f));
         }
 
         public void OnScroll(PointerEventData eventData)
@@ -71,6 +105,17 @@ namespace Works.SUH._Scripts.Aquarium
             Vector2 scroll = eventData.scrollDelta;
             float amount = Mathf.Abs(scroll.x) > Mathf.Abs(scroll.y) ? -scroll.x : scroll.y;
             Pan(amount * _width * ScrollStep);
+        }
+
+        public bool TryRaycast(PointerEventData eventData, out RaycastHit hit)
+        {
+            hit = default;
+            if (!_camera || eventData.dragging) return false;
+            RectTransform rect = _view.rectTransform;
+            if (!RectTransformUtility.ScreenPointToLocalPointInRectangle(rect, eventData.position,
+                    eventData.pressEventCamera, out Vector2 local) || !rect.rect.Contains(local)) return false;
+            Ray ray = _camera.ViewportPointToRay(Rect.PointToNormalized(rect.rect, local));
+            return Physics.Raycast(ray, out hit, _camera.farClipPlane, _camera.cullingMask);
         }
 
         private Bounds PartBounds(string part) => _tank.transform.Find(part).GetComponent<Renderer>().bounds;
@@ -89,7 +134,7 @@ namespace Works.SUH._Scripts.Aquarium
             tankCamera.cullingMask = 1 << layer;
             tankCamera.orthographic = true;
             tankCamera.clearFlags = CameraClearFlags.SolidColor;
-            tankCamera.backgroundColor = DeepWater;
+            tankCamera.backgroundColor = Color.clear;
             tankCamera.nearClipPlane = 0.1f;
             tankCamera.farClipPlane = 6f;
             tankCamera.allowHDR = false;
@@ -117,7 +162,9 @@ namespace Works.SUH._Scripts.Aquarium
             _camera.orthographicSize = Mathf.Min(halfHeight, _interiorWidth / (2f * aspect));
             _width = 2f * _camera.orthographicSize * aspect;
             _limit = Mathf.Max(0f, (_interiorWidth - _width) * 0.5f);
+            _pan = Mathf.Clamp(_pan, -_limit, _limit);
             Pan(0f);
+            UpdateView();
         }
 
         private void CreateTexture(int width, int height)
@@ -131,7 +178,27 @@ namespace Works.SUH._Scripts.Aquarium
 
         private void Pan(float distance)
         {
-            _pan = Mathf.Clamp(_pan + distance, -_limit, _limit);
+            _targetPan = Mathf.Clamp(_targetPan + distance, -_limit, _limit);
+        }
+
+        private void LateUpdate()
+        {
+            if (_pan == _targetPan || Time.unscaledDeltaTime <= 0f) return;
+            // Don't skip the slide when the first frame stalls loading the tank.
+            float dt = Mathf.Min(Time.unscaledDeltaTime, 0.05f);
+            _pan = Mathf.SmoothDamp(_pan, _targetPan, ref _velocity, _dragging ? 0.045f : 0.19f,
+                Mathf.Infinity, dt);
+            _pan = Mathf.Clamp(_pan, -_limit, _limit);
+            if (Mathf.Abs(_pan - _targetPan) < 0.0001f)
+            {
+                _pan = _targetPan;
+                _velocity = 0f;
+            }
+            UpdateView();
+        }
+
+        private void UpdateView()
+        {
             _camera.transform.position = _glass.center + Vector3.right * _pan - _camera.transform.forward * CameraDistance;
 
             float visible = Mathf.Clamp01(_width / _interiorWidth);
