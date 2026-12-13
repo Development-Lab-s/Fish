@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b67c71677d84409bf44cd6fdcd61717, type: 3}
+  m_Name: Fish_trumpetfish
+  m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
+  id: trumpetfish
+  displayName: "\uD2B8\uB7FC\uD3AB\uD53C\uC2DC"
+  sprite: {fileID: 21300000, guid: 592abcf6780074e4e9144d1f22382e01, type: 3}
+  prefab: {fileID: 1430008662346851762, guid: cda2df7689e65a040b9c62aebbeaff5e, type: 3}
+  catchPrefab: {fileID: 0}
+  minSize: 40
+  maxSize: 90
+  minSellPrice: 8000
+  maxSellPrice: 29000
+  fishGrade: 2
+  catchType: 0
+  shape: 0
+  previewPadding: 1
+  pullRequired: 113
+  reelSpeedMultiplier: 1.03
+  escapePerSecond: 6
+  pattern:
+  - color: 0
+    length: 0.49
+  - color: 1
+    length: 0.15
+  - color: 0
+    length: 0.41
+  - color: 1
+    length: 0.15
+  - color: 2
+    length: 0.2
+  - color: 0
+    length: 0.49
+  - color: 1
+    length: 0.34

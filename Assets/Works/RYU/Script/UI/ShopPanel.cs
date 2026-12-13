@@ -35,7 +35,7 @@ namespace Works.RYU.Script.UI
                     : owned ? config.equipLabel
                     : config.Money(rod.Price);
                 string title = string.Format(itemPrefab.TitleFormat, rod.DisplayName, new string('★', rod.Grade));
-                string detail = string.Format(itemPrefab.DetailFormat, rod.GreenMultiplier * 100, rod.Description);
+                string detail = string.Format(itemPrefab.DetailFormat, rod.GreenMultiplier * 10, rod.Description);
 
                 ListItem item = Instantiate(itemPrefab, content);
                 item.Set(rodIcon, title, detail);

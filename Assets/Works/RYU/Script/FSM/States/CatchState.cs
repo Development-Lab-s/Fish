@@ -35,7 +35,7 @@ namespace Works.RYU.Script.FSM.States
             Owner.PlaySfx(Owner.Sounds.Catch);
             Owner.CatchEvent.Raise();
 
-            _data = Owner.Stage.Current.spawnTable.Pick();
+            _data = Owner.MiniGame.Fish;
             _fish = _data.Catch();
             CaughtFish best = Owner.Stage.Caught.BestOf(_data.id);
             bool isNew = best == null;
@@ -54,7 +54,6 @@ namespace Works.RYU.Script.FSM.States
             ServiceLocator.Get<IGoldService>().AddGold(price);
             save.sellMoney += price;
             save.Save();
-            UIManager.Instance.SetnoticeText(string.Format(UIManager.Instance.Config.soldFormat, price));
             StateMachine.ChangeState(State.Idle);
         }
 

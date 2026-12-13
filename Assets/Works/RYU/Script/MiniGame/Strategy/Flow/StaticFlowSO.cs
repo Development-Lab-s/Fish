@@ -18,6 +18,6 @@ namespace Works.RYU.Script.MiniGame.Strategy.Flow
         }
 
         public override void Tick(ReelBoard board, float dt) =>
-            board.ViewOffset = swayAngle * Mathf.Sin(board.Time * swaySpeed);
+            board.ViewOffset = swayAngle * Mathf.Sin(board.Time * swaySpeed * board.FlowSpeedMultiplier);
     }
 }

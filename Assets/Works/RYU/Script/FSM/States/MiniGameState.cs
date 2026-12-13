@@ -12,6 +12,7 @@ namespace Works.RYU.Script.FSM.States
         public override void Enter()
         {
             Owner.ResultEvent.OnEventRaised += HandleResult;
+            Owner.MiniGame.Fish = Owner.Stage.Current.spawnTable.Pick();
             Owner.StartEvent.Raise();
         }
 

@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b67c71677d84409bf44cd6fdcd61717, type: 3}
+  m_Name: Fish_axolotl
+  m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
+  id: axolotl
+  displayName: "\uC6B0\uD30C\uB8E8\uD30C"
+  sprite: {fileID: 21300000, guid: 8917c1ba9c2d61e40abc79c40860c29a, type: 3}
+  prefab: {fileID: 6499115187490966595, guid: af5a6d72abd2d724bb93b2624e3f6293, type: 3}
+  catchPrefab: {fileID: 0}
+  minSize: 14
+  maxSize: 28
+  minSellPrice: 8000
+  maxSellPrice: 22000
+  fishGrade: 4
+  catchType: 0
+  shape: 0
+  previewPadding: 1
+  pullRequired: 46
+  reelSpeedMultiplier: 0.86
+  escapePerSecond: 4.9
+  pattern:
+  - color: 0
+    length: 0.33
+  - color: 1
+    length: 0.16
+  - color: 0
+    length: 0.24
+  - color: 1
+    length: 0.16
+  - color: 2
+    length: 0.23
+  - color: 0
+    length: 0.4
+  - color: 1
+    length: 0.48

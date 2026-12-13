@@ -5,7 +5,6 @@ using Works.RYU.Script.EventChannel;
 using Works.RYU.Script.EventChannel.SO;
 using Works.RYU.Script.MiniGame.Board;
 using Works.RYU.Script.MiniGame.Rod;
-using Works.RYU.Script.PlayerInput;
 
 namespace Works.RYU.Script.MiniGame
 {
@@ -15,17 +14,17 @@ namespace Works.RYU.Script.MiniGame
 
         [SerializeField] private GameEventSO startEvent;
         [SerializeField] private BoolEventSO resultEvent;
-        [SerializeField] private PlayerInputSO playerInput;
+        [SerializeField] private SensorController sensor;
 
         [SerializeField] private RodSO[] rods;
         [SerializeField] private PlayerSaveSO save;
         [SerializeField] private float gaugeMax = 100f;
         [SerializeField] private float gaugeStart = 50f;
-        [SerializeField] private List<BandSpec> pattern = new();   
 
         public float Gauge { get; private set; }
-        public float GaugeMax => gaugeMax;
+        public float GaugeMax { get; private set; }
         public bool IsPlaying { get; private set; }
+        public FishDataSO Fish { get; set; }
         public ReelBoard Board { get; private set; }
         public RodSO[] Rods => rods;
         public RodSO Rod => rods[save.nowRod];
@@ -39,19 +38,34 @@ namespace Works.RYU.Script.MiniGame
         private const float TurnSmoothing = 20f;         
         private float _turnSpeed;                        
 
+        private static readonly BandSpec[] DefaultPattern =
+        {
+            new() { color = BandColor.Red, length = 0.5f },
+            new() { color = BandColor.Green, length = 0.6f },
+            new() { color = BandColor.Red, length = 0.5f },
+            new() { color = BandColor.Green, length = 0.4f }
+        };
+
         private ReelJudge _judge;
+        private float _escapePerSecond;
 
         private void OnEnable() => startEvent.OnEventRaised += StartGame;
         private void OnDisable() => startEvent.OnEventRaised -= StartGame;
 
         private void StartGame()
         {
-            Board = new ReelBoard(pattern);
+            IReadOnlyList<BandSpec> pattern = Fish && Fish.pattern is { Count: > 0 }
+                ? Fish.pattern : DefaultPattern;
+            Board = new ReelBoard(pattern, Fish ? Fish.reelSpeedMultiplier : 1f);
             Rod.Reference.Begin(Board);
             Rod.Flow.Begin(Board);
             _judge = new ReelJudge(Rod);
 
-            Gauge = gaugeStart;
+            Gauge = Fish && Fish.pullRequired > 0f ? Fish.pullRequired : gaugeStart;
+            GaugeMax = gaugeStart > 0f ? gaugeMax * Gauge / gaugeStart : gaugeMax;
+            _escapePerSecond = Fish ? Fish.escapePerSecond : 5f;
+            LastJudge = LastRotation = 0f;
+            IsTurning = false;
             dial.ResetDial();
             _turnSpeed = 0f;
             IsPlaying = true;
@@ -71,16 +85,19 @@ namespace Works.RYU.Script.MiniGame
             Rod.Flow.Tick(Board, dt);
             Rod.Reference.Tick(Board, rotated, dt);
 
-            Gauge += 5f * dt;
+            Gauge += _escapePerSecond * dt;
             LastJudge = _judge.Evaluate(Board, rotated);
             Gauge += LastJudge;
             if (IsLifting() && _judge.TryYellowBonus(Board))
+            {
                 Gauge -= 15f;
+                Vibration.Vibrate(150, 255);
+            }
 
             CheckResult();
         }
 
-        private bool IsLifting() => playerInput.GyroRotation.x > 3f;
+        private bool IsLifting() => sensor.AngleRise(0.4f) >= 8f;
 
         private float ReadRotation(float dt)
         {
@@ -96,13 +113,13 @@ namespace Works.RYU.Script.MiniGame
         {
             if (Gauge <= 0f)
                 Finish(true);
-            else if (Gauge >= gaugeMax)
+            else if (Gauge >= GaugeMax)
                 Finish(false);
         }
 
         private void Finish(bool success)
         {
-            Gauge = Mathf.Clamp(Gauge, 0f, gaugeMax);
+            Gauge = Mathf.Clamp(Gauge, 0f, GaugeMax);
             IsPlaying = false;
             resultEvent.Raise(success);
         }

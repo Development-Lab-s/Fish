@@ -3,9 +3,11 @@ using DevLib.ServiceLocator;
 using DevLib.SoundSystem.Runtime;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using Works.BK._00_Script.SO;
 using Works.RYU.Script.EventChannel;
 using Works.RYU.Script.EventChannel.SO;
 using Works.RYU.Script.FSM.States;
+using Works.RYU.Script.MiniGame;
 using Works.RYU.Script.PlayerInput;
 using Works.RYU.Script.Sound;
 using Works.RYU.Script.Stage;
@@ -34,6 +36,7 @@ namespace Works.RYU.Script.FSM
         [field:SerializeField] public FishCaughtEventSO FishCaughtEvent { get; private set; }
         [field:SerializeField] public StageApplier Stage { get; private set; }
         [field:SerializeField] public TabBar Tabs { get; private set; }
+        [field:SerializeField] public ReelMiniGame MiniGame { get; private set; }
 
         [field:SerializeField] public FishingSoundsSO Sounds { get; private set; }
 
@@ -42,6 +45,8 @@ namespace Works.RYU.Script.FSM
 
 
         private StateMachine _stateMachine;
+
+        public bool IsHooked => _stateMachine.CurrentState is MiniGameState or YankState or CatchState;
 
         private void Awake()
         {
@@ -69,8 +74,20 @@ namespace Works.RYU.Script.FSM
         {
             _stateMachine.CurrentState.UpdateState();
 
-            if (Keyboard.current != null && Keyboard.current.oKey.wasPressedThisFrame && _stateMachine.CurrentState == _stateMachine.StateDict[State.Idle])
-                _stateMachine.ChangeState(State.Catch);
+            if (Keyboard.current == null || _stateMachine.CurrentState != _stateMachine.StateDict[State.Idle])
+                return;
+
+            if (Keyboard.current.oKey.wasPressedThisFrame)
+                DebugCatch(Stage.Current.spawnTable.Pick());
+            for (int i = 0; i < 5; i++)
+                if (Keyboard.current[Key.Digit1 + i].wasPressedThisFrame)
+                    DebugCatch(Array.Find(Stage.FishList.fishes, fish => (int)fish.fishGrade == i));
+        }
+
+        private void DebugCatch(FishDataSO fish)
+        {
+            MiniGame.Fish = fish;
+            _stateMachine.ChangeState(State.Catch);
         }
 
         private void OnDestroy()

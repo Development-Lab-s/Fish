@@ -10,14 +10,11 @@ namespace Works.RYU.Script.UI
     {
         [SerializeField] private TankView tankView;
         [SerializeField] private AquariumPopup popup;
+        [SerializeField] private TMPro.TextMeshPro nameLabel;
 
         private void OnEnable()
         {
             content.gameObject.SetActive(true);
-            for (int i = 0; i < 3; i++)
-            {
-                stage.AddCatch(stage.Current.spawnTable.Pick().Catch());
-            }
             Refresh();
         }
 
@@ -30,7 +27,7 @@ namespace Works.RYU.Script.UI
                 if (data == null || data.prefab == null) continue;
                 var swimmer = new GameObject(data.id) { layer = content.gameObject.layer }.AddComponent<AquariumFish>();
                 swimmer.transform.SetParent(content, false);
-                swimmer.Set(data, fish);
+                swimmer.Set(data, fish, Instantiate(nameLabel, content));
             }
         }
 
@@ -45,7 +42,7 @@ namespace Works.RYU.Script.UI
 
             AquariumFish swimmer = hit.collider.GetComponentInParent<AquariumFish>();
             if (!swimmer) return;
-            popup.Show(swimmer.Data, swimmer.Fish, Caught.BestOf(swimmer.Fish.fishId), () => Sell(swimmer.Data, swimmer.Fish));
+            popup.Show(swimmer.Data, swimmer.Fish, () => Sell(swimmer.Data, swimmer.Fish));
         }
 
         private void Sell(FishDataSO data, CaughtFish fish)
@@ -55,7 +52,6 @@ namespace Works.RYU.Script.UI
             Gold.AddGold(price);
             Save.sellMoney += price;
             Save.Save();
-            UIManager.Instance.SetnoticeText(string.Format(config.soldFormat, price));
             Refresh();
         }
     }

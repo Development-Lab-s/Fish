@@ -26,7 +26,7 @@ namespace Works.RYU.Script.MiniGame.Strategy.Flow
         public override void Tick(ReelBoard board, float dt)
         {
             board.LengthScale = LengthScale(board.Time);
-            float move = Speed(board.Time) * dt;
+            float move = Speed(board.Time) * board.FlowSpeedMultiplier * dt;
 
             foreach (ReelLane lane in board.Lanes)
             {

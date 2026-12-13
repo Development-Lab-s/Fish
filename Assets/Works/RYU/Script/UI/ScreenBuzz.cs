@@ -1,12 +1,14 @@
 using DG.Tweening;
 using UnityEngine;
 using UnityEngine.UI;
+using Works.RYU.Script.FSM;
 
 namespace Works.RYU.Script.UI
 {
     public class ScreenBuzz : MonoBehaviour
     {
         [SerializeField] private Image edge;
+        [SerializeField] private FishingController fishing;
 
         private Tween _fade;
 
@@ -20,6 +22,8 @@ namespace Works.RYU.Script.UI
 
         private void Flash(long totalMs, long onMs)
         {
+            if (fishing.IsHooked) return;
+
             float strength = Mathf.Clamp(onMs / 500f, 0.12f, 1f);
             float duration = Mathf.Max(90, totalMs) / 1000f;
 

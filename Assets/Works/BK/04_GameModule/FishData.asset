@@ -24,3 +24,12 @@ MonoBehaviour:
   catchType: 0
   shape: 0
   previewPadding: 1
+  pattern:
+  - color: 0
+    length: 0.48
+  - color: 1
+    length: 0.71
+  - color: 0
+    length: 0.31
+  - color: 1
+    length: 0.89

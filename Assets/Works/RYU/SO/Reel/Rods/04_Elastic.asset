@@ -13,11 +13,10 @@ MonoBehaviour:
   m_Name: 04_Elastic
   m_EditorClassIdentifier: Assembly-CSharp::Works.RYU.Script.MiniGame.Rod.RodSO
   <DisplayName>k__BackingField: "\uACE0\uBB34\uC904"
-  <Description>k__BackingField: "\uB9D0\uB791\uB9D0\uB791 \uACE0\uBB34\uC904 \uAC19\uC740
-    \uB09A\uC2EF\uB300\uC608\uC694! \uBB34\uC9C0\uAC1C\uAC00 \uB298\uC5C8\uB2E4 \uC904\uC5C8\uB2E4
+  <Description>k__BackingField: "\uB760\uAC00 \uB298\uC5C8\uB2E4 \uC904\uC5C8\uB2E4
     \uD574\uC694."
-  <Price>k__BackingField: 800
-  <Grade>k__BackingField: 3
+  <Price>k__BackingField: 80000
+  <Grade>k__BackingField: 2
   <Reference>k__BackingField: {fileID: 11400000, guid: 8c3defcfec042d045b751d78fc55b3f1, type: 2}
   <Flow>k__BackingField: {fileID: 11400000, guid: 07f2c3ffa9c19f14fb082a271d5dd523, type: 2}
   <Display>k__BackingField: {fileID: 11400000, guid: bd47bd06f4a87974fadbf9fdd8a928b1, type: 2}

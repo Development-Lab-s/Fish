@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b67c71677d84409bf44cd6fdcd61717, type: 3}
+  m_Name: Fish_congo_tetra
+  m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
+  id: congo_tetra
+  displayName: "\uCF69\uACE0 \uD14C\uD2B8\uB77C"
+  sprite: {fileID: 21300000, guid: 475e3f6653d50cc4cbfada35af59e0c5, type: 3}
+  prefab: {fileID: 8722408248748477381, guid: 2e5de0de870aeca439f8693094d9ac9b, type: 3}
+  catchPrefab: {fileID: 0}
+  minSize: 5
+  maxSize: 11
+  minSellPrice: 750
+  maxSellPrice: 2200
+  fishGrade: 1
+  catchType: 0
+  shape: 0
+  previewPadding: 1
+  pullRequired: 66
+  reelSpeedMultiplier: 1.32
+  escapePerSecond: 4.2
+  pattern:
+  - color: 1
+    length: 0.28
+  - color: 0
+    length: 0.23
+  - color: 1
+    length: 0.25
+  - color: 0
+    length: 0.26
+  - color: 1
+    length: 0.3
+  - color: 0
+    length: 0.41
+  - color: 1
+    length: 0.42

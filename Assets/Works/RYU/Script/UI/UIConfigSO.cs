@@ -24,7 +24,6 @@ namespace Works.RYU.Script.UI
 
         public string unknownName = "???";
         public string moneyFormat = "{0:N0}원";
-        public string soldFormat = "+{0:N0}원";
         public string equippedLabel = "장착 중";
         public string equipLabel = "장착";
         public string hereLabel = "낚시 중";

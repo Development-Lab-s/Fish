@@ -18,9 +18,27 @@ MonoBehaviour:
   prefab: {fileID: 1776415265424655095, guid: c1f9c9099e0de33499173b75ff9550b7, type: 3}
   minSize: 200
   maxSize: 500
-  minSellPrice: 2000
-  maxSellPrice: 4000
+  minSellPrice: 200000
+  maxSellPrice: 400000
   fishGrade: 3
   catchType: 0
   shape: 1
   previewPadding: 1
+  pullRequired: 154
+  reelSpeedMultiplier: 1.38
+  escapePerSecond: 6.7
+  pattern:
+  - color: 0
+    length: 0.51
+  - color: 1
+    length: 0.33
+  - color: 0
+    length: 0.25
+  - color: 1
+    length: 0.25
+  - color: 0
+    length: 0.31
+  - color: 1
+    length: 0.58
+  - color: 2
+    length: 0.28

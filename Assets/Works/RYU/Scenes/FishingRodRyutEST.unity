@@ -5807,6 +5807,7 @@ MonoBehaviour:
   <FishCaughtEvent>k__BackingField: {fileID: 11400000, guid: 6b4c0379df39a6f40b0fb32c84009837, type: 2}
   <Stage>k__BackingField: {fileID: 508800786}
   <Tabs>k__BackingField: {fileID: 823786660}
+  <MiniGame>k__BackingField: {fileID: 1593974099}
   <Sounds>k__BackingField: {fileID: 11400000, guid: 08ed31777d4e0a84db6a7181128a6583, type: 2}
 --- !u!114 &690863099
 MonoBehaviour:

@@ -11,6 +11,7 @@ namespace Works.RYU.Script
         [SerializeField] private Camera previewCamera;
         [SerializeField] private Transform pivot;
         [SerializeField] private float fitSize = 2f;
+        [SerializeField] private float spinSpeed;
 
         private GameObject _fish;
         private FishCatchMotion _motion;
@@ -18,12 +19,16 @@ namespace Works.RYU.Script
 
         private void Awake() => previewCamera.enabled = false;
 
-        public void Show(FishDataSO data, float viewportAspect)
+        public void Show(FishDataSO data, float viewportAspect) => Show(data, viewportAspect, false);
+
+        public void Show(FishDataSO data, float viewportAspect, bool forCatch)
         {
             Clear();
             previewCamera.aspect = Mathf.Max(0.1f, viewportAspect);
-            _fish = Instantiate(data.prefab, pivot);
-            _fish.transform.localRotation = Quaternion.AngleAxis(90f, Vector3.forward) * FishCatchMotion.PreviewRotation(data.shape);
+            pivot.localRotation = Quaternion.identity;
+            _fish = Instantiate(forCatch && data.catchPrefab ? data.catchPrefab : data.prefab, pivot);
+            Quaternion stand = spinSpeed > 0f ? Quaternion.identity : Quaternion.AngleAxis(90f, Vector3.forward);
+            _fish.transform.localRotation = stand * FishCatchMotion.PreviewRotation(data.shape);
 
             foreach (Transform t in _fish.GetComponentsInChildren<Transform>(true))
                 t.gameObject.layer = pivot.gameObject.layer;
@@ -35,14 +40,17 @@ namespace Works.RYU.Script
 
             Vector3 center = _fish.transform.InverseTransformPoint(bounds.center);
             float longestSide = Mathf.Max(bounds.size.x, bounds.size.y, bounds.size.z);
-            float scale = FitScale(bounds.size, longestSide) * data.previewPadding;
+            float padding = !forCatch && data.catchPrefab ? 1f : data.previewPadding;
+            float scale = FitScale(bounds.size, longestSide) * padding;
             _fish.transform.localScale *= scale;
             _fish.transform.position -= (bounds.center - pivot.position) * scale;
 
+            bool isSprite = _fish.GetComponentInChildren<SpriteRenderer>() != null;
             foreach (Animator animator in _fish.GetComponentsInChildren<Animator>())
-                animator.enabled = false;
+                animator.enabled = isSprite && spinSpeed <= 0f;
 
-            _motion = new FishCatchMotion(_fish.transform, data.shape, center, longestSide * scale);
+            if (spinSpeed <= 0f && !isSprite)
+                _motion = new FishCatchMotion(_fish.transform, data.shape, center, longestSide * scale);
             _motionStart = Time.unscaledTime + FlapEntranceDelay;
             previewCamera.enabled = true;
         }
@@ -64,6 +72,8 @@ namespace Works.RYU.Script
 
         private void LateUpdate()
         {
+            if (_fish != null) pivot.Rotate(0f, spinSpeed * Time.unscaledDeltaTime, 0f);
+
             float sinceEntrance = Time.unscaledTime - _motionStart;
             if (_motion == null || sinceEntrance < 0f) return;
 

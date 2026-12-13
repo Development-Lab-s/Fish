@@ -33,7 +33,8 @@ namespace Works.RYU.Script.UI
 
                     if (best != null)
                     {
-                        card.Set(fish.sprite, fish.displayName, string.Format(itemPrefab.DetailFormat, grade.name, best.size));
+                        card.Set(fish.sprite, fish.displayName, string.Format(fish.LengthTemplate(itemPrefab.DetailFormat),
+                            grade.name, fish.DisplayLength(best.size)));
                         card.SetFrame(grade.color);
                         card.SetClick(() => detailPopup.Show(fish, best, stageData));
                         found++;

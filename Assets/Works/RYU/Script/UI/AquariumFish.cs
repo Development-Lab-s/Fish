@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using TMPro;
+using UnityEngine;
 using Works.BK._00_Script;
 using Works.BK._00_Script.SO;
 
@@ -14,11 +15,15 @@ namespace Works.RYU.Script.UI
 
         private Vector3 _target;
         private float _speed;
+        private TextMeshPro _label;
+        private float _labelHeight;
 
-        public void Set(FishDataSO data, CaughtFish fish)
+        public void Set(FishDataSO data, CaughtFish fish, TextMeshPro label)
         {
             Data = data;
             Fish = fish;
+            _label = label;
+            _label.gameObject.SetActive(true);
             GameObject model = Instantiate(data.prefab, transform);
             foreach (Transform t in model.GetComponentsInChildren<Transform>(true))
                 t.gameObject.layer = gameObject.layer;
@@ -32,6 +37,7 @@ namespace Works.RYU.Script.UI
             float scale = length / Mathf.Max(bounds.size.x, bounds.size.y, bounds.size.z);
             model.transform.localScale *= scale;
             model.transform.localPosition = (model.transform.position - bounds.center) * scale;
+            _labelHeight = bounds.size.y * scale * 0.5f + 0.04f;
             if (!model.GetComponentInChildren<Collider>())
                 gameObject.AddComponent<BoxCollider>().size = bounds.size * scale;
 
@@ -61,6 +67,8 @@ namespace Works.RYU.Script.UI
             transform.localRotation = Quaternion.Slerp(transform.localRotation, Quaternion.LookRotation(direction), 2f * Time.deltaTime);
             Vector3 next = transform.localPosition + transform.localRotation * Vector3.forward * (_speed * Time.deltaTime);
             transform.localPosition = Vector3.Min(Area, Vector3.Max(-Area, next));
+            _label.transform.localPosition = transform.localPosition + Vector3.up * _labelHeight;
+            _label.text = Fish.nickname;
         }
     }
 }

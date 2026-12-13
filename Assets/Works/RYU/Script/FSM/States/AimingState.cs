@@ -13,10 +13,10 @@ namespace Works.RYU.Script.FSM.States
         private Phase _phase;
         private float _nextPulse;
         private bool _ready;       
+        private float _peak;
 
         private const long PulseMs = 70;            
         private const float PulseInterval = 0.15f;
-        private const float SwingWindow = 0.2f;
         private static readonly long[] FlightPattern = { 6, 25, 6, 32, 6, 42, 6, 55, 6, 70, 5, 90 };   // 줄 풀리는 드르륵
 
         public AimingState(StateMachine stateMachine, FishingController owner) : base(stateMachine, owner)
@@ -51,6 +51,7 @@ namespace Works.RYU.Script.FSM.States
             if (angle >= Owner.CastAngle)
             {
                 UIManager.Instance.SetnoticeText("");
+                _peak = angle;
                 _deadLine = _timer.SetTimer(Owner.ChargeTime);
                 _nextPulse = _timer.SetTimer(Owner.ReadyDelay);
                 _ready = false;
@@ -63,21 +64,22 @@ namespace Works.RYU.Script.FSM.States
 
         private void UpdateCharging()
         {
-            if (!_timer.IsInTime(_nextPulse))
+            float angle = Owner.Sensor.ReturnAngle();
+            if (Owner.PlayerInput.IsTouching)
             {
-                Vibration.Vibrate(PulseMs, 255);
-                _nextPulse = _timer.SetTimer(PulseInterval);
-                if (!_ready) Owner.PlaySfx(Owner.Sounds.Ready);
-                _ready = true;
+                _peak = Mathf.Max(_peak, angle);
+                if (!_timer.IsInTime(_nextPulse))
+                {
+                    Vibration.Vibrate(PulseMs, 255);
+                    _nextPulse = _timer.SetTimer(PulseInterval);
+                    if (!_ready) Owner.PlaySfx(Owner.Sounds.Ready);
+                    _ready = true;
+                }
+                return;
             }
 
-            float swing = Owner.Sensor.AngleDrop(SwingWindow);
-            bool timeOver = !_timer.IsInTime(_deadLine);
-            bool swung = _ready && swing >= Owner.SwingAngle;
-            if (!timeOver && !swung)
-                return;
-
-            if (swung)
+            float swing = _peak - angle;
+            if (_ready && _timer.IsInTime(_deadLine) && swing >= Owner.SwingAngle)
             {
                 Vibration.VibratePattern(FlightPattern);
                 Owner.PlaySfx(Owner.Sounds.Cast);

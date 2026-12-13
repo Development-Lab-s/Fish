@@ -77,7 +77,13 @@ namespace Works.RYU.Script.MiniGame.Board
         public float ViewOffset;   
         public bool Loop;        
 
-        public ReelBoard(IReadOnlyList<BandSpec> pattern) => Pattern = pattern;
+        public float FlowSpeedMultiplier { get; }
+
+        public ReelBoard(IReadOnlyList<BandSpec> pattern, float flowSpeedMultiplier = 1f)
+        {
+            Pattern = pattern;
+            FlowSpeedMultiplier = flowSpeedMultiplier;
+        }
 
         public ReelBand AnyBandAt(float pos)
         {

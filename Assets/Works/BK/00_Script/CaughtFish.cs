@@ -7,5 +7,6 @@ namespace Works.BK._00_Script.SO
     {
         public string fishId;
         public float size;
+        public string nickname;
     }
 }

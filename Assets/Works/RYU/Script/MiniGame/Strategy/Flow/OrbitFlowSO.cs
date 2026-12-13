@@ -22,7 +22,7 @@ namespace Works.RYU.Script.MiniGame.Strategy.Flow
             foreach (ReelLane lane in board.Lanes)
             foreach (ReelBand band in lane.Bands)
             {
-                band.Head = Mathf.Repeat(band.Head + lane.Sign * speed * dt, 1f);
+                band.Head = Mathf.Repeat(band.Head + lane.Sign * speed * board.FlowSpeedMultiplier * dt, 1f);
                 lane.UpdateBounds(band, board.LengthScale);
             }
         }

@@ -25,3 +25,7 @@ MonoBehaviour:
     weight: 3
   - fishData: {fileID: 11400000, guid: a59c2e71c9c9afc4ea8bbdfc573f754a, type: 2}
     weight: 3
+  - fishData: {fileID: 11400000, guid: 2dd61e5fc8b513c49a1a6c8062903a3a, type: 2}
+    weight: 160
+  - fishData: {fileID: 11400000, guid: 59faa0a105a6a89449502ccdf6a9a24f, type: 2}
+    weight: 160

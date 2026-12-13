@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b67c71677d84409bf44cd6fdcd61717, type: 3}
+  m_Name: Fish_blobfish
+  m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.FishDataSO
+  id: blobfish
+  displayName: "\uBE14\uB86D\uD53C\uC2DC"
+  sprite: {fileID: 21300000, guid: 9a12eacd2419cdc4ca3d5ed1a3581d82, type: 3}
+  prefab: {fileID: 2461064116795166893, guid: cef12209454c6fb4dbe456c7ccc9ccaa, type: 3}
+  catchPrefab: {fileID: 0}
+  minSize: 20
+  maxSize: 34
+  minSellPrice: 180000
+  maxSellPrice: 310000
+  fishGrade: 4
+  catchType: 0
+  shape: 0
+  previewPadding: 1
+  pullRequired: 134
+  reelSpeedMultiplier: 0.96
+  escapePerSecond: 6.8
+  pattern:
+  - color: 1
+    length: 0.51
+  - color: 0
+    length: 0.31
+  - color: 2
+    length: 0.16
+  - color: 0
+    length: 0.54
+  - color: 1
+    length: 0.17
+  - color: 0
+    length: 0.3
+  - color: 2
+    length: 0.24

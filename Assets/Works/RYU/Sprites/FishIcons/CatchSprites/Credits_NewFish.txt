@@ -1,0 +1,14 @@
+New fish artwork credits
+
+Japanese halfbeak (Hyporhamphus sajori)
+H. Kwun, J. Park, H. Kim, J. Kim and H. Park (2017), ZooKeys 709, Figure 2.
+Source: https://commons.wikimedia.org/wiki/File:Hyporhamphus_sajori.jpg
+License: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+Changes: isolated the specimen, mirrored it, adjusted its colors and textures, and animated the resulting sprite.
+
+Sailfish, Yellow Boxfish, and Yellowfin Tuna
+Derived from the following Mint model renders, provided under CC0 1.0.
+https://mint.gg/free-3d-models/sailfish
+https://mint.gg/free-3d-models/yellow-boxfish
+https://mint.gg/free-3d-models/yellowfin-tuna
+

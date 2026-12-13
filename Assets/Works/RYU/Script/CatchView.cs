@@ -19,12 +19,12 @@ namespace Works.RYU.Script
         [SerializeField] private Button confirmButton;
         [SerializeField] private Button sellButton;
         [SerializeField] private GameObject badge;
-        [SerializeField] private TextMeshProUGUI badgeText;
         [SerializeField] private TypewriterByCharacter badgeTyper;
         [SerializeField] private RectTransform shine;
         [SerializeField] private FishPreview preview;
         [SerializeField] private RectTransform fishImage;
         [SerializeField] private Image background;
+        [SerializeField] private RectTransform aquariumButton;
 
         [SerializeField] private TypewriterByCharacter _gradeTyper;
         [SerializeField] private TypewriterByCharacter _nameTyper;
@@ -32,7 +32,11 @@ namespace Works.RYU.Script
         [SerializeField] private TextAnimator_TMP _priceCaptionAnimator;
         [SerializeField] private TextAnimator_TMP _priceAnimator;
         [SerializeField] private string[] gradeLabels;
-        [SerializeField] private string recordBadgeLabel;
+        [SerializeField] private GameObject recordLabel;
+
+        [Header("큰 물고기 연출")]
+        [SerializeField, Min(1f)] private float largeCatchStartCm = 150f;
+        [SerializeField, Min(1f)] private float largeCatchMaxZoom = 4.6f;
 
         private RectTransform _sellRect;
         private RectTransform _confirmRect;
@@ -74,7 +78,7 @@ namespace Works.RYU.Script
             _sizeTemplate = _sizeAnimator.TMProComponent.text;
             _priceTemplate = _priceAnimator.TMProComponent.text;
             _priceCaption = _priceCaptionAnimator.TMProComponent.text;
-            _newBadgeLabel = badgeTyper ? badgeTyper.GetComponent<TMP_Text>().text : badgeText.text;
+            _newBadgeLabel = badgeTyper.GetComponent<TMP_Text>().text;
 
             _fishPosition = fishImage.anchoredPosition;
             _fishScale = fishImage.localScale;
@@ -119,20 +123,19 @@ namespace Works.RYU.Script
             root.SetActive(true);
             _gradeTyper.ShowText(string.Format(_gradeTemplate, gradeLabels[(int)result.Data.fishGrade]));
             _nameTyper.ShowText(string.Format(_nameTemplate, result.Data.displayName));
-            _sizeAnimator.SetText(string.Format(_sizeTemplate, result.Fish.size));
+            _sizeAnimator.SetText(string.Format(result.Data.LengthTemplate(_sizeTemplate),
+                result.Data.DisplayLength(result.Fish.size)));
             _priceCaptionAnimator.SetText(_priceCaption);
             _sizeGroup.alpha = _priceCaptionGroup.alpha = _priceGroup.alpha = 0f;
             SetPrice(0);
+            foreach (Transform child in fishImage.parent)
+                child.gameObject.SetActive(true);
             badge.transform.localScale = _badgeScale;
             _badgeGroup.alpha = 1f;
-            badge.SetActive(result.IsNew || result.IsRecord);
-            if (badge.activeSelf)
-            {
-                string label = result.IsNew ? _newBadgeLabel : recordBadgeLabel;
-                if (badgeTyper && badgeTyper.isActiveAndEnabled)
-                    badgeTyper.ShowText(label);
-                else if (badgeText) badgeText.SetText(label);
-            }
+            badge.SetActive(result.IsNew);
+            if (result.IsNew && badgeTyper.isActiveAndEnabled)
+                badgeTyper.ShowText(_newBadgeLabel);
+            recordLabel.SetActive(result.IsRecord);
 
             _sellRect.anchoredPosition = _sellPosition + Vector2.right * 200f;
             _confirmRect.anchoredPosition = _confirmPosition + Vector2.right * 200f;
@@ -142,20 +145,31 @@ namespace Works.RYU.Script
             shine.gameObject.SetActive(true);
             fishImage.ForceUpdateRectTransforms();
             Rect fishRect = fishImage.rect;
-            preview.Show(result.Data, fishRect.width / Mathf.Max(1f, fishRect.height));
-            PlayReveal(result.IsNew);
+            preview.Show(result.Data, fishRect.width / Mathf.Max(1f, fishRect.height), true);
+            PlayReveal(result.Fish.size);
         }
 
-        private void PlayReveal(bool isNew)
+        private void GetFishFraming(float size, out Vector2 position, out Vector3 scale)
         {
+            float amount = Mathf.InverseLerp(largeCatchStartCm, largeCatchStartCm * 2f, size);
+            float zoom = Mathf.Lerp(1f, largeCatchMaxZoom, amount);
+            float panelWidth = ((RectTransform)fishImage.parent).rect.width;
+            position = _fishPosition + Vector2.right * (panelWidth * .22f * amount);
+            scale = _fishScale * zoom;
+        }
+
+        private void PlayReveal(float size)
+        {
+            GetFishFraming(size, out Vector2 fishPosition, out Vector3 fishScale);
+            shine.localPosition = fishImage.localPosition + (Vector3)(fishPosition - fishImage.anchoredPosition);
             background.color = new Color(_backgroundColor.r, _backgroundColor.g, _backgroundColor.b, 0f);
             fishImage.anchoredPosition = _fishPosition + Vector2.down * 900f;
             fishImage.localScale = _fishScale * 0.25f;
             fishImage.localRotation = _fishRotation * Quaternion.Euler(0f, 0f, 50f);
             const float rise = 0.45f;
             _reveal = DOTween.Sequence().SetUpdate(true)
-                .Append(fishImage.DOAnchorPos(_fishPosition, rise).SetEase(Ease.OutCubic))
-                .Join(fishImage.DOScale(_fishScale, rise).SetEase(Ease.OutBack))
+                .Append(fishImage.DOAnchorPos(fishPosition, rise).SetEase(Ease.OutCubic))
+                .Join(fishImage.DOScale(fishScale, rise).SetEase(Ease.OutBack))
                 .Join(fishImage.DOLocalRotateQuaternion(_fishRotation, rise))
                 .Join(background.DOFade(_backgroundColor.a, rise))
                 .InsertCallback(0.34f, () => _gradeTyper.StartShowingText(true));
@@ -172,7 +186,7 @@ namespace Works.RYU.Script
                 _reveal.Insert(badgeTime, _badgeGroup.DOFade(1f, badgeDuration * 0.7f))
                     .Insert(badgeTime, badge.transform.DOScale(_badgeScale, badgeDuration).SetEase(Ease.OutBack))
                     .InsertCallback(badgeTime, ShowBadgeText);
-                if (isNew) _reveal.InsertCallback(badgeTime + badgeDuration, StartBadgePulse);
+                _reveal.InsertCallback(badgeTime + badgeDuration, StartBadgePulse);
             }
         }
 
@@ -237,16 +251,36 @@ namespace Works.RYU.Script
         {
             if (!_actionsReady) return;
 
-            Hide();
-            confirmEvent.Raise();
+            PlayExit(confirmEvent)
+                .Join(fishImage.DOMove(aquariumButton.position, 0.5f).SetEase(Ease.InBack))
+                .Join(fishImage.DOScale(_fishScale * 0.1f, 0.5f).SetEase(Ease.InQuad))
+                .AppendCallback(() => aquariumButton.DOPunchScale(Vector3.one * 0.25f, 0.3f).SetUpdate(true));
         }
 
         private void Sell()
         {
             if (!_actionsReady) return;
 
-            Hide();
-            sellEvent.Raise();
+            PlayExit(sellEvent)
+                .Join(fishImage.DOAnchorPos(_fishPosition + Vector2.left * 1600f, 0.5f).SetEase(Ease.InBack))
+                .Join(fishImage.DOLocalRotate(new Vector3(0f, 0f, 540f), 0.5f, RotateMode.LocalAxisAdd).SetEase(Ease.InQuad));
+        }
+
+        private Sequence PlayExit(GameEventSO doneEvent)
+        {
+            SetActionsReady(false);
+            StopEffects();
+            foreach (Transform child in fishImage.parent)
+                child.gameObject.SetActive(child == fishImage);
+
+            _reveal = DOTween.Sequence().SetUpdate(true)
+                .Append(background.DOFade(0f, 0.5f));
+            _reveal.OnComplete(() =>
+            {
+                Hide();
+                doneEvent.Raise();
+            });
+            return _reveal;
         }
 
         private void Hide()

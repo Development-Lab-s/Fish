@@ -15,7 +15,7 @@ MonoBehaviour:
   id: stage05
   displayName: "\uBA3C\uBC14\uB2E4"
   thumbnail: {fileID: 0}
-  unlockCost: 40000
+  unlockCost: 4000000
   previousStage: {fileID: 11400000, guid: 2fcd87b35b3bafd409358e42875a7768, type: 2}
   spawnTable: {fileID: 11400000, guid: ecf7a6fd8e480d64cb6d70699b798235, type: 2}
   waterMaterial: {fileID: 2100000, guid: 9b51fe4e38d35dc45836561ca91d8e75, type: 2}

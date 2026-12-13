@@ -12,19 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e53c0e8b624e483c827b2da1193f766e, type: 3}
   m_Name: PlayerSave
   m_EditorClassIdentifier: Assembly-CSharp::Works.BK._00_Script.SO.PlayerSaveSO
-  money: 371
   nowStage: 0
   openStage: 0
   fishnetLv: 0
   caughtFish: []
-  sellMoney: 1171
+  sellMoney: 0
   lastOnTime: 0
-  dex:
-  - fishId: niger_barb
-    size: 10.4
-  - fishId: giant_cichlid
-    size: 69.8
-  - fishId: vundu
-    size: 144.8
-  ownedRods: 03000000
-  nowRod: 3
+  ownedRods: 
+  nowRod: 0
+  tutorialDone: 0
+  vibrationOn: 1
+  soundVolume: 1
+  soundMuted: 0
+  showDebug: 0
