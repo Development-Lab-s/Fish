@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Works.BK._00_Script.SO;
 
 namespace Works.RYU.Script
 {
@@ -37,7 +38,7 @@ namespace Works.RYU.Script
         private readonly float _bodyStrength;
         private readonly List<Joint> _joints = new();
 
-        public FishCatchMotion(Transform fish, string fishId, Vector3 center, float size)
+        public FishCatchMotion(Transform fish, FishShape shape, Vector3 center, float size)
         {
             _fish = fish;
             _restRotation = fish.localRotation;
@@ -45,7 +46,6 @@ namespace Works.RYU.Script
             _size = size / Mathf.Max(.001f, Mathf.Abs(fish.parent.lossyScale.y));
             _pivotOffset = Vector3.Scale(center, fish.localScale) + Vector3.forward * (_size * .14f);
 
-            FishShape shape = GetShape(fishId);
             _bodyStrength = shape == FishShape.Fish ? 1f : .76f;
             var bones = CollectBones(fish);
             AddSpine(bones, shape);
@@ -63,9 +63,9 @@ namespace Works.RYU.Script
             }
         }
 
-        public static Quaternion PreviewRotation(string fishId)
+        public static Quaternion PreviewRotation(FishShape shape)
         {
-            return GetShape(fishId) switch
+            return shape switch
             {
                 FishShape.Ray => Quaternion.AngleAxis(-39f, Vector3.right) * Quaternion.AngleAxis(55f, Vector3.up),
                 FishShape.Turtle => Quaternion.AngleAxis(-22f, Vector3.right) * Quaternion.AngleAxis(68f, Vector3.up),
@@ -179,19 +179,6 @@ namespace Works.RYU.Script
             for (int i = 0; i < points.Length; i++)
                 keys[i] = new Keyframe(points[i].time, points[i].value);
             return new AnimationCurve(keys);
-        }
-
-        private static FishShape GetShape(string fishId) => fishId switch
-        {
-            "eagle_ray" or "manta_ray" => FishShape.Ray,
-            "green_turtle" or "olive_ridley" => FishShape.Turtle,
-            "mako_shark" or "tiger_shark" or "whale_shark" => FishShape.Shark,
-            _ => FishShape.Fish
-        };
-
-        private enum FishShape
-        {
-            Fish, Shark, Ray, Turtle
         }
 
         private readonly struct Joint

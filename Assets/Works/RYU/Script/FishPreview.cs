@@ -1,4 +1,5 @@
 using UnityEngine;
+using Works.BK._00_Script.SO;
 
 namespace Works.RYU.Script
 {
@@ -17,12 +18,12 @@ namespace Works.RYU.Script
 
         private void Awake() => previewCamera.enabled = false;
 
-        public void Show(GameObject prefab, string fishId, float viewportAspect)
+        public void Show(FishDataSO data, float viewportAspect)
         {
             Clear();
             previewCamera.aspect = Mathf.Max(0.1f, viewportAspect);
-            _fish = Instantiate(prefab, pivot);
-            _fish.transform.localRotation = Quaternion.AngleAxis(90f, Vector3.forward) * FishCatchMotion.PreviewRotation(fishId);
+            _fish = Instantiate(data.prefab, pivot);
+            _fish.transform.localRotation = Quaternion.AngleAxis(90f, Vector3.forward) * FishCatchMotion.PreviewRotation(data.shape);
 
             foreach (Transform t in _fish.GetComponentsInChildren<Transform>(true))
                 t.gameObject.layer = pivot.gameObject.layer;
@@ -34,14 +35,14 @@ namespace Works.RYU.Script
 
             Vector3 center = _fish.transform.InverseTransformPoint(bounds.center);
             float longestSide = Mathf.Max(bounds.size.x, bounds.size.y, bounds.size.z);
-            float scale = FitScale(bounds.size, longestSide) * PortraitPadding(fishId);
+            float scale = FitScale(bounds.size, longestSide) * data.previewPadding;
             _fish.transform.localScale *= scale;
             _fish.transform.position -= (bounds.center - pivot.position) * scale;
 
             foreach (Animator animator in _fish.GetComponentsInChildren<Animator>())
                 animator.enabled = false;
 
-            _motion = new FishCatchMotion(_fish.transform, fishId, center, longestSide * scale);
+            _motion = new FishCatchMotion(_fish.transform, data.shape, center, longestSide * scale);
             _motionStart = Time.unscaledTime + FlapEntranceDelay;
             previewCamera.enabled = true;
         }
@@ -60,16 +61,6 @@ namespace Works.RYU.Script
             float projectedWidth = previewCamera.orthographic ? tiltWidth : tiltWidth + halfWidth * size.z / depth;
             return Mathf.Min(fitSize / longestSide, halfHeight * 1.72f / tiltHeight, 2f * halfWidth / projectedWidth);
         }
-
-        // These rigs sweep farther sideways during the catch than their resting bounds suggest.
-        private static float PortraitPadding(string fishId) => fishId switch
-        {
-            "barracuda" => .75f,
-            "parrot_fish" => .79f,
-            "leervis" or "queen_angelfish" => .86f,
-            "electric_catfish" or "trigger_fish" or "vundu" => .91f,
-            _ => 1f
-        };
 
         private void LateUpdate()
         {

@@ -22,3 +22,5 @@ MonoBehaviour:
   maxSellPrice: 6000
   fishGrade: 4
   catchType: 0
+  shape: 3
+  previewPadding: 1

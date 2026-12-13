@@ -16,6 +16,7 @@ namespace Works.RYU.Script.UI
         [SerializeField] protected ListItem itemPrefab;
 
         protected PlayerSaveSO Save => stage.Save;
+        protected CaughtListSO Caught => stage.Caught;
         protected IGoldService Gold => ServiceLocator.Get<IGoldService>();
         protected string InfoFormat { get; private set; }
 

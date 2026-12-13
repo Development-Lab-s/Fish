@@ -37,10 +37,10 @@ namespace Works.RYU.Script.FSM.States
 
             _data = Owner.Stage.Current.spawnTable.Pick();
             _fish = _data.Catch();
-            CaughtFish best = Owner.Stage.Save.BestOf(_data.id);
+            CaughtFish best = Owner.Stage.Caught.BestOf(_data.id);
             bool isNew = best == null;
             bool isRecord = !isNew && _fish.size > best.size;
-            Owner.Stage.Save.AddCatch(_fish);
+            Owner.Stage.AddCatch(_fish);
             Owner.FishCaughtEvent.Raise(new CatchResult(_data, _fish, isNew, isRecord));
         }
 

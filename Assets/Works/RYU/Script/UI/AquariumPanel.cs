@@ -16,7 +16,7 @@ namespace Works.RYU.Script.UI
             content.gameObject.SetActive(true);
             for (int i = 0; i < 3; i++)
             {
-                Save.AddCatch(stage.Current.spawnTable.Pick().Catch());
+                stage.AddCatch(stage.Current.spawnTable.Pick().Catch());
             }
             Refresh();
         }
@@ -45,7 +45,7 @@ namespace Works.RYU.Script.UI
 
             AquariumFish swimmer = hit.collider.GetComponentInParent<AquariumFish>();
             if (!swimmer) return;
-            popup.Show(swimmer.Data, swimmer.Fish, Save.BestOf(swimmer.Fish.fishId), () => Sell(swimmer.Data, swimmer.Fish));
+            popup.Show(swimmer.Data, swimmer.Fish, Caught.BestOf(swimmer.Fish.fishId), () => Sell(swimmer.Data, swimmer.Fish));
         }
 
         private void Sell(FishDataSO data, CaughtFish fish)
