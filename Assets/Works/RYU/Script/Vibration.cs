@@ -28,7 +28,6 @@ public static class Vibration
     }
 #endif
 
-    /// <summary>세기 조절이 실제로 되는 기기인지</summary>
     public static bool CanControlAmplitude
     {
         get
@@ -41,8 +40,6 @@ public static class Vibration
         }
     }
 
-    /// <param name="ms">진동 시간(밀리초)</param>
-    /// <param name="amplitude">세기 1~255, -1 = 기기 기본</param>
     public static void Vibrate(long ms, int amplitude = -1)
     {
         Buzzed?.Invoke(ms, ms);
@@ -70,7 +67,6 @@ public static class Vibration
 #endif
     }
 
-    /// <param name="pattern">웹 navigator.vibrate와 같은 순서: [울림, 쉼, 울림, ...] (밀리초)</param>
     public static void VibratePattern(long[] pattern)
     {
         long total = 0, on = 0;
@@ -85,7 +81,6 @@ public static class Vibration
         try
         {
             if (Vibrator == null) return;
-            // 안드로이드는 [쉼, 울림, 쉼, ...] 순서라 맨 앞에 0을 붙임
             var timings = new long[pattern.Length + 1];
             pattern.CopyTo(timings, 1);
             if (_sdk >= 26)

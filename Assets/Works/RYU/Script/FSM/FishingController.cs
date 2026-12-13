@@ -1,9 +1,6 @@
-﻿using System;
 using DevLib.ServiceLocator;
 using DevLib.SoundSystem.Runtime;
 using UnityEngine;
-using UnityEngine.InputSystem;
-using Works.BK._00_Script.SO;
 using Works.RYU.Script.EventChannel;
 using Works.RYU.Script.EventChannel.SO;
 using Works.RYU.Script.FSM.States;
@@ -73,21 +70,6 @@ namespace Works.RYU.Script.FSM
         private void Update()
         {
             _stateMachine.CurrentState.UpdateState();
-
-            if (Keyboard.current == null || _stateMachine.CurrentState != _stateMachine.StateDict[State.Idle])
-                return;
-
-            if (Keyboard.current.oKey.wasPressedThisFrame)
-                DebugCatch(Stage.Current.spawnTable.Pick());
-            for (int i = 0; i < 5; i++)
-                if (Keyboard.current[Key.Digit1 + i].wasPressedThisFrame)
-                    DebugCatch(Array.Find(Stage.FishList.fishes, fish => (int)fish.fishGrade == i));
-        }
-
-        private void DebugCatch(FishDataSO fish)
-        {
-            MiniGame.Fish = fish;
-            _stateMachine.ChangeState(State.Catch);
         }
 
         private void OnDestroy()

@@ -7,11 +7,10 @@ using Works.RYU.Script.Services.Timer;
 
 namespace Works.RYU.Script.FSM.States
 {
-    // 잡은 물고기 화면을 띄우고, 확인 버튼이 눌리면 Idle로 (임시: 판매/도감은 나중에)
     public class CatchState : AbstractGameState
     {
-        private static readonly long[] CatchPattern = { 40, 40, 40, 40, 160 };   // 두두-둥
-        private readonly long[] _flapPattern = new long[5];                       // 물고기 퍼덕임 (매번 랜덤)
+        private static readonly long[] CatchPattern = { 40, 40, 40, 40, 160 };
+        private readonly long[] _flapPattern = new long[5];
 
         private ITimerService _timer;
         private float _enterTime;
@@ -68,7 +67,6 @@ namespace Works.RYU.Script.FSM.States
             _flapPattern[4] = Random.Range(8, 26);
             Vibration.VibratePattern(_flapPattern);
 
-            // 처음 4초는 자주 퍼덕이고, 그 뒤엔 가끔
             bool fresh = Time.time - _enterTime < 4f;
             _nextFlap = _timer.SetTimer(fresh ? Random.Range(0.35f, 0.6f) : Random.Range(2.2f, 3.2f));
         }

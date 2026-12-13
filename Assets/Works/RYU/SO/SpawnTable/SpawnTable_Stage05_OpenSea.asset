@@ -24,16 +24,16 @@ MonoBehaviour:
   - fishData: {fileID: 11400000, guid: 46208b8a0641adb4baf1f6dc42c1695e, type: 2}
     weight: 3
   - fishData: {fileID: 11400000, guid: d5217b81b1fd5ee49bb7b56c20d56912, type: 2}
-    weight: 1
+    weight: 0.25
   - fishData: {fileID: 11400000, guid: 34c11f72d1730eb46b87127ac0ea4b04, type: 2}
-    weight: 1
+    weight: 0.25
   - fishData: {fileID: 11400000, guid: e61dd66d86834950a4a327e2298949ba, type: 2}
-    weight: 20
+    weight: 3
   - fishData: {fileID: 11400000, guid: bd1fdfb34800b7c4f9e25027265f6875, type: 2}
-    weight: 20
+    weight: 10
   - fishData: {fileID: 11400000, guid: f6d9fbc402ea7f548b308ff85f0c9a86, type: 2}
-    weight: 20
+    weight: 10
   - fishData: {fileID: 11400000, guid: 4391cf117ec769c4ea09e81841884f04, type: 2}
-    weight: 20
+    weight: 0.25
   - fishData: {fileID: 11400000, guid: 2d8301e3a36576643bb89a118458bc68, type: 2}
-    weight: 20
+    weight: 1

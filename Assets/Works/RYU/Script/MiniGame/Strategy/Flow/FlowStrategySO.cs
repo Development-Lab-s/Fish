@@ -15,7 +15,6 @@ namespace Works.RYU.Script.MiniGame.Strategy.Flow
                 totalLength += spec.length;
             if (totalLength <= 0f) return;
 
-            // Fit one complete pattern on fixed and circular boards.
             float pos = start;
             foreach (BandSpec spec in board.Pattern)
             {

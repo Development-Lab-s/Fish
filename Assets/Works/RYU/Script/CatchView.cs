@@ -1,7 +1,10 @@
+using DevLib.ServiceLocator;
+using DevLib.SoundSystem.Runtime;
 using DG.Tweening;
 using Febucci.UI;
 using TMPro;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 using Works.RYU.Script.EventChannel;
 using Works.RYU.Script.EventChannel.SO;
@@ -10,7 +13,8 @@ namespace Works.RYU.Script
 {
     public class CatchView : MonoBehaviour
     {
-        private const float PriceDuration = 0.72f;
+        private const float PriceDuration = 1f;
+        private const float TickInterval = 0.06f;
 
         [SerializeField] private FishCaughtEventSO fishCaughtEvent;
         [SerializeField] private GameEventSO confirmEvent;
@@ -33,6 +37,8 @@ namespace Works.RYU.Script
         [SerializeField] private TextAnimator_TMP _priceAnimator;
         [SerializeField] private string[] gradeLabels;
         [SerializeField] private GameObject recordLabel;
+        [SerializeField] private SoundClipSO tickSound;
+        [SerializeField] private SoundClipSO priceSound;
 
         [Header("큰 물고기 연출")]
         [SerializeField, Min(1f)] private float largeCatchStartCm = 150f;
@@ -65,7 +71,9 @@ namespace Works.RYU.Script
         private Tween _spin;
         private Sequence _badgePulse;
         private bool _actionsReady;
+        private bool _canSkip;
         private int _price;
+        private float _nextTick;
 
         private void Awake()
         {
@@ -128,6 +136,7 @@ namespace Works.RYU.Script
             _priceCaptionAnimator.SetText(_priceCaption);
             _sizeGroup.alpha = _priceCaptionGroup.alpha = _priceGroup.alpha = 0f;
             SetPrice(0);
+            _priceAnimator.transform.localScale = Vector3.one;
             foreach (Transform child in fishImage.parent)
                 child.gameObject.SetActive(true);
             badge.transform.localScale = _badgeScale;
@@ -147,6 +156,18 @@ namespace Works.RYU.Script
             Rect fishRect = fishImage.rect;
             preview.Show(result.Data, fishRect.width / Mathf.Max(1f, fishRect.height), true);
             PlayReveal(result.Fish.size);
+            _canSkip = true;
+        }
+
+        private void Update()
+        {
+            if (!_canSkip || _actionsReady || Pointer.current == null || !Pointer.current.press.wasPressedThisFrame) return;
+
+            _canSkip = false;
+            _reveal.Complete(true);
+            _gradeTyper.SkipTypewriter();
+            _nameTyper.SkipTypewriter();
+            _details?.Complete(true);
         }
 
         private void GetFishFraming(float size, out Vector2 position, out Vector3 scale)
@@ -203,7 +224,10 @@ namespace Works.RYU.Script
                 {
                     shownPrice = value;
                     SetPrice(value);
-                }, _price, PriceDuration).SetEase(Ease.OutCubic));
+                    Tick();
+                }, _price, PriceDuration).SetEase(Ease.InQuad))
+                .InsertCallback(countStart + PriceDuration, LandPrice)
+                .Insert(countStart + PriceDuration, _priceAnimator.transform.DOPunchScale(Vector3.one * 0.4f, 0.35f, 6));
 
             float buttonStart = countStart + PriceDuration + 0.09f;
             SlideButton(_sellRect, _sellGroup, _sellPosition, buttonStart);
@@ -231,6 +255,20 @@ namespace Works.RYU.Script
             if (!badge.activeInHierarchy || !badgeTyper || !badgeTyper.isActiveAndEnabled || !badgeTyper.useTypeWriter) return;
 
             badgeTyper.StartShowingText(true);
+        }
+
+        private void Tick()
+        {
+            if (Time.unscaledTime < _nextTick) return;
+
+            _nextTick = Time.unscaledTime + TickInterval;
+            ServiceLocator.Get<IAudioService>().PlaySfx(tickSound);
+        }
+
+        private void LandPrice()
+        {
+            ServiceLocator.Get<IAudioService>().PlaySfx(priceSound);
+            Vibration.Vibrate(80, 255);
         }
 
         private void SetPrice(int price) => _priceAnimator.SetText(string.Format(_priceTemplate, price));
@@ -293,6 +331,7 @@ namespace Works.RYU.Script
 
         private void StopEffects()
         {
+            _canSkip = false;
             _reveal?.Kill();
             _details?.Kill();
             _spin?.Kill();

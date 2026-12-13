@@ -4,10 +4,6 @@ using Works.RYU.Script.Sound;
 
 namespace Works.RYU.Script.MiniGame
 {
-    // 릴 미니게임 미세진동 + 효과음 (프로토타입과 같은 값). ReelArcView처럼 미니게임 값을 읽기만 한다.
-    // - 릴을 45도 돌릴 때마다: 초록이면 '딱'(짧게), 빨강이면 '드드득'
-    // - 빨강으로 감는 동안 드랙 '지이익'
-    // - 게이지가 80%를 넘으면 0.7초마다 경고
     public class ReelHaptics : MonoBehaviour
     {
         [SerializeField] private ReelMiniGame miniGame;
@@ -16,13 +12,15 @@ namespace Works.RYU.Script.MiniGame
         private const float NotchDeg = 45f;
         private const float WarnRatio = 0.8f;
         private const float WarnInterval = 0.7f;
-        private const int DragChannel = 1;   // 반복 소리라 채널로 잡아두고 끔
+        private const int DragChannel = 1;
         private static readonly long[] RedPattern = { 35, 20, 35 };
         private static readonly long[] WarnPattern = { 8, 60, 8 };
+        private static readonly long[] YellowPattern = { 120, 50, 180 };
 
         private IAudioService _audio;
         private float _notch;
         private float _warnTimer;
+        private float _quietUntil;
         private bool _dragOn;
 
         private void Start() => _audio = ServiceLocator.Get<IAudioService>();
@@ -37,10 +35,18 @@ namespace Works.RYU.Script.MiniGame
                 return;
             }
 
+            if (miniGame.YellowHit)
+            {
+                Vibration.VibratePattern(YellowPattern);
+                _audio.PlaySfx(sounds.Hook);
+                _quietUntil = Time.time + 0.3f;
+            }
+
             _notch += Mathf.Abs(miniGame.LastRotation);
             while (_notch >= NotchDeg)
             {
                 _notch -= NotchDeg;
+                if (Time.time < _quietUntil) continue;
                 if (miniGame.LastJudge < 0f)
                 {
                     Vibration.Vibrate(10);

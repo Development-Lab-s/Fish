@@ -3,7 +3,7 @@ namespace Works.RYU.Script.FSM.States
 
     public class MiniGameState : AbstractGameState
     {
-        public static readonly long[] LostPattern = { 200, 100, 200 };   // 놓침: 웅-웅 (YankState도 씀)
+        public static readonly long[] LostPattern = { 200, 100, 200 };
 
         public MiniGameState(StateMachine stateMachine, FishingController owner) : base(stateMachine, owner)
         {

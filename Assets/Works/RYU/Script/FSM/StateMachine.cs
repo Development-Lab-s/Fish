@@ -18,7 +18,8 @@ namespace Works.RYU.Script.FSM
         Miss,
         Escape,
         EarlyStrike,
-        YankFail
+        YankFail,
+        HoldTooLong
     }
     
     public class StateMachine

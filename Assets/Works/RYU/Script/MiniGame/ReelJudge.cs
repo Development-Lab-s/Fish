@@ -5,7 +5,6 @@ namespace Works.RYU.Script.MiniGame
 {
     public class ReelJudge
     {
-        // 1도당 게이지 변화. 초록에서 한 바퀴 = -21.6, 빨강에서 한 바퀴 = +7.2
         private const float GreenRate = 0.06f;
         private const float RedRate = 0.02f;
 
@@ -13,7 +12,6 @@ namespace Works.RYU.Script.MiniGame
 
         public ReelJudge(RodSO rod) => _rod = rod;
 
-        // 게이지 변화량 (음수 = 좋음). 기준선마다 더하므로 쌍둥이는 둘 다 잡으면 2배.
         public float Evaluate(ReelBoard board, float rotation)
         {
             if (rotation == 0f) return 0f;
@@ -34,7 +32,6 @@ namespace Works.RYU.Script.MiniGame
             return delta;
         }
 
-        // 노랑 위에서 폰을 들면 띠 하나당 1회 보너스
         public bool TryYellowBonus(ReelBoard board)
         {
             foreach (ReferencePoint r in board.References)

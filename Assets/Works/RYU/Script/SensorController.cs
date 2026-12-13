@@ -14,7 +14,6 @@ namespace Works.RYU.Script
         private AttitudeSensor AttitudeSensor => PlayerInput.AttitudeSensor;
         private Quaternion _referenceAttitude;
 
-        // 최근 각도 기록 (챔질/제치기: '짧은 시간에 얼마나 들어 올렸나')
         private const float HistorySeconds = 0.5f;
         private readonly Queue<(float time, float angle)> _history = new();
         private float _lastAngle;
@@ -39,7 +38,6 @@ namespace Works.RYU.Script
                 _history.Dequeue();
         }
 
-        // 최근 window초 동안 위로(내 쪽으로) 들어 올린 각도 = 지금 각도 - 그동안 가장 낮았던 각도
         public float AngleRise(float window)
         {
             float min = _lastAngle;

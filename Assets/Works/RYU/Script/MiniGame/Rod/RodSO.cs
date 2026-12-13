@@ -18,6 +18,6 @@ namespace Works.RYU.Script.MiniGame.Rod
 
         [field: SerializeField] public float GreenMultiplier { get; private set; } = 1f;
         [field: SerializeField] public float RedMultiplier { get; private set; } = 1f;
-        [field: SerializeField] public bool RedBecomesGray { get; private set; }   // 안전
+        [field: SerializeField] public bool RedBecomesGray { get; private set; }
     }
 }

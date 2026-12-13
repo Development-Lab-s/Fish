@@ -62,7 +62,6 @@ namespace Works.RYU.Script
                 ? previewCamera.orthographicSize
                 : depth * Mathf.Tan(previewCamera.fieldOfView * Mathf.Deg2Rad * .5f);
 
-            // Leave room on both axes for the fish to tilt and lift during the catch.
             float tiltHeight = size.y + size.x * .24f;
             float tiltWidth = size.x + size.y * .20f;
             float halfWidth = halfHeight * previewCamera.aspect * .92f;

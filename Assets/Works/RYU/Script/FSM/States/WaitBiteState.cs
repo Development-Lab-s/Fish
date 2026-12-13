@@ -4,25 +4,23 @@ using Works.RYU.Script.Services.Timer;
 
 namespace Works.RYU.Script.FSM.States
 {
-    // 찌를 던진 뒤: 기다림 → 톡톡(입질 예고, 가짜일 수도) → 쿵(진짜 입질) → 폰을 확 들어 챔질
-    // 쿵 전에 들면 '너무 일찍 챔', 쿵 뒤에 늦으면 '놓침' (프로토타입과 같은 값)
     public class WaitBiteState : AbstractGameState
     {
         private enum Phase { Wait, Nibble, Bite }
 
-        private const float Grace = 1.2f;         // 풍덩 직후엔 폰이 흔들려도 챔질로 안 봄
-        private const float BiteWindow = 1.3f;    // 쿵 뒤 챌 수 있는 시간
-        private const float StrikeWindow = 0.3f;  // 이 시간 안에 StrikeAngle만큼 들면 챔질
-        private static readonly long[] HookPattern = { 65, 30, 85 };   // 걸었다: 두-둥
+        private const float Grace = 1.2f;
+        private const float BiteWindow = 1.3f;
+        private const float StrikeWindow = 0.3f;
+        private static readonly long[] HookPattern = { 65, 30, 85 };
 
         private ITimerService _timer;
         private Phase _phase;
         private bool _landed;
         private float _graceUntil;
-        private float _next;          // Wait: 톡톡 시작 / Nibble: 다음 톡 / Bite: 챔질 마감
-        private float _nextAmbient;   // 기다리는 동안 아주 약한 물결 진동
-        private bool _fake;           // 이번 톡톡이 가짜인지
-        private bool _fakeDone;       // 가짜 톡톡은 한 번만
+        private float _next;
+        private float _nextAmbient;
+        private bool _fake;
+        private bool _fakeDone;
         private int _nibbleLeft;
 
         public WaitBiteState(StateMachine stateMachine, FishingController owner) : base(stateMachine, owner)
@@ -98,7 +96,7 @@ namespace Works.RYU.Script.FSM.States
 
             if (_nibbleLeft > 0)
             {
-                Vibration.Vibrate(12);   // 톡
+                Vibration.Vibrate(12);
                 _nibbleLeft--;
                 _next = _timer.SetTimer(_nibbleLeft > 0 ? Random.Range(0.6f, 1.2f) : Random.Range(0.5f, 1f));
             }
@@ -116,7 +114,7 @@ namespace Works.RYU.Script.FSM.States
 
         private void StartBite()
         {
-            Vibration.Vibrate(450);     // 입질: 크고 확실한 '쿵'
+            Vibration.Vibrate(450);
             Owner.PlaySfx(Owner.Sounds.Bite);
             _next = _timer.SetTimer(BiteWindow);
             _phase = Phase.Bite;

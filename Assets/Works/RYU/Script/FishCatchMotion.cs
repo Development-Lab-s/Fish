@@ -87,8 +87,6 @@ namespace Works.RYU.Script
 
         private void AddSpine(HashSet<Transform> bones, FishShape shape)
         {
-            // The imported meshes face +Z. Following the rearmost weighted bone back to the
-            // root selects the spine without including jaw and pectoral fin branches.
             Transform tip = null;
             float tipZ = float.PositiveInfinity;
             foreach (Transform bone in bones)

@@ -7,7 +7,6 @@ namespace Works.RYU.Script.UI
 {
     public class AquariumFish : MonoBehaviour
     {
-        // Keep the swimmers between the foreground plants and the front glass.
         private static readonly Vector3 Area = new(1.62f, 0.25f, 0.045f);
 
         public FishDataSO Data { get; private set; }

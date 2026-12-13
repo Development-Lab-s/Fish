@@ -17,7 +17,7 @@ namespace Works.RYU.Script.FSM.States
 
         private const long PulseMs = 70;            
         private const float PulseInterval = 0.15f;
-        private static readonly long[] FlightPattern = { 6, 25, 6, 32, 6, 42, 6, 55, 6, 70, 5, 90 };   // 줄 풀리는 드르륵
+        private static readonly long[] FlightPattern = { 6, 25, 6, 32, 6, 42, 6, 55, 6, 70, 5, 90 };
 
         public AimingState(StateMachine stateMachine, FishingController owner) : base(stateMachine, owner)
         {
@@ -67,6 +67,12 @@ namespace Works.RYU.Script.FSM.States
             float angle = Owner.Sensor.ReturnAngle();
             if (Owner.PlayerInput.IsTouching)
             {
+                if (!_timer.IsInTime(_deadLine))
+                {
+                    Owner.FailedEvent.Raise(FailReason.HoldTooLong);
+                    StateMachine.ChangeState(State.Idle);
+                    return;
+                }
                 _peak = Mathf.Max(_peak, angle);
                 if (!_timer.IsInTime(_nextPulse))
                 {

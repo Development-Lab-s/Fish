@@ -30,16 +30,14 @@ MonoBehaviour:
   - {r: 0.72156864, g: 0.45490196, b: 0.14117648, a: 1}
   - {r: 0, g: 0, b: 0, a: 0.2}
   failMessages:
-  - "\uB358\uC9C0\uAE30 \uC2E4\uD328! \uD3F0\uC744 \uC55E\uC73C\uB85C \uD655 \uD718\uB458\uB7EC\uC694"
-  - "\uB193\uCCE4\uC5B4! \uD070 \uC9C4\uB3D9\uC774 \uC624\uBA74 \uBC14\uB85C \uD3F0\uC744
-    \uD655 \uB4E4\uC5B4"
-  - "\uBB3C\uACE0\uAE30\uAC00 \uB3C4\uB9DD\uAC14\uC5B4\uC694"
-  - "\uBE48 \uBC14\uB298\u2026 \uB108\uBB34 \uC77C\uCC0D \uCC58\uC5B4! \uD06C\uAC8C
-    \"\uCFF5\" \uC62C \uB54C\uAE4C\uC9C0 \uAE30\uB2E4\uB824"
-  - "\uD0C0\uC774\uBC0D\uC744 \uB193\uCCE4\uC5B4. \uC5C4\uCCAD \uD070 \uC9C4\uB3D9\uC774
-    \uC624\uBA74 \uBC14\uB85C \uB4A4\uB85C \uC81C\uCCD0!"
-  tiltGuide: "\uD654\uBA74\uC744 \uC55E\uC73C\uB85C \uB354 \uAE30\uC6B8\uC5EC \uC8FC\uC138\uC694"
-  yankGuide: "\uC9C0\uAE08! \uD3F0\uC744 \uB4A4\uB85C \uD655 \uC81C\uCCD0!"
+  - "던지기 실패! 진동이 오면 앞으로 휘두르면서 엄지를 떼세요"
+  - "놓쳤어요! 큰 진동이 오면 바로 폰을 들어 올리세요"
+  - "물고기가 도망갔어요"
+  - "너무 일찍 챘어요! 크게 '쿵' 올 때까지 기다리세요"
+  - "놓쳤어요! 큰 진동이 오면 바로 뒤로 젖히세요"
+  - "너무 오래 눌렀어요. 휘두르면서 엄지를 떼야 던져져요"
+  tiltGuide: "화면을 누른 채 폰을 뒤로 젖혀 주세요"
+  yankGuide: "지금! 폰을 뒤로 확 젖히세요!"
   unknownName: ???
   moneyFormat: "{0:N0}\uC6D0"
   soldFormat: "+{0:N0}\uC6D0"

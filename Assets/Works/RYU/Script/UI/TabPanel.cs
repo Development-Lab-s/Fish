@@ -24,7 +24,6 @@ namespace Works.RYU.Script.UI
 
         private void OnEnable() => Refresh();
 
-        /// <summary>Refreshes panel items and header state from current save data.</summary>
         public void RefreshView() => Refresh();
 
         protected void Refresh()

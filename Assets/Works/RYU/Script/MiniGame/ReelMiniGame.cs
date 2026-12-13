@@ -31,6 +31,7 @@ namespace Works.RYU.Script.MiniGame
         public ReelDial Dial => dial;
         public float LastJudge { get; private set; }  
         public bool IsTurning { get; private set; }
+        public bool YellowHit { get; private set; }
         public float LastRotation { get; private set; }  
 
         private const float MaxTurnsPerSecond = 5f;
@@ -65,7 +66,7 @@ namespace Works.RYU.Script.MiniGame
             GaugeMax = gaugeStart > 0f ? gaugeMax * Gauge / gaugeStart : gaugeMax;
             _escapePerSecond = Fish ? Fish.escapePerSecond : 5f;
             LastJudge = LastRotation = 0f;
-            IsTurning = false;
+            IsTurning = YellowHit = false;
             dial.ResetDial();
             _turnSpeed = 0f;
             IsPlaying = true;
@@ -88,11 +89,9 @@ namespace Works.RYU.Script.MiniGame
             Gauge += _escapePerSecond * dt;
             LastJudge = _judge.Evaluate(Board, rotated);
             Gauge += LastJudge;
-            if (IsLifting() && _judge.TryYellowBonus(Board))
-            {
+            YellowHit = IsLifting() && _judge.TryYellowBonus(Board);
+            if (YellowHit)
                 Gauge -= 15f;
-                Vibration.Vibrate(150, 255);
-            }
 
             CheckResult();
         }

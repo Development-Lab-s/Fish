@@ -3,11 +3,10 @@ using Works.RYU.Script.Services.Timer;
 
 namespace Works.RYU.Script.FSM.States
 {
-    // 릴 미니게임에서 이긴 뒤: 큰 진동이 오면 폰을 뒤로 확 제쳐 끌어올림. 늦으면 놓침 (프로토타입과 같은 값)
     public class YankState : AbstractGameState
     {
-        private const float YankWindow = 2.4f;   // 제칠 수 있는 시간
-        private const float RefDelay = 0.15f;    // 진동 직후 손 떨림은 무시하고, 그 뒤 각도를 기준으로 잡음
+        private const float YankWindow = 2.4f;
+        private const float RefDelay = 0.15f;
         private const float RiseWindow = 0.4f;
 
         private ITimerService _timer;

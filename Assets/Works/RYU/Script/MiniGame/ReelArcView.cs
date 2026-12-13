@@ -6,7 +6,6 @@ using Works.RYU.Script.MiniGame.Strategy.Display;
 
 namespace Works.RYU.Script.MiniGame
 {
-    // 릴 위 반원 게이지: 빨강 바탕 + 띠 + 판정선 + 읽기 점 (+ '손맛' 진동)
     public class ReelArcView : MonoBehaviour
     {
         [SerializeField] private ReelMiniGame miniGame;
@@ -19,16 +18,24 @@ namespace Works.RYU.Script.MiniGame
 
         [Header("색")]
         [SerializeField] private Color[] bandColors;
+        [SerializeField] private Color good = new(0.498f, 0.82f, 0.545f);
+        [SerializeField] private Color bad = new(1f, 0.478f, 0.4f);
+        [SerializeField] private Color idle = new(0.953f, 0.929f, 0.886f, 0.35f);
+
+        private const float ReadOffsetDeg = 8f;
 
         private readonly List<Image> _bandPool = new();
         private readonly List<RectTransform> _refPool = new();
+        private readonly List<Image> _dotPool = new();
         private int _bandUsed;
+        private Color _dim;
         private bool _wasOnGreen;
 
         private void Awake()
         {
             bandTemplate.gameObject.SetActive(false);
             referenceTemplate.gameObject.SetActive(false);
+            _dim = readDotTemplate.color;
             readDotTemplate.gameObject.SetActive(false);
             root.SetActive(false);
         }
@@ -105,19 +112,42 @@ namespace Works.RYU.Script.MiniGame
         private void DrawReferences(ReelBoard board, float span)
         {
             while (_refPool.Count < board.References.Count)
+            {
                 _refPool.Add(Instantiate(referenceTemplate, referenceTemplate.parent));
+                _dotPool.Add(Instantiate(readDotTemplate, readDotTemplate.transform.parent));
+                _dotPool.Add(Instantiate(readDotTemplate, readDotTemplate.transform.parent));
+            }
+
+            Color read = ReadColor();
+            float dir = miniGame.IsTurning ? Mathf.Sign(miniGame.LastRotation) : 0f;
+            float dotRadius = readRadius - 13f;
 
             for (int i = 0; i < _refPool.Count; i++)
             {
                 bool active = i < board.References.Count;
-                RectTransform marker = _refPool[i];
-                marker.gameObject.SetActive(active);
+                Image left = _dotPool[i * 2], right = _dotPool[i * 2 + 1];
+                _refPool[i].gameObject.SetActive(active);
+                left.gameObject.SetActive(active);
+                right.gameObject.SetActive(active);
                 if (!active) continue;
 
                 float angle = AngleOf(board.References[i].Position, board, span);
-                marker.localRotation = Quaternion.Euler(0f, 0f, angle - 90f);
-                marker.anchoredPosition = Polar(angle, readRadius);
+                _refPool[i].localRotation = Quaternion.Euler(0f, 0f, angle - 90f);
+                _refPool[i].anchoredPosition = Polar(angle, readRadius);
+
+                left.rectTransform.anchoredPosition = Polar(angle + ReadOffsetDeg, dotRadius);
+                right.rectTransform.anchoredPosition = Polar(angle - ReadOffsetDeg, dotRadius);
+                left.color = dir < 0f ? read : _dim;
+                right.color = dir > 0f ? read : _dim;
             }
+        }
+
+        private Color ReadColor()
+        {
+            if (!miniGame.IsTurning) return _dim;
+            if (miniGame.LastJudge < 0f) return good;
+            if (miniGame.LastJudge > 0f) return bad;
+            return idle;
         }
 
         private static Vector2 Polar(float deg, float r) =>
